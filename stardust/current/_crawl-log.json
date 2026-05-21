@@ -1,0 +1,91 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "fetchedAt": "2026-05-20T16:17:43.023Z"
+  },
+  "discovery": {
+    "method": "sitemap+--pages",
+    "source": "https://www.hirslanden.ch/sitemapindex.xml",
+    "fetchTechnique": "headless"
+  },
+  "consent": {
+    "method": "button#onetrust-accept-btn-handler"
+  },
+  "crawl": {
+    "attempted": 10,
+    "succeeded": 10,
+    "failures": []
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "url": "https://www.hirslanden.ch/de/corporate.html",
+      "httpStatus": 200,
+      "waitMs": 5262,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "kliniken",
+      "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/kliniken.html",
+      "httpStatus": 200,
+      "waitMs": 2841,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "hirslanden-in-ihrer-naehe",
+      "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "httpStatus": 200,
+      "waitMs": 2876,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "onkologie",
+      "url": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html",
+      "httpStatus": 200,
+      "waitMs": 3096,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "brustkrebs",
+      "url": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html",
+      "httpStatus": 200,
+      "waitMs": 3429,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "dr-med-jean-pierre-elsig",
+      "url": "https://www.hirslanden.ch/de/corporate/aerzte/3/dr-med-jean-pierre-elsig.html",
+      "httpStatus": 200,
+      "waitMs": 3129,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "healthline",
+      "url": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "httpStatus": 200,
+      "waitMs": 2730,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "medien-und-news",
+      "url": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "httpStatus": 200,
+      "waitMs": 2813,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "karrierepfade",
+      "url": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "httpStatus": 200,
+      "waitMs": 3090,
+      "waitMode": "medium"
+    },
+    {
+      "slug": "news-imageable-genome",
+      "url": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html",
+      "httpStatus": 200,
+      "waitMs": 2961,
+      "waitMode": "medium"
+    }
+  ]
+}

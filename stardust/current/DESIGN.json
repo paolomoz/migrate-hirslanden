@@ -1,0 +1,40 @@
+{
+  "_provenance": { "skill": "stardust:extract", "source": "_brand-extraction.json" },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F7F6F5",
+    "text": "#534C46",
+    "muted": "#72665B",
+    "primary": "#0094D4",
+    "primarySoft": "#CCE5F0",
+    "secondary": "#27455C",
+    "accent": "#F43A11",
+    "border": "#D0CAC6"
+  },
+  "typography": {
+    "heading": "Metropolis, Arial, sans-serif",
+    "body": "Metropolis, Arial, sans-serif",
+    "headingCase": "uppercase",
+    "baseSize": "16px"
+  },
+  "rounded": { "buttons": "50px", "cards": "2px", "inputs": "2px", "chips": "18px" },
+  "spacing": { "sectionDesktop": 48, "sectionMobile": 32 },
+  "extensions": {
+    "motifs": { "pillButton": true, "warmTaupeBody": true, "uppercaseHeadlines": true },
+    "voice": {
+      "heroHeadline": "KOMPETENZ, DIE VERTRAUEN SCHAFFT",
+      "ctaVerbs": ["Mehr erfahren", "Zu den Standorten", "Suche"],
+      "heroImage": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14%3A14%3A16.938Z&wid=2900&dpr=off"
+    },
+    "components": ["header", "footer", "hero_stage", "banner_slider", "lead_text", "quicklink_grid", "news_row", "events_row", "blog_teaser"],
+    "capturedImages": {
+      "hero": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14%3A14%3A16.938Z&wid=2900&dpr=off",
+      "healthline": "https://mediclinic.scene7.com/is/image/mediclinic/Healthline?_ck=2023-10-25T14%3A09%3A24.043Z&wid=1100",
+      "hautkrebs": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hautkrebs-web?_ck=2026-03-26T07%3A50%3A&wid=1100",
+      "standorte": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-in-ihrer-naehe-karte?_ck=2024-07-29T11%3A&wid=1100",
+      "hingabe": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hingabe-pflege-3?_ck=2025-06-19T15%3A00&wid=1100",
+      "babygallery": "https://mediclinic.scene7.com/is/image/mediclinic/gettyimages-1455280026-170667a?_ck=2024-11-14T06%3A&wid=1100",
+      "logo": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png"
+    }
+  }
+}

@@ -1,0 +1,3864 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-05-20T16:17:09.844Z",
+    "waitMs": 2841,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "consentMethod": "button#onetrust-accept-btn-handler",
+    "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/kliniken.html"
+  },
+  "meta": {
+    "title": "Kliniken und Zentren | Hirslanden",
+    "description": "Erfahren Sie mehr über die Kliniken & Zentren der Privatklinikgruppe Hirslanden. Unsere kompetenten Fachärzte kümmern sich um Ihre Gesundheit.",
+    "ogTitle": "Kliniken und Zentren",
+    "ogDescription": "Erfahren Sie mehr über die Kliniken & Zentren der Privatklinikgruppe Hirslanden. Unsere kompetenten Fachärzte kümmern sich um Ihre Gesundheit.",
+    "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-kliniken-zentren?_ck=1616237500051",
+    "lang": "de"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Unsere Kliniken auf einen Blick",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Kliniken 16",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AndreasKlinik Cham Zug",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Bois-Cerf",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Cecil",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique des Grangettes",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Clinique La Colline",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Aarau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Birshof",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Im Park",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Linde",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Beau-Site",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Hirslanden",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Permanence",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Stephanshorn",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Salem-Spital",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "St. Anna in Meggen",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Datenschutz-Präferenz-Center",
+      "id": "ot-pc-title"
+    },
+    {
+      "level": 3,
+      "text": "Einwilligungspräferenzen verwalten",
+      "id": "ot-category-title"
+    },
+    {
+      "level": 4,
+      "text": "Cookies für Marketingzwecke",
+      "id": "ot-header-id-C0004"
+    },
+    {
+      "level": 4,
+      "text": "Unbedingt erforderliche Cookies",
+      "id": "ot-header-id-C0001"
+    },
+    {
+      "level": 4,
+      "text": "Funktionelle Cookies",
+      "id": "ot-header-id-C0003"
+    },
+    {
+      "level": 4,
+      "text": "Leistungs-Cookies",
+      "id": "ot-header-id-C0002"
+    },
+    {
+      "level": 3,
+      "text": "Cookie-Liste",
+      "id": null
+    }
+  ],
+  "landmarks": [
+    {
+      "tag": "header",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 169
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 72
+    },
+    {
+      "tag": "div",
+      "role": "menu",
+      "ariaLabel": null,
+      "innerTextLen": 7596
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 738
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 652
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 137
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 100
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 77
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Cookie banner",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Preference center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz-Präferenz-Center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "img",
+      "ariaLabel": "Firmenlogo",
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 2105
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 167
+    },
+    {
+      "tag": "p",
+      "role": "status",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 38
+    },
+    {
+      "tag": "div",
+      "role": "list",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "div",
+      "role": "listitem",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 83
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "#nav",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "#content",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/cliniques-et-centres.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/hospitals-and-centres.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override"
+    },
+    {
+      "label": "Notfall",
+      "href": "/de/corporate/notfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/cliniques-et-centres.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/hospitals-and-centres.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override  show-on-mobile logo-mobile"
+    },
+    {
+      "label": "Suche",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-search"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "/de/corporate/publications/patientengeschichten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Krebs",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "/de/corporate/kampagnen/arbeiten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "/de/corporate/ueber-uns/unternehmensportrait.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Together We Care",
+      "href": "/de/corporate/ueber-uns/together-we-care.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "/de/corporate/ueber-uns/forschung-lehre.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "/de/corporate/partneraerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "/de/corporate/fuer-interessierte-aerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "/de/corporate/zuweiser.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "/de/corporate/fort-und-weiterbildungsangebot.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "/de/corporate/fuer-unternehmen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "cug",
+      "href": "/de/corporate/cug.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ambulante Operationszentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/medizinische-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Alle Zentren und Institute",
+      "href": "/de/corporate/kliniken-und-zentren/institute.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Anwenden",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-primary"
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "/de/andreasklinik-cham-zug/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 01 44",
+      "href": "tel:+41417840144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 01 44",
+      "href": "tel:+41417840144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/andreasklinik-cham-zug/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 30",
+      "href": "tel:+41213105030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 30",
+      "href": "tel:+41213105030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "/de/clinique-des-grangettes/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 07 77",
+      "href": "tel:+41223050777",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 07 77",
+      "href": "tel:+41223050777",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/clinique-des-grangettes/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "/de/clinique-la-colline/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 21 44",
+      "href": "tel:+41227022144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 21 44",
+      "href": "tel:+41227022144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/clinique-la-colline/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 76 76",
+      "href": "tel:+41628367676",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 76 76",
+      "href": "tel:+41628367676",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 25 75",
+      "href": "tel:+41613352575",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 25 75",
+      "href": "tel:+41613352575",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 28 50",
+      "href": "tel:+41442092850",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 28 50",
+      "href": "tel:+41442092850",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 12",
+      "href": "tel:+41323664112",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 12",
+      "href": "tel:+41323664112",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 30 30",
+      "href": "tel:+41313353030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 30 30",
+      "href": "tel:+41313353030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 35 35",
+      "href": "tel:+41443873535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 35 35",
+      "href": "tel:+41443873535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "/de/klinik-st--anna/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 44 44",
+      "href": "tel:+41412084444",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 44 44",
+      "href": "tel:+41412084444",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-st--anna/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "/de/klinik-stephanshorn/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 74 74",
+      "href": "tel:+41712827474",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 74 74",
+      "href": "tel:+41712827474",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/klinik-stephanshorn/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Salem-Spital",
+      "href": "/de/salem-spital/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 337 60 00",
+      "href": "tel:+41313376000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 337 60 00",
+      "href": "tel:+41313376000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 35 35",
+      "href": "tel:+41313353535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 35 35",
+      "href": "tel:+41313353535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/salem-spital/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "St. Anna in Meggen",
+      "href": "/de/st-anna-in-meggen/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 559 60 00",
+      "href": "tel:+41415596000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 559 60 00",
+      "href": "tel:+41415596000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Website",
+      "href": "/de/st-anna-in-meggen/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "#",
+      "isButton": false,
+      "classes": "footer_top-scroll"
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/",
+      "isButton": false,
+      "classes": "footer_logo"
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Quick Links",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hotellerie",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "/de/corporate/datenschutzerklaerung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "/de/corporate/cookie-richtlinie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Impressum",
+      "href": "/de/corporate/impressum.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "ot-cookie-policy-link"
+    },
+    {
+      "label": "Cookie-Einstellungen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle Cookies akzeptieren",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "privacy-notice-link"
+    },
+    {
+      "label": "Alle zulassen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Back Button",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-link-btn back-btn-handler"
+    },
+    {
+      "label": "Filter Icon",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Clear",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Apply",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Cancel",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-pc-refuse-all-handler"
+    },
+    {
+      "label": "Meine Auswahl bestätigen",
+      "href": null,
+      "isButton": true,
+      "classes": "save-preference-btn-handler onetrust-close-btn-handler"
+    }
+  ],
+  "links": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#nav",
+      "internal": true
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#content",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/cliniques-et-centres.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/hospitals-and-centres.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#sidebar",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/notfall.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Über uns",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/cliniques-et-centres.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/hospitals-and-centres.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "internal": false
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientengeschichten.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Krebs",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "internal": false
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "https://www.hirslanden.ch/de/corporate/kampagnen/arbeiten.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "internal": true
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "internal": true
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "internal": true
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/unternehmensportrait.html",
+      "internal": true
+    },
+    {
+      "label": "Together We Care",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/together-we-care.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "internal": true
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/forschung-lehre.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/partneraerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "internal": true
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/zuweiser.html",
+      "internal": true
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fort-und-weiterbildungsangebot.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-unternehmen.html",
+      "internal": true
+    },
+    {
+      "label": "cug",
+      "href": "https://www.hirslanden.ch/de/corporate/cug.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Operationszentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/medizinische-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Alle Zentren und Institute",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/institute.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "internal": false
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "internal": false
+    },
+    {
+      "label": "+41 41 784 01 44",
+      "href": "tel:+41417840144",
+      "internal": false
+    },
+    {
+      "label": "+41 41 784 01 44",
+      "href": "tel:+41417840144",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "internal": false
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "internal": false
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "internal": false
+    },
+    {
+      "label": "+41 21 310 50 30",
+      "href": "tel:+41213105030",
+      "internal": false
+    },
+    {
+      "label": "+41 21 310 50 30",
+      "href": "tel:+41213105030",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "internal": false
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "internal": false
+    },
+    {
+      "label": "+41 22 305 07 77",
+      "href": "tel:+41223050777",
+      "internal": false
+    },
+    {
+      "label": "+41 22 305 07 77",
+      "href": "tel:+41223050777",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "internal": false
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "internal": false
+    },
+    {
+      "label": "+41 22 702 21 44",
+      "href": "tel:+41227022144",
+      "internal": false
+    },
+    {
+      "label": "+41 22 702 21 44",
+      "href": "tel:+41227022144",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "internal": false
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "internal": false
+    },
+    {
+      "label": "+41 62 836 76 76",
+      "href": "tel:+41628367676",
+      "internal": false
+    },
+    {
+      "label": "+41 62 836 76 76",
+      "href": "tel:+41628367676",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "internal": false
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "internal": false
+    },
+    {
+      "label": "+41 61 335 25 75",
+      "href": "tel:+41613352575",
+      "internal": false
+    },
+    {
+      "label": "+41 61 335 25 75",
+      "href": "tel:+41613352575",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 28 50",
+      "href": "tel:+41442092850",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 28 50",
+      "href": "tel:+41442092850",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "internal": false
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "internal": false
+    },
+    {
+      "label": "+41 32 366 41 12",
+      "href": "tel:+41323664112",
+      "internal": false
+    },
+    {
+      "label": "+41 32 366 41 12",
+      "href": "tel:+41323664112",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 30 30",
+      "href": "tel:+41313353030",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 30 30",
+      "href": "tel:+41313353030",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "internal": false
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 387 35 35",
+      "href": "tel:+41443873535",
+      "internal": false
+    },
+    {
+      "label": "+41 44 387 35 35",
+      "href": "tel:+41443873535",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "internal": false
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "internal": false
+    },
+    {
+      "label": "+41 41 208 44 44",
+      "href": "tel:+41412084444",
+      "internal": false
+    },
+    {
+      "label": "+41 41 208 44 44",
+      "href": "tel:+41412084444",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "internal": false
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "internal": false
+    },
+    {
+      "label": "+41 71 282 74 74",
+      "href": "tel:+41712827474",
+      "internal": false
+    },
+    {
+      "label": "+41 71 282 74 74",
+      "href": "tel:+41712827474",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/salem-spital/home.html",
+      "internal": true
+    },
+    {
+      "label": "Salem-Spital",
+      "href": "https://www.hirslanden.ch/de/salem-spital/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 337 60 00",
+      "href": "tel:+41313376000",
+      "internal": false
+    },
+    {
+      "label": "+41 31 337 60 00",
+      "href": "tel:+41313376000",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 35 35",
+      "href": "tel:+41313353535",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 35 35",
+      "href": "tel:+41313353535",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/salem-spital/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/st-anna-in-meggen/home.html",
+      "internal": true
+    },
+    {
+      "label": "St. Anna in Meggen",
+      "href": "https://www.hirslanden.ch/de/st-anna-in-meggen/home.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 559 60 00",
+      "href": "tel:+41415596000",
+      "internal": false
+    },
+    {
+      "label": "+41 41 559 60 00",
+      "href": "tel:+41415596000",
+      "internal": false
+    },
+    {
+      "label": "Zur Website",
+      "href": "https://www.hirslanden.ch/de/st-anna-in-meggen/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.facebook.com/Hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.instagram.com/hirslanden/",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.tiktok.com/@hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://ch.linkedin.com/company/hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.youtube.com/user/Privatklinikgruppe",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://blog.hirslanden.ch/",
+      "internal": false
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/",
+      "internal": true
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "internal": false
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "https://www.hirslanden.ch/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "https://www.hirslanden.ch/de/corporate/datenschutzerklaerung.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "https://www.hirslanden.ch/de/corporate/cookie-richtlinie.html",
+      "internal": true
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.hirslanden.ch/de/corporate/impressum.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.onetrust.com/products/cookie-consent/",
+      "internal": false
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.hirslanden.ch/de/corporate/search.html",
+      "method": "GET",
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort...",
+          "ariaLabel": null
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort/Name",
+          "ariaLabel": null
+        },
+        {
+          "type": "text",
+          "name": "",
+          "placeholder": "Kanton",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "province",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "text",
+          "name": "",
+          "placeholder": "Stadt",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "city",
+          "placeholder": "",
+          "ariaLabel": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 28.140625,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/AndreasKlinik-Aussenansicht:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616232285998",
+      "srcset": null,
+      "alt": "AndreasKlinik - Aussenansicht",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 806.03125,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/clinique-bois-cerf-batiment:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616207329550",
+      "srcset": null,
+      "alt": "clinique-bois-cerf-batiment",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 1072.625,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/clinique-cecil-clinique:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616207484583",
+      "srcset": null,
+      "alt": "clinique-cecil-clinique",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 1339.21875,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-clinique-des-grangettes:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1651735232960",
+      "srcset": null,
+      "alt": "Clinique des Grangettes",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 1605.8125,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/Hirslanden%20Clinique%20La%20Colline%20-%20Portrait:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616184500419",
+      "srcset": null,
+      "alt": "clinique-la-colline-passerelle",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 1872.40625,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-klinik-aarau-aussenaufnahme:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616174893873",
+      "srcset": null,
+      "alt": "Haus B der Hirslanden Klinik Aarau",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 2139,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-klinik-birshof-eingang-aussen:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616177676132",
+      "srcset": null,
+      "alt": "Hirslanden Klinik Birshof Eingang aussen",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 2405.59375,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-im-park-aussenansicht:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616173315471",
+      "srcset": null,
+      "alt": "klinik-im-park-aussenansicht",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 2672.1875,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-privatklinik-linde:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616177682803",
+      "srcset": null,
+      "alt": "Privatklinik Linde Garten",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 2938.78125,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-beau-site-berner-viszeral-chirurgie-header:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1673367965212",
+      "srcset": null,
+      "alt": "Klinik Beau Site Berner Viszeral Chirurgie Header",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 3205.375,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/Klinik%20Hirslanden%20aussen:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616182269269",
+      "srcset": null,
+      "alt": "Klinik Hirslanden aussen",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 3471.96875,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-permanence-aussen:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1673369443401",
+      "srcset": null,
+      "alt": "Aussenansicht Klinik Permanence",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 3738.5625,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-stanna-ansicht-1536x1152:4-3?wid=600&hei=450&fit=fit%2C1&_ck=2025-07-04T12%3A07%3A34.689Z",
+      "srcset": null,
+      "alt": "klinik-stanna-ansicht-1536x1152",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 4005.15625,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-stephanshorn-klinik:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616191277095",
+      "srcset": null,
+      "alt": "klinik-stephanshorn-klinik",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 4271.75,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/salem-spital-aussen:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1616321599838",
+      "srcset": null,
+      "alt": "Aussenansicht Salem-Spital",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 4538.34375,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-stanna-meggen-ansicht-2021-content:4-3?wid=600&hei=450&fit=fit%2C1&_ck=1632725671642",
+      "srcset": null,
+      "alt": "St. Anna in Meggen - Ansicht ",
+      "width": 300,
+      "height": 225,
+      "rect": {
+        "x": 121,
+        "y": 4804.9375,
+        "w": 300,
+        "h": 225
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden Home",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 5391.25,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "srcset": null,
+      "alt": "Firmenlogo",
+      "width": 2042,
+      "height": 280,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "srcset": null,
+      "alt": "Powered by Onetrust",
+      "width": 568,
+      "height": 53,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bgs": [
+    {
+      "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-search.svg",
+      "tag": "input",
+      "cls": "type-ahead-search search-overlay-input",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "tag": "button",
+      "cls": "onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-ic",
+      "rect": {
+        "x": 662,
+        "y": 703.84375,
+        "w": 44,
+        "h": 44
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png",
+      "tag": "div",
+      "cls": "ot-floating-button__front custom-persistent-icon",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "innerTextLen": 208,
+      "innerText": "Ihre Gesundheit steht bei uns im Mittelpunkt. Dafür setzen wir uns täglich in unseren Kliniken, Radiologie- und fünf Radiotherapieinstituten sowie unseren ambulanten Chirurgiezentren und Notfallstationen ein.",
+      "cls": "lead-text section"
+    },
+    {
+      "heading": "Kliniken 16",
+      "innerTextLen": 1663,
+      "innerText": "Kliniken 16\nStichwort/Name\nAnwenden\nAndreasKlinik Cham Zug\nRigistrasse 1\n6330 Cham\n Telefon +41 41 784 07 84\n Notfall +41 41 784 01 44\nClinique Bois-Cerf\nAvenue d'Ouchy 31\n1006 Lausanne\n Telefon +41 21 619 69 69\nClinique Cecil\nAvenue Ruchonnet 53\n1003 Lausanne\n Telefon +41 21 310 50 00\n Notfall +41 21 310 50 30\nClinique des Grangettes\nChemin des Grangettes 7\n1224 Chêne-Bougeries\n Telefon +41 22 305 01 11\n Notfall +41 22 305 07 77\nHirslanden Clinique La Colline\nAvenue de Beau-Séjour 6\n1206 Genève\n Telefon +41 22 702 20 22\n Notfall +41 22 702 21 44\nHirslanden Klinik Aarau\nSchänisweg\n5001 Aarau\n Telefon +41 62 836 70 00\n Notfall +41 62 836 76 76\nHirslanden Klinik Birshof\nReinacherstrasse 28\n4142 Münchenstein\n Telefon +41 61 335 22 22\n Notfall +41 61 335 25 75\nHirslanden Klinik Im Park\nSeestrasse 220\n8027 Zürich\n Telefon +41 44 209 21 11\n Notfall +41 44 209 28 50\nHirslanden Klinik Linde\nBlumenrain 105\n2503 Biel\n Telefon +41 32 366 41 11\n Notfall +41 32 366 41 12\nKlinik Beau-Site\nSchänzlihalde 11\n3013 Bern\n Telefon +41 31 335 33 33\n Notfall +41 31 335 30 30\nKlinik Hirslanden\nWitellikerstrasse 40\n8032 Zürich\n Telefon + 41 44 387 21 11\n Notfall +41 44 387 35 35\nKlinik Permanence\nBümplizstrasse 83\n3018 Bern\n Telefon +41 31 990 41 11\n Notfall +41 31 990 41 11\nKlinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\n Telefon +41 41 208 32 32\n Notfall +41 41 208 44 44\nKlinik Stephanshorn\nBrauerstrasse 95\n9016 St.Gallen\n Telefon +41 71 282 71 11\n Notfall +41 71 282 74 74\nSalem-Spital\nSchänzlistra",
+      "cls": "clinics list section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 14,
+      "innerText": "Stichwort/Name",
+      "cls": "filter-section always-visible-section filter-field typeahead__container"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "filter-section filter-additional"
+    },
+    {
+      "heading": "Einwilligungspräferenzen verwalten",
+      "innerTextLen": 2105,
+      "innerText": "Einwilligungspräferenzen verwaltenCookies für Marketingzwecke  Cookies für Marketingzwecke Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.Unbedingt erforderliche CookiesImmer aktivDiese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.Funktionelle Cookies  Funktionelle Cookies Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren eini",
+      "cls": "ot-sdk-row ot-cat-grp"
+    },
+    {
+      "heading": "Cookie-Liste",
+      "innerTextLen": 167,
+      "innerText": "Back ButtonCookie-Liste Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-hide ot-hosts-ui ot-pc-scrollbar"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 38,
+      "innerText": "Clear checkbox label labelApply Cancel",
+      "cls": ""
+    },
+    {
+      "heading": null,
+      "innerTextLen": 83,
+      "innerText": "Consent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-host-cnt ot-pc-scrollbar"
+    }
+  ],
+  "bodyParas": [
+    "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.",
+    "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei.",
+    "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+  ],
+  "faqs": [
+    {
+      "q": "Cookies für Marketingzwecke",
+      "a": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben."
+    },
+    {
+      "q": "Unbedingt erforderliche Cookies",
+      "a": "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten."
+    },
+    {
+      "q": "Funktionelle Cookies",
+      "a": "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei."
+    },
+    {
+      "q": "Leistungs-Cookies",
+      "a": "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+    }
+  ],
+  "colorCounts": {
+    "rgb(0, 0, 0)": 70,
+    "rgb(83, 76, 70)": 775,
+    "rgb(0, 148, 212)": 306,
+    "rgb(255, 255, 255)": 71,
+    "rgba(0, 0, 0, 0)": 5,
+    "rgb(247, 246, 245)": 27,
+    "rgb(244, 58, 17)": 76,
+    "rgb(208, 202, 198)": 21,
+    "rgb(247, 247, 246)": 4,
+    "rgb(147, 136, 128)": 43,
+    "rgb(0, 148, 211)": 2,
+    "rgb(255, 0, 0)": 28,
+    "rgb(114, 102, 91)": 13,
+    "rgb(240, 239, 237)": 1,
+    "rgba(0, 0, 0, 0.5)": 1,
+    "rgb(88, 89, 91)": 32,
+    "rgb(85, 85, 85)": 16,
+    "rgb(249, 255, 250)": 1,
+    "rgb(39, 69, 92)": 8,
+    "rgb(118, 118, 118)": 3,
+    "rgb(233, 233, 233)": 4,
+    "rgb(56, 96, 190)": 2,
+    "rgb(105, 105, 105)": 1,
+    "rgb(244, 244, 244)": 1,
+    "rgb(101, 101, 101)": 2,
+    "rgb(106, 170, 228)": 1
+  },
+  "fontCounts": {
+    "\"Times New Roman\"": 61,
+    "Metropolis, Arial, sans-serif": 840,
+    "Metropolis, Arial, Helvetica, sans-serif": 470,
+    "sans-serif": 5,
+    "Metropolis": 1,
+    "Metropolis-Medium, Arial, Helvetica, sans-serif": 2,
+    "Arial": 9
+  },
+  "fontSizeCounts": {
+    "16px": 709,
+    "14px": 412,
+    "10px": 5,
+    "13px": 17,
+    "24px": 33,
+    "12px": 17,
+    "1px": 5,
+    "18px": 111,
+    "22px": 19,
+    "42px": 3,
+    "9px": 4,
+    "34px": 1,
+    "30px": 2,
+    "40px": 1,
+    "13.008px": 6,
+    "14.4px": 15,
+    "13.6px": 9,
+    "12.992px": 9,
+    "12.8px": 1,
+    "13.3333px": 9
+  },
+  "radiusCounts": {
+    "50%": 2,
+    "1px": 11,
+    "18px": 4,
+    "36px": 1,
+    "2.5px": 2,
+    "2px": 20,
+    "3px": 2,
+    "20px": 3,
+    "50px": 1,
+    "17px": 1,
+    "100px": 2
+  },
+  "shadowCounts": {
+    "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px": 1,
+    "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px": 4,
+    "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px": 5,
+    "rgba(0, 0, 0, 0.08) 0px 0px 2px 0px, rgba(0, 0, 0, 0.4) 0px 5px 10px -10px": 1,
+    "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px": 2,
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px": 1,
+    "rgb(153, 153, 153) 0px 2px 10px -3px": 1,
+    "rgb(199, 197, 199) -3px -3px 5px -2px": 1,
+    "rgb(199, 197, 199) 0px 0px 12px 2px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px": 2
+  },
+  "heroCandidates": [],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "heroHeadline": "Unsere Kliniken auf einen Blick",
+  "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+  "bodyInnerText": "Zur Navigation springen\nZum Inhalt springen\nJobs\nKontakt\nMedien\nDE\nFR\nEN\nHealthline\nKliniken\nÄrzte\nFachgebiete\nSuche\nKliniken und Zentren\nUnsere Kliniken auf einen Blick\nHirslanden in Ihrer Nähe Ambulante Operationszentren Medizinische Zentren Geburtskliniken Kliniken mit Notfall Alle Zentren und Institute\n\nIhre Gesundheit steht bei uns im Mittelpunkt. Dafür setzen wir uns täglich in unseren Kliniken, Radiologie- und fünf Radiotherapieinstituten sowie unseren ambulanten Chirurgiezentren und Notfallstationen ein.\n\nKliniken 16\nStichwort/Name\nAnwenden\nAndreasKlinik Cham Zug\nRigistrasse 1\n6330 Cham\n Telefon +41 41 784 07 84\n Notfall +41 41 784 01 44\nClinique Bois-Cerf\nAvenue d'Ouchy 31\n1006 Lausanne\n Telefon +41 21 619 69 69\nClinique Cecil\nAvenue Ruchonnet 53\n1003 Lausanne\n Telefon +41 21 310 50 00\n Notfall +41 21 310 50 30\nClinique des Grangettes\nChemin des Grangettes 7\n1224 Chêne-Bougeries\n Telefon +41 22 305 01 11\n Notfall +41 22 305 07 77\nHirslanden Clinique La Colline\nAvenue de Beau-Séjour 6\n1206 Genève\n Telefon +41 22 702 20 22\n Notfall +41 22 702 21 44\nHirslanden Klinik Aarau\nSchänisweg\n5001 Aarau\n Telefon +41 62 836 70 00\n Notfall +41 62 836 76 76\nHirslanden Klinik Birshof\nReinacherstrasse 28\n4142 Münchenstein\n Telefon +41 61 335 22 22\n Notfall +41 61 335 25 75\nHirslanden Klinik Im Park\nSeestrasse 220\n8027 Zürich\n Telefon +41 44 209 21 11\n Notfall +41 44 209 28 50\nHirslanden Klinik Linde\nBlumenrain 105\n2503 Biel\n Telefon +41 32 366 41 11\n Notfall +41 32 366 41 12\nKlinik Beau-Site\nSchänzlihalde 11\n3013 Bern\n Telefon +41 31 335 33 33\n Notfall +41 31 335 30 30\nKlinik Hirslanden\nWitellikerstrasse 40\n8032 Zürich\n Telefon + 41 44 387 21 11\n Notfall +41 44 387 35 35\nKlinik Permanence\nBümplizstrasse 83\n3018 Bern\n Telefon +41 31 990 41 11\n Notfall +41 31 990 41 11\nKlinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\n Telefon +41 41 208 32 32\n Notfall +41 41 208 44 44\nKlinik Stephanshorn\nBrauerstrasse 95\n9016 St.Gallen\n Telefon +41 71 282 71 11\n Notfall +41 71 282 74 74\nSalem-Spital\nSchänzlistrasse 39\n3013 Bern\n Telefon +41 31 337 60 00\n Notfall +41 31 335 35 35\nSt. Anna in Meggen\nKlinik St. Anna AG\n\nHuobmattstrasse 9\n6045 Meggen\n Telefon +41 41 559 60 00\nHIRSLANDEN-GRUPPE\n\n16 Kliniken, über 300 medizinische Zentren und Institute sowie über 3 000 Ärztinnen und Ärzte – Ihre Gesundheit steht bei uns im Mittelpunkt!\n\nFOLGEN SIE UNS\nZurück zum Seitenanfang\nHirslanden Home\nNotfallnummer\n144\nQuick Links\nBesucher-Informationen\nHirslanden Baby\nVersicherungsfragen\nInternationale Patienten\nKurse & Veranstaltungen\nGesundheitsvideos\nLeistungsangebot\nKliniken & Zentren\nHirslanden in Ihrer Region\nÄrzte und Ärztinnen finden\nHotellerie\nÜber uns\nHirslanden-Gruppe\nQualität\nJobs & Karriere\nMedien & News\nDatenschutz\nKontakt\n© Hirslanden-Gruppe 2026\nNutzungsbedingungen\nDatenschutz Website\nCookie Richtlinie\nImpressum\nWenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen. Cookie Policy\nCookie-Einstellungen\nAlle ablehnen Alle Cookies akzeptieren"
+}

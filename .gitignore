@@ -1,0 +1,7 @@
+node_modules/
+package-lock.json
+.DS_Store
+*.log
+# Heavy regenerable artifacts — re-create via the *.mjs scripts
+stardust/current/assets/screenshots/
+stardust/validation-screens/

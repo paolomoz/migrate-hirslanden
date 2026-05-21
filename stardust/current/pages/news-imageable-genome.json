@@ -1,0 +1,2687 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-05-20T16:17:39.548Z",
+    "waitMs": 2961,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "consentMethod": "button#onetrust-accept-btn-handler",
+    "url": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html"
+  },
+  "meta": {
+    "title": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik | Hirslanden",
+    "description": "Eine internationale Forschungsgruppe unter der Leitung von Prof. Dr. Martin Walter, Facharzt für Nuklearmedizin an der Hirslanden Klinik St. Anna, hat jenen Teil des menschlichen Genoms identifiziert, der sich mit der medizinischen Bildgebung erfassen lässt. Diesen Teil des Genoms nannten die Forschenden das «Imageable Genome». Die neuen Erkenntnisse bergen grosses Potenzial für die frühere Diagnose, genauere Lokalisierung und das bessere Verständnis vieler menschlicher Erkrankungen.",
+    "ogTitle": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik",
+    "ogDescription": "Eine internationale Forschungsgruppe unter der Leitung von Prof. Dr. Martin Walter, Facharzt für Nuklearmedizin an der Hirslanden Klinik St. Anna, hat jenen Teil des menschlichen Genoms identifiziert, der sich mit der medizinischen Bildgebung erfassen lässt. Diesen Teil des Genoms nannten die Forschenden das «Imageable Genome». Die neuen Erkenntnisse bergen grosses Potenzial für die frühere Diagnose, genauere Lokalisierung und das bessere Verständnis vieler menschlicher Erkrankungen.",
+    "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/Bild1?fmt=png-alpha&_ck=2023-11-22T14%3A01%3A19.440Z",
+    "lang": "de"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Über Hirslanden",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Download:",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Weitere Informationen:",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Datenschutz-Präferenz-Center",
+      "id": "ot-pc-title"
+    },
+    {
+      "level": 3,
+      "text": "Einwilligungspräferenzen verwalten",
+      "id": "ot-category-title"
+    },
+    {
+      "level": 4,
+      "text": "Cookies für Marketingzwecke",
+      "id": "ot-header-id-C0004"
+    },
+    {
+      "level": 4,
+      "text": "Unbedingt erforderliche Cookies",
+      "id": "ot-header-id-C0001"
+    },
+    {
+      "level": 4,
+      "text": "Funktionelle Cookies",
+      "id": "ot-header-id-C0003"
+    },
+    {
+      "level": 4,
+      "text": "Leistungs-Cookies",
+      "id": "ot-header-id-C0002"
+    },
+    {
+      "level": 3,
+      "text": "Cookie-Liste",
+      "id": null
+    }
+  ],
+  "landmarks": [
+    {
+      "tag": "header",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 348
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 63
+    },
+    {
+      "tag": "div",
+      "role": "menu",
+      "ariaLabel": null,
+      "innerTextLen": 7460
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 652
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 137
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 100
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 77
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Cookie banner",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Preference center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz-Präferenz-Center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "img",
+      "ariaLabel": "Firmenlogo",
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 2105
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 167
+    },
+    {
+      "tag": "p",
+      "role": "status",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 38
+    },
+    {
+      "tag": "div",
+      "role": "list",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "div",
+      "role": "listitem",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 83
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "#nav",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "#content",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override"
+    },
+    {
+      "label": "Notfall",
+      "href": "/de/corporate/notfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override  show-on-mobile logo-mobile"
+    },
+    {
+      "label": "Suche",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-search"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "/de/corporate/publications/patientengeschichten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Krebs",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "/de/corporate/kampagnen/arbeiten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "/de/corporate/ueber-uns/unternehmensportrait.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Together We Care",
+      "href": "/de/corporate/ueber-uns/together-we-care.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "/de/corporate/ueber-uns/forschung-lehre.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "/de/corporate/partneraerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "/de/corporate/fuer-interessierte-aerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "/de/corporate/zuweiser.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "/de/corporate/fort-und-weiterbildungsangebot.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "/de/corporate/fuer-unternehmen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "cug",
+      "href": "/de/corporate/cug.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über Hirslanden",
+      "href": "/de/corporate/medien-und-news/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fakten & Zahlen",
+      "href": "/de/corporate/medien-und-news/zahlen-fakten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Downloads",
+      "href": "/de/corporate/medien-und-news/bildmaterial-und-logos.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Geplanter Stellenabbau von administrativen Funktionen auf Gruppen-Ebene",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/geplanter-stellenabbau-administrative-funktionen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Konsultationsverfahren abgeschlossen",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/konsultationsverfahren-abgeschlossen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neue Leitung für  Clinique La Colline und Clinique des Grangettes",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/neue-leitung-clinique-la-colline-und-clinique-des-grangettes.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden einigt sich mit der CSS – vertragsloser Zustand beendet",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-einigt-sich-mit-der-css.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neue Partnerschaft zwischen  Athletissima und Hirslanden",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/athlethissima-partnerschaft.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden weiterhin Official Medical Partner von Swiss-Ski",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-weiterhin-official-medical-partner-von-swiss-ski.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Konzernleitung rückt näher an die Versorgungsregionen",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/kl-rueckt-naeher-an-vsr.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Erfolgreicher Abschluss der Studierenden aus Nicosia",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/erfolgreicher-abschluss-der-studierenden-aus-nicosia.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "mal ehrlich und Hirslanden Baby entlasten Eltern",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/mal-ehrlich-und-hirslanden-baby-entlasten-eltern.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden setzt Regionalisierung weiter um",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-setzt-regionalisierung-weiter-um.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Daniel Liedtke als neuer Verwaltungsratspräsident von Helsana nominiert",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/daniel-liedtke.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Personelle Veränderung in der Konzernleitung von Hirslanden",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/personelle-veraenderung-konzernleitung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neuer Chief Financial Officer ernannt",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/neuer-cfo.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neuausrichtung Hirslanden AndreasKlinik",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/neuausrichtung-andreasklinik.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden konzentriert Versorgung an der Klinik Stephanshorn",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/gesundheitscampus-st-gallen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Personelle Veränderung in der Konzernleitung von Hirslanden",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/personelle-veraenderung-konzernleitung-stephan-studer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gilles Rufenacht zum neuen CEO der Hirslanden-Gruppe ernannt",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/gilles-rufenacht-zum-ceo-ernannt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Swiss-LGBTI-Label",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/swiss-lgbti-label.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Mehdi Bensouda wird neuer Direktor der Hirslanden-Kliniken in Lausanne",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/direktion-lausanne-mehdi-bensouda.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Official Medical Partner von Corinne Suter",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/corinne-suter-medical-partner.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "LUCERNE TOOLBOX 3 - Ein digitaler Kompass bei Brustkrebs",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/lucerne-toolbox-3.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Erstes Symposium der Hirslanden Research Foundation",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news/symposium-hirslanden-research-foundation.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "The Imageable Genome | Nature Communications",
+      "href": "https://www.nature.com/articles/s41467-023-43123-3",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "Prof. Dr. med. Martin A. Walter",
+      "href": "/de/corporate/aerzte/4/prof-dr-med-martin-a-walter.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 388 75 85",
+      "href": "tel:+41443887585",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "medien\n@\nhirslanden.ch",
+      "href": "mailto:medien@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "#",
+      "isButton": false,
+      "classes": "footer_top-scroll"
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/",
+      "isButton": false,
+      "classes": "footer_logo"
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Quick Links",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hotellerie",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "/de/corporate/datenschutzerklaerung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "/de/corporate/cookie-richtlinie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Impressum",
+      "href": "/de/corporate/impressum.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "ot-cookie-policy-link"
+    },
+    {
+      "label": "Cookie-Einstellungen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle Cookies akzeptieren",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "privacy-notice-link"
+    },
+    {
+      "label": "Alle zulassen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Back Button",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-link-btn back-btn-handler"
+    },
+    {
+      "label": "Filter Icon",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Clear",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Apply",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Cancel",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-pc-refuse-all-handler"
+    },
+    {
+      "label": "Meine Auswahl bestätigen",
+      "href": null,
+      "isButton": true,
+      "classes": "save-preference-btn-handler onetrust-close-btn-handler"
+    }
+  ],
+  "links": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#nav",
+      "internal": true
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#content",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#sidebar",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/notfall.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Über uns",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "internal": false
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientengeschichten.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Krebs",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "internal": false
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "https://www.hirslanden.ch/de/corporate/kampagnen/arbeiten.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "internal": true
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "internal": true
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "internal": true
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/unternehmensportrait.html",
+      "internal": true
+    },
+    {
+      "label": "Together We Care",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/together-we-care.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "internal": true
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/forschung-lehre.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/partneraerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "internal": true
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/zuweiser.html",
+      "internal": true
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fort-und-weiterbildungsangebot.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-unternehmen.html",
+      "internal": true
+    },
+    {
+      "label": "cug",
+      "href": "https://www.hirslanden.ch/de/corporate/cug.html",
+      "internal": true
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Über Hirslanden",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Fakten & Zahlen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/zahlen-fakten.html",
+      "internal": true
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Downloads",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/bildmaterial-und-logos.html",
+      "internal": true
+    },
+    {
+      "label": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html",
+      "internal": true
+    },
+    {
+      "label": "Geplanter Stellenabbau von administrativen Funktionen auf Gruppen-Ebene",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/geplanter-stellenabbau-administrative-funktionen.html",
+      "internal": true
+    },
+    {
+      "label": "Konsultationsverfahren abgeschlossen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/konsultationsverfahren-abgeschlossen.html",
+      "internal": true
+    },
+    {
+      "label": "Neue Leitung für  Clinique La Colline und Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/neue-leitung-clinique-la-colline-und-clinique-des-grangettes.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden einigt sich mit der CSS – vertragsloser Zustand beendet",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-einigt-sich-mit-der-css.html",
+      "internal": true
+    },
+    {
+      "label": "Neue Partnerschaft zwischen  Athletissima und Hirslanden",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/athlethissima-partnerschaft.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden weiterhin Official Medical Partner von Swiss-Ski",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-weiterhin-official-medical-partner-von-swiss-ski.html",
+      "internal": true
+    },
+    {
+      "label": "Konzernleitung rückt näher an die Versorgungsregionen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/kl-rueckt-naeher-an-vsr.html",
+      "internal": true
+    },
+    {
+      "label": "Erfolgreicher Abschluss der Studierenden aus Nicosia",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/erfolgreicher-abschluss-der-studierenden-aus-nicosia.html",
+      "internal": true
+    },
+    {
+      "label": "mal ehrlich und Hirslanden Baby entlasten Eltern",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/mal-ehrlich-und-hirslanden-baby-entlasten-eltern.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden setzt Regionalisierung weiter um",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/hirslanden-setzt-regionalisierung-weiter-um.html",
+      "internal": true
+    },
+    {
+      "label": "Daniel Liedtke als neuer Verwaltungsratspräsident von Helsana nominiert",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/daniel-liedtke.html",
+      "internal": true
+    },
+    {
+      "label": "Personelle Veränderung in der Konzernleitung von Hirslanden",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/personelle-veraenderung-konzernleitung.html",
+      "internal": true
+    },
+    {
+      "label": "Neuer Chief Financial Officer ernannt",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/neuer-cfo.html",
+      "internal": true
+    },
+    {
+      "label": "Neuausrichtung Hirslanden AndreasKlinik",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/neuausrichtung-andreasklinik.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden konzentriert Versorgung an der Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/gesundheitscampus-st-gallen.html",
+      "internal": true
+    },
+    {
+      "label": "Personelle Veränderung in der Konzernleitung von Hirslanden",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/personelle-veraenderung-konzernleitung-stephan-studer.html",
+      "internal": true
+    },
+    {
+      "label": "Gemeinsam für mehr Qualität im Gesundheitswesen: Neues Pilotprojekt zur Erhebung",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/pilotprojekt-patientenergebnisse.html",
+      "internal": true
+    },
+    {
+      "label": "Gilles Rufenacht zum neuen CEO der Hirslanden-Gruppe ernannt",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/gilles-rufenacht-zum-ceo-ernannt.html",
+      "internal": true
+    },
+    {
+      "label": "Swiss-LGBTI-Label",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/swiss-lgbti-label.html",
+      "internal": true
+    },
+    {
+      "label": "Mehdi Bensouda wird neuer Direktor der Hirslanden-Kliniken in Lausanne",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/direktion-lausanne-mehdi-bensouda.html",
+      "internal": true
+    },
+    {
+      "label": "Official Medical Partner von Corinne Suter",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/corinne-suter-medical-partner.html",
+      "internal": true
+    },
+    {
+      "label": "LUCERNE TOOLBOX 3 - Ein digitaler Kompass bei Brustkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/lucerne-toolbox-3.html",
+      "internal": true
+    },
+    {
+      "label": "Erstes Symposium der Hirslanden Research Foundation",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/symposium-hirslanden-research-foundation.html",
+      "internal": true
+    },
+    {
+      "label": "Medienmitteilungen",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://mediclinic.scene7.com/is/image/mediclinic/Bild1?wid=464&fmt=png-alpha&_ck=2023-11-22T14%3A01%3A19.440Z",
+      "internal": false
+    },
+    {
+      "label": "The Imageable Genome | Nature Communications",
+      "href": "https://www.nature.com/articles/s41467-023-43123-3",
+      "internal": false
+    },
+    {
+      "label": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische",
+      "href": "https://www.hirslanden.ch/content/dam/corporate/downloads/de/media/news/231120_News_Hirslanden.pdf",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte/4/prof-dr-med-martin-a-walter.html",
+      "internal": true
+    },
+    {
+      "label": "Prof. Dr. med. Martin A. Walter",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte/4/prof-dr-med-martin-a-walter.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 388 75 85",
+      "href": "tel:+41443887585",
+      "internal": false
+    },
+    {
+      "label": "medien\n@\nhirslanden.ch",
+      "href": "mailto:medien@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.facebook.com/Hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.instagram.com/hirslanden/",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.tiktok.com/@hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://ch.linkedin.com/company/hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.youtube.com/user/Privatklinikgruppe",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://blog.hirslanden.ch/",
+      "internal": false
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/",
+      "internal": true
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "internal": false
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "https://www.hirslanden.ch/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "https://www.hirslanden.ch/de/corporate/datenschutzerklaerung.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "https://www.hirslanden.ch/de/corporate/cookie-richtlinie.html",
+      "internal": true
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.hirslanden.ch/de/corporate/impressum.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.onetrust.com/products/cookie-consent/",
+      "internal": false
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.hirslanden.ch/de/corporate/search.html",
+      "method": "GET",
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort...",
+          "ariaLabel": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 28.140625,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/Bild1?fmt=png-alpha&_ck=2023-11-22T14%3A01%3A19.440Z&wid=464&dpr=off",
+      "srcset": null,
+      "alt": "Von der Gen-Expression zum Bild.",
+      "width": 464,
+      "height": 502,
+      "rect": {
+        "x": 120,
+        "y": 1206.8125,
+        "w": 356.40625,
+        "h": 385.59375
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/4540829-prof-dr-med-martin-a-walter:1-1?wid=328&hei=328&fit=fit%2C1&_ck=1656930188656",
+      "srcset": null,
+      "alt": "4540829-prof-dr-med-martin-a-walter",
+      "width": 164,
+      "height": 164,
+      "rect": {
+        "x": 936,
+        "y": 753.75,
+        "w": 120,
+        "h": 120
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-claude-kaufmann-portrait:1-1?wid=240&hei=240&fit=fit%2C1&_ck=2023-10-02T09%3A12%3A00.496Z",
+      "srcset": null,
+      "alt": "hirslanden-claude-kaufmann-portrait",
+      "width": 120,
+      "height": 120,
+      "rect": {
+        "x": 936,
+        "y": 1003.734375,
+        "w": 120,
+        "h": 120
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden Home",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 3169.9375,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "srcset": null,
+      "alt": "Firmenlogo",
+      "width": 2042,
+      "height": 280,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "srcset": null,
+      "alt": "Powered by Onetrust",
+      "width": 568,
+      "height": 53,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bgs": [
+    {
+      "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-search.svg",
+      "tag": "input",
+      "cls": "type-ahead-search search-overlay-input",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "tag": "button",
+      "cls": "onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-ic",
+      "rect": {
+        "x": 662,
+        "y": 703.84375,
+        "w": 44,
+        "h": 44
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png",
+      "tag": "div",
+      "cls": "ot-floating-button__front custom-persistent-icon",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "innerTextLen": 1288,
+      "innerText": "Die Forschungsgruppe rund um Prof. Dr. Martin Walter konnte im menschlichen Erbgut insgesamt 1173 Gene identifizieren, die sie dem sogenannten «Imageable Genome» zurechnen. Von diesen Genen produzierte Eiweissmoleküle lassen sich in der Positronen-Emissions-Tomographie (PET) bildlich darstellen. Die PET ist ein bildgebendes Diagnoseverfahren der Nuklearmedizin, das Schnittbilder von lebenden Organismen erzeugt. Zur Identifikation der 1173 Gene entwickelten die Forschenden eine Methode, die menschliche und künstliche Intelligenz kombiniert und die gesamte bis anhin veröffentlichte medizinische Literatur «durchforstet» hat.\n\nIn einem zweiten Schritt haben die Forschenden die Rolle des «Imageable Genome» bei der Entstehung menschlicher Krankheiten erkundet. Hierzu hat die Forschungsgruppe die 1173 identifizierten Gene mit den individuellen Genomdaten von über 60’000 erkrankten Patientinnen und Patienten abgeglichen, mit einem Fokus auf neurologische, kardiologische und onkologische Erkrankungen. Dank diesem Abgleich ist es den Forschenden gelungen, für ein breites Spektrum menschlicher Krankheiten neue bildgebende Testmöglichkeiten mittels PET zu identifizieren. Diese können nun dabei helfen, Krankheiten besser zu diagnostizieren und lokalisieren sowie auch zu behandeln.",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1570,
+      "innerText": "Von der Gen-Expression zum Bild.\nPositronen-Emisions-Tomographie (PET) eines Patienten mit metastasiertem Prostata-Krebs. IDie Zellen des Prostata-Krebses exprimieren ein spezifisches Gen, an dessen Produkt ein radioaktives Molekül, ein sogenannter Radiotracer, binden kann. Dieser Radiotracer kann dann alle Ableger des Prostata-Krebses hoch-sensitiv aufspüren (Quelle: IRN, Hirslanden Klinik St. Anna).\n\n«Wir verstehen das «Imageable Genome» als einen Schlüssel, mit dem neue Erkenntnisse aus der Genomik für bildgebende Verfahren genutzt werden können», sagt Prof. Dr. Martin Walter, Leiter der Forschungsgruppe und Titularprofessor an der Universität Luzern.\n\n\nDie neuen Erkenntnisse beschreibt die Forschungsgruppe in dem Artikel «The Imageable Genome», der Mitte November in der Fachzeitschrift «Nature Communications» veröffentlicht wurde. Die Gruppe setzt sich zusammen aus Wissenschaftlerinnen und Wissenschaftlern der Universität Luzern, der Universitätsklinik Genf und der Universitätsklinik Madrid.\n\nDr. Dominique Kuhlen, Chief Clinical Officer der Hirslanden-Gruppe, freut sich über den Forschungserfolg: «Ich gratuliere Professor Walter und seinem Forschungsteam herzlich zu diesen neuen wissenschaftlichen Erkenntnissen. Ich freue mich sehr darüber, dass wir bei der Forschung zur künstlichen Intelligenz und Big Data in der Medizin vorne mit dabei sind. Ich gehe davon aus, dass die Patientinnen und Patienten der Hirslanden-Kliniken von dieser Entwicklungsarbeit sehr profitieren wer",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": "Über Hirslanden",
+      "innerTextLen": 1758,
+      "innerText": "Über Hirslanden\n\nHirslanden steht für eine qualitativ hochstehende, verantwortungsbewusste, vom einzelnen Menschen selbstbestimmte sowie effiziente integrierte Gesundheitsversorgung. Von der Geburt bis ins hohe Alter sowie von der Prävention bis zur Heilung – jederzeit, physisch und digital – konzentriert sich die Hirslanden-Gruppe gemeinsam mit privaten und öffentlichen Kooperationspartnern auf die Weiterentwicklung des «Continuum of Care».\n\nHirslanden differenziert sich im Markt als Systemanbieter mit erstklassiger medizinischer und Service-Qualität – gewährleistet durch hoch qualifizierte selbstständige Fachärztinnen und Fachärzte mit langjähriger Erfahrung, eine exzellente Pflege und erstklassige Services. Interdisziplinäre medizinische Kompetenzzentren, spezialisierte Institute und kompetente Kooperationspartner ermöglichen eine optimale und individuelle Diagnostik und Behandlung auch hochkomplexer Fälle sowohl stationär als auch ambulant.\n\nDie Hirslanden-Gruppe umfasst 17 Kliniken in 10 Kantonen, viele davon mit einer Notfallstation. Sie betreibt zudem 5 ambulante Operationszentren, 19 Radiologie- und 6 Radiotherapieinstitute. Die Gruppe zählt 2 886 Partnerärztinnen und Partnerärzte sowie 11 102 Mitarbeitende, davon 560 angestellte Ärztinnen und Ärzte. Hirslanden ist das grösste medizinische Netzwerk der Schweiz. Im Geschäftsjahr 2022/23 wurden per Stichtag 31.03.2023 in der Gruppe 111 107 Patientinnen und Patienten an 465 105 Pflegetagen stationär behandelt. Der Patien",
+      "cls": "text section"
+    },
+    {
+      "heading": "Download:",
+      "innerTextLen": 130,
+      "innerText": "Download:\nIdentifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik\n\nPDF | 174.93 KB",
+      "cls": "download section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 120,
+      "innerText": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik\n\nPDF | 174.93 KB",
+      "cls": "item section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 60,
+      "innerText": "Prof. Dr. med. Martin A. Walter\nFacharzt für: Nuklearmedizin",
+      "cls": "person section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": "Weitere Informationen:",
+      "innerTextLen": 186,
+      "innerText": "Weitere Informationen:\nHead Newsroom & Media Relations\nDr. Claude Kaufmann\nHirslanden AG\nCorporate Office\nBoulevard Lilienthal 2\nCH-8152 Glattpark\n+41 44 388 75 85\nmedien\n@\nhirslanden.ch",
+      "cls": "person section"
+    },
+    {
+      "heading": "Einwilligungspräferenzen verwalten",
+      "innerTextLen": 2105,
+      "innerText": "Einwilligungspräferenzen verwaltenCookies für Marketingzwecke  Cookies für Marketingzwecke Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.Unbedingt erforderliche CookiesImmer aktivDiese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.Funktionelle Cookies  Funktionelle Cookies Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren eini",
+      "cls": "ot-sdk-row ot-cat-grp"
+    },
+    {
+      "heading": "Cookie-Liste",
+      "innerTextLen": 167,
+      "innerText": "Back ButtonCookie-Liste Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-hide ot-hosts-ui ot-pc-scrollbar"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 38,
+      "innerText": "Clear checkbox label labelApply Cancel",
+      "cls": ""
+    },
+    {
+      "heading": null,
+      "innerTextLen": 83,
+      "innerText": "Consent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-host-cnt ot-pc-scrollbar"
+    }
+  ],
+  "bodyParas": [
+    "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.",
+    "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei.",
+    "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+  ],
+  "faqs": [
+    {
+      "q": "Cookies für Marketingzwecke",
+      "a": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben."
+    },
+    {
+      "q": "Unbedingt erforderliche Cookies",
+      "a": "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten."
+    },
+    {
+      "q": "Funktionelle Cookies",
+      "a": "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei."
+    },
+    {
+      "q": "Leistungs-Cookies",
+      "a": "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+    }
+  ],
+  "colorCounts": {
+    "rgb(0, 0, 0)": 73,
+    "rgb(83, 76, 70)": 605,
+    "rgb(0, 148, 212)": 70,
+    "rgb(255, 255, 255)": 32,
+    "rgba(0, 0, 0, 0)": 4,
+    "rgb(247, 246, 245)": 11,
+    "rgb(244, 58, 17)": 6,
+    "rgb(208, 202, 198)": 21,
+    "rgb(247, 247, 246)": 4,
+    "rgb(0, 148, 211)": 4,
+    "rgba(230, 245, 251, 0.6)": 1,
+    "rgb(182, 173, 165)": 1,
+    "rgb(114, 102, 91)": 13,
+    "rgb(240, 239, 237)": 1,
+    "rgba(0, 0, 0, 0.5)": 1,
+    "rgb(88, 89, 91)": 32,
+    "rgb(85, 85, 85)": 16,
+    "rgb(249, 255, 250)": 1,
+    "rgb(39, 69, 92)": 8,
+    "rgb(118, 118, 118)": 3,
+    "rgb(233, 233, 233)": 4,
+    "rgb(56, 96, 190)": 2,
+    "rgb(105, 105, 105)": 1,
+    "rgb(244, 244, 244)": 1,
+    "rgb(101, 101, 101)": 2,
+    "rgb(106, 170, 228)": 1
+  },
+  "fontCounts": {
+    "\"Times New Roman\"": 63,
+    "Metropolis, Arial, sans-serif": 588,
+    "Metropolis, Arial, Helvetica, sans-serif": 164,
+    "sans-serif": 4,
+    "Metropolis": 1,
+    "Metropolis-Medium, Arial, Helvetica, sans-serif": 2,
+    "Arial": 9
+  },
+  "fontSizeCounts": {
+    "16px": 333,
+    "14px": 273,
+    "10px": 5,
+    "13px": 14,
+    "24px": 31,
+    "12px": 17,
+    "1px": 4,
+    "18px": 94,
+    "22px": 5,
+    "42px": 3,
+    "32px": 1,
+    "48px": 1,
+    "40px": 1,
+    "13.008px": 6,
+    "14.4px": 15,
+    "13.6px": 9,
+    "12.992px": 9,
+    "12.8px": 1,
+    "13.3333px": 9
+  },
+  "radiusCounts": {
+    "50%": 4,
+    "1px": 11,
+    "18px": 4,
+    "2.5px": 2,
+    "2px": 20,
+    "3px": 2,
+    "20px": 3,
+    "50px": 1,
+    "17px": 1,
+    "100px": 2
+  },
+  "shadowCounts": {
+    "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px": 1,
+    "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px": 4,
+    "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px": 5,
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px": 1,
+    "rgb(153, 153, 153) 0px 2px 10px -3px": 1,
+    "rgb(199, 197, 199) -3px -3px 5px -2px": 1,
+    "rgb(199, 197, 199) 0px 0px 12px 2px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px": 2
+  },
+  "heroCandidates": [],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "heroHeadline": "Identifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik",
+  "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+  "bodyInnerText": "Zur Navigation springen\nZum Inhalt springen\nJobs\nKontakt\nMedien\nHealthline\nKliniken\nÄrzte\nFachgebiete\nSuche\nMedien & News\nMedienmitteilungen\nIdentifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik\nIdentifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik\nNews vom 20.11.2023\n\nEine internationale Forschungsgruppe unter der Leitung von Prof. Dr. Martin Walter, Facharzt für Nuklearmedizin an der Hirslanden Klinik St. Anna, hat jenen Teil des menschlichen Genoms identifiziert, der sich mit der medizinischen Bildgebung erfassen lässt. Diesen Teil des Genoms nannten die Forschenden das «Imageable Genome». Die neuen Erkenntnisse bergen grosses Potenzial für die frühere Diagnose, genauere Lokalisierung und das bessere Verständnis vieler menschlicher Erkrankungen.\n\nDie Forschungsgruppe rund um Prof. Dr. Martin Walter konnte im menschlichen Erbgut insgesamt 1173 Gene identifizieren, die sie dem sogenannten «Imageable Genome» zurechnen. Von diesen Genen produzierte Eiweissmoleküle lassen sich in der Positronen-Emissions-Tomographie (PET) bildlich darstellen. Die PET ist ein bildgebendes Diagnoseverfahren der Nuklearmedizin, das Schnittbilder von lebenden Organismen erzeugt. Zur Identifikation der 1173 Gene entwickelten die Forschenden eine Methode, die menschliche und künstliche Intelligenz kombiniert und die gesamte bis anhin veröffentlichte medizinische Literatur «durchforstet» hat.\n\nIn einem zweiten Schritt haben die Forschenden die Rolle des «Imageable Genome» bei der Entstehung menschlicher Krankheiten erkundet. Hierzu hat die Forschungsgruppe die 1173 identifizierten Gene mit den individuellen Genomdaten von über 60’000 erkrankten Patientinnen und Patienten abgeglichen, mit einem Fokus auf neurologische, kardiologische und onkologische Erkrankungen. Dank diesem Abgleich ist es den Forschenden gelungen, für ein breites Spektrum menschlicher Krankheiten neue bildgebende Testmöglichkeiten mittels PET zu identifizieren. Diese können nun dabei helfen, Krankheiten besser zu diagnostizieren und lokalisieren sowie auch zu behandeln.\n\nVon der Gen-Expression zum Bild.\nPositronen-Emisions-Tomographie (PET) eines Patienten mit metastasiertem Prostata-Krebs. IDie Zellen des Prostata-Krebses exprimieren ein spezifisches Gen, an dessen Produkt ein radioaktives Molekül, ein sogenannter Radiotracer, binden kann. Dieser Radiotracer kann dann alle Ableger des Prostata-Krebses hoch-sensitiv aufspüren (Quelle: IRN, Hirslanden Klinik St. Anna).\n\n«Wir verstehen das «Imageable Genome» als einen Schlüssel, mit dem neue Erkenntnisse aus der Genomik für bildgebende Verfahren genutzt werden können», sagt Prof. Dr. Martin Walter, Leiter der Forschungsgruppe und Titularprofessor an der Universität Luzern.\n\n\nDie neuen Erkenntnisse beschreibt die Forschungsgruppe in dem Artikel «The Imageable Genome», der Mitte November in der Fachzeitschrift «Nature Communications» veröffentlicht wurde. Die Gruppe setzt sich zusammen aus Wissenschaftlerinnen und Wissenschaftlern der Universität Luzern, der Universitätsklinik Genf und der Universitätsklinik Madrid.\n\nDr. Dominique Kuhlen, Chief Clinical Officer der Hirslanden-Gruppe, freut sich über den Forschungserfolg: «Ich gratuliere Professor Walter und seinem Forschungsteam herzlich zu diesen neuen wissenschaftlichen Erkenntnissen. Ich freue mich sehr darüber, dass wir bei der Forschung zur künstlichen Intelligenz und Big Data in der Medizin vorne mit dabei sind. Ich gehe davon aus, dass die Patientinnen und Patienten der Hirslanden-Kliniken von dieser Entwicklungsarbeit sehr profitieren werden.»\n\nOpen Access-Abruf: The Imageable Genome | Nature Communications\n\nÜber Hirslanden\n\nHirslanden steht für eine qualitativ hochstehende, verantwortungsbewusste, vom einzelnen Menschen selbstbestimmte sowie effiziente integrierte Gesundheitsversorgung. Von der Geburt bis ins hohe Alter sowie von der Prävention bis zur Heilung – jederzeit, physisch und digital – konzentriert sich die Hirslanden-Gruppe gemeinsam mit privaten und öffentlichen Kooperationspartnern auf die Weiterentwicklung des «Continuum of Care».\n\nHirslanden differenziert sich im Markt als Systemanbieter mit erstklassiger medizinischer und Service-Qualität – gewährleistet durch hoch qualifizierte selbstständige Fachärztinnen und Fachärzte mit langjähriger Erfahrung, eine exzellente Pflege und erstklassige Services. Interdisziplinäre medizinische Kompetenzzentren, spezialisierte Institute und kompetente Kooperationspartner ermöglichen eine optimale und individuelle Diagnostik und Behandlung auch hochkomplexer Fälle sowohl stationär als auch ambulant.\n\nDie Hirslanden-Gruppe umfasst 17 Kliniken in 10 Kantonen, viele davon mit einer Notfallstation. Sie betreibt zudem 5 ambulante Operationszentren, 19 Radiologie- und 6 Radiotherapieinstitute. Die Gruppe zählt 2 886 Partnerärztinnen und Partnerärzte sowie 11 102 Mitarbeitende, davon 560 angestellte Ärztinnen und Ärzte. Hirslanden ist das grösste medizinische Netzwerk der Schweiz. Im Geschäftsjahr 2022/23 wurden per Stichtag 31.03.2023 in der Gruppe 111 107 Patientinnen und Patienten an 465 105 Pflegetagen stationär behandelt. Der Patientenmix setzt sich aus 51,7 % grundversicherten Patientinnen und Patienten, 27,5 % halbprivat und 20,8 % privat Versicherten zusammen. Die Hirslanden-Gruppe formierte sich 1990 aus dem Zusammenschluss mehrerer Kliniken und ist heute Teil der Mediclinic Group.\n\nDownload:\nIdentifikation des «Imageable Genome» eröffnet neue Ansätze für die medizinische bildgebende Diagnostik\n\nPDF | 174.93 KB\n\nProf. Dr. med. Martin A. Walter\nFacharzt für: Nuklearmedizin\nWeitere Informationen:\nHead Newsroom & Media Relations\nDr. Claude Kaufmann\nHirslanden AG\nCorporate Office\nBoulevard Lilienthal 2\nCH-8152 Glattpark\n+41 44 388 75 85\nmedien\n@\nhirslanden.ch\nHIRSLANDEN-GRUPPE\n\n16 Kliniken, über 300 medizinische Zentren und Institute sowie über 3 000 Ärztinnen und Ärzte – Ihre Gesundheit steht bei uns im Mittelpunkt!\n\nFOLGEN SIE UNS\nZurück zum Seitenanfang\nHirslanden Home\nNotfallnummer\n144\nQuick Links\nBesucher-Informationen\nHirslanden Baby\nVersicherungsfragen\nInternationale Patienten\nKurse & Veranstaltungen\nGesundheitsvideos\nLeistungsangebot\nKliniken & Zentren\nHirslanden in Ihrer Region\nÄrzte und Ärztinnen finden\nHotellerie\nÜber uns\nHirslanden-Gruppe\nQualität\nJobs & Karriere\nMedien & News\nDatenschutz\nKontakt\n© Hirslanden-Gruppe 2026\nNutzungsbedingungen\nDatenschutz Website\nCookie Richtlinie\nImpressum\nWenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen. Cookie Policy\nCookie-Einstellungen\nAlle ablehnen Alle Cookies akzeptieren"
+}

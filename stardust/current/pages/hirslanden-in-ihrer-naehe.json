@@ -1,0 +1,5828 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-05-20T16:17:13.798Z",
+    "waitMs": 2876,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "consentMethod": "button#onetrust-accept-btn-handler",
+    "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html"
+  },
+  "meta": {
+    "title": "Hirslanden in Ihrer Nähe | Hirslanden",
+    "description": "Ihre Gesundheit steht bei uns im Mittelpunkt. Dafür setzten wir uns in über 10 Kantonen in der Schweiz ein und bieten Ihnen in unseren Kliniken ein breites medizinisches Angebot.",
+    "ogTitle": "Hirslanden in Ihrer Nähe",
+    "ogDescription": "Ihre Gesundheit steht bei uns im Mittelpunkt. Dafür setzten wir uns in über 10 Kantonen in der Schweiz ein und bieten Ihnen in unseren Kliniken ein breites medizinisches Angebot.",
+    "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-praxiszentren?_ck=1616237509447",
+    "lang": "de"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Hirslanden in Ihrer Nähe",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Notfall?",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Unsere Kliniken, Zentren und Institute in der Schweiz",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Birshof",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Bois-Cerf",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Cecil",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique des Grangettes",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Clinique La Colline",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Aarau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Hirslanden",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Im Park",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Linde",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AndreasKlinik Cham Zug",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Beau-Site",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Permanence",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Stephanshorn",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ambulantes OPERAtionszentrum St.Gallen",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden OPERA Bern",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden OPERA Zumikon",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Operationszentrum Bellaria",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ambulantes Operationszentrum / Tagesklinik",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Medical Center Wankdorf",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Birshof",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Bois-Cerf",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique Cecil",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Clinique des Grangettes",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Clinique La Colline",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Aarau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Hirslanden",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Im Park",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden Klinik Linde",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "AndreasKlinik Cham Zug",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Beau-Site",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Permanence",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik Stephanshorn",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ambulantes OPERAtionszentrum St.Gallen",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden OPERA Bern",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Hirslanden OPERA Zumikon",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Operationszentrum Bellaria",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Ambulantes Operationszentrum / Tagesklinik",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Medical Center Wankdorf",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Datenschutz-Präferenz-Center",
+      "id": "ot-pc-title"
+    },
+    {
+      "level": 3,
+      "text": "Einwilligungspräferenzen verwalten",
+      "id": "ot-category-title"
+    },
+    {
+      "level": 4,
+      "text": "Cookies für Marketingzwecke",
+      "id": "ot-header-id-C0004"
+    },
+    {
+      "level": 4,
+      "text": "Unbedingt erforderliche Cookies",
+      "id": "ot-header-id-C0001"
+    },
+    {
+      "level": 4,
+      "text": "Funktionelle Cookies",
+      "id": "ot-header-id-C0003"
+    },
+    {
+      "level": 4,
+      "text": "Leistungs-Cookies",
+      "id": "ot-header-id-C0002"
+    },
+    {
+      "level": 3,
+      "text": "Cookie-Liste",
+      "id": null
+    }
+  ],
+  "landmarks": [
+    {
+      "tag": "header",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 187
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 72
+    },
+    {
+      "tag": "div",
+      "role": "menu",
+      "ariaLabel": null,
+      "innerTextLen": 7596
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 738
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 652
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 137
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 100
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 77
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Cookie banner",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Preference center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz-Präferenz-Center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "img",
+      "ariaLabel": "Firmenlogo",
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 2105
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 167
+    },
+    {
+      "tag": "p",
+      "role": "status",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 38
+    },
+    {
+      "tag": "div",
+      "role": "list",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "div",
+      "role": "listitem",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 83
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "#nav",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "#content",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/cliniques-et-centres/hirslanden-pres-de-chez-vous.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/hospitals-and-centres/hirslanden-near-you.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override"
+    },
+    {
+      "label": "Notfall",
+      "href": "/de/corporate/notfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/cliniques-et-centres/hirslanden-pres-de-chez-vous.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/hospitals-and-centres/hirslanden-near-you.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override  show-on-mobile logo-mobile"
+    },
+    {
+      "label": "Suche",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-search"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "/de/corporate/publications/patientengeschichten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Krebs",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "/de/corporate/kampagnen/arbeiten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "/de/corporate/ueber-uns/unternehmensportrait.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Together We Care",
+      "href": "/de/corporate/ueber-uns/together-we-care.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "/de/corporate/ueber-uns/forschung-lehre.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "/de/corporate/partneraerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "/de/corporate/fuer-interessierte-aerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "/de/corporate/zuweiser.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "/de/corporate/fort-und-weiterbildungsangebot.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "/de/corporate/fuer-unternehmen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "cug",
+      "href": "/de/corporate/cug.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ambulante Operationszentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/medizinische-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Alle Zentren und Institute",
+      "href": "/de/corporate/kliniken-und-zentren/institute.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "back",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Reinacherstrasse 28\n          4142 Münchenstein",
+      "href": "/de/klinik-birshof/archive/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 25 75 (Notfall)",
+      "href": "tel:+41613352575",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-birshof@hirslanden.ch;",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Birshof",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue d'Ouchy 31\n1006 Lausanne",
+      "href": "/de/clinique-bois-cerf/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-boiscerf@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Clinique Bois-Cerf",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue Ruchonnet 53\n1003 Lausanne",
+      "href": "/de/clinique-cecil/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 30 (Notfall)",
+      "href": "tel:+41213105030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-cecil@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Clinique Cecil",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "/de/clinique-des-grangettes/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Chemin des Grangettes 7\n1224 Chêne-Bougeries",
+      "href": "/de/clinique-des-grangettes/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 07 77 (Notfall)",
+      "href": "tel:+41223050777",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@grangettes.ch",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "Zur Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "/de/clinique-la-colline/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue de Beau-Séjour 6\n1206 Genève",
+      "href": "/de/clinique-la-colline/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 21 44 (Notfall)",
+      "href": "tel:+41227022144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@lacolline.ch",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "Zur Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schänisweg\n5001 Aarau",
+      "href": "/de/hirslanden-klinik-aarau/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 76 76 (Notfall)",
+      "href": "tel:+41628367676",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-aarau@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Aarau",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Witellikerstrasse 40\n          8032 Zürich",
+      "href": "/de/klinik-hirslanden/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 35 35 (Notfall)",
+      "href": "tel:+41443873535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-hirslanden@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Hirslanden",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seestrasse 220\n          8027 Zürich",
+      "href": "https://www.google.ch/maps/place/Hirslanden+Klinik+Im+Park/@47.3526742,8.5294549,17z/data=!3m1!4b1!4m5!3m4!1s0x479009e3df5af7fd:0x5b9caa426a3b4aee!8m2!3d47.3526706!4d8.5316489",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 28 50 (Notfall)",
+      "href": "tel:+41442092850",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-impark@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Im Park",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blumenrain 105\n          2503 Biel",
+      "href": "/de/klinik-linde/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 12 (Notfall)",
+      "href": "tel:+41323664112",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-linde@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Linde",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "/de/andreasklinik-cham-zug/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rigistrasse 1\n          6330 Cham",
+      "href": "/de/andreasklinik-cham-zug/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 01 44 (Notfall)",
+      "href": "tel:+41417840144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.andreasklinik@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schänzlihalde 11\n           3013 Bern",
+      "href": "/de/klinik-beau-site/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 30 30 (Notfall)",
+      "href": "tel:+41313353030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.beau-site@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Beau-Site",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bümplizstrasse 83\n          3018 Bern",
+      "href": "/de/klinik-permanence/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11  (Notfall)",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.permanence@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Permanence",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "/content/salem-spital/de_bk/home",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "/content/salem-spital/de_bk/home",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "/de/klinik-st--anna/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "St. Anna-Strasse 32\n          6006 Luzern",
+      "href": "/de/klinik-st--anna/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 44 44 (Notfall)",
+      "href": "tel:+41412084444",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-stanna@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "/de/klinik-stephanshorn/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brauerstrasse 95\n          9016 St.Gallen",
+      "href": "/de/klinik-stephanshorn/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 74 74 (Notfall)",
+      "href": "tel:+41712827474",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik.stephanshorn@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Ambulantes OPERAtionszentrum St.Gallen",
+      "href": "/de/ambulantes-operationszentrum-st-gallen/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schuppisstrasse 10\n9016 St. Gallen",
+      "href": "/de/ambulantes-operationszentrum-st-gallen/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 525 44 70",
+      "href": "tel:+41715254470",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-stgallen@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-st-gallen.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden OPERA Bern",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/739.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nordring 4 / Eingang: Viktoriarain\n        3013 Bern",
+      "href": "/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 555 26 00",
+      "href": "tel:+41315552600",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-bern@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden OPERA Zumikon",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/737.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morgental 35\n        8126 Zumikon",
+      "href": "/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 43 222 31 22",
+      "href": "tel:+41432223122",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-zumikon@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Operationszentrum Bellaria",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/29.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bellariastrasse 38\n        8038 Zürich",
+      "href": "/de/klinik-im-park/centers/operationszentrum-bellaria/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 25 25",
+      "href": "tel:+41442092525",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:ozb.Impark@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Ambulantes Operationszentrum / Tagesklinik",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/558.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 556 62 30",
+      "href": "tel:+41415566230",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:%20osu.stanna@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Operationszentrum St.Anna im Bahnhof",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/centers/ambulantes-operationszentrum.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Medical Center Wankdorf",
+      "href": "/de/medical-center-wankdorf/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Papiermühlestrasse 79\n          3014 Bern",
+      "href": "/de/medical-center-wankdorf/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 525 98 00",
+      "href": "tel:+41315259800",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:medicalcenterwankdorf@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Reinacherstrasse 28\n          4142 Münchenstein",
+      "href": "/de/klinik-birshof/archive/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 61 335 25 75 (Notfall)",
+      "href": "tel:+41613352575",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-birshof@hirslanden.ch;",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Birshof",
+      "href": "/de/klinik-birshof/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue d'Ouchy 31\n1006 Lausanne",
+      "href": "/de/clinique-bois-cerf/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-boiscerf@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Clinique Bois-Cerf",
+      "href": "/de/clinique-bois-cerf/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue Ruchonnet 53\n1003 Lausanne",
+      "href": "/de/clinique-cecil/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 21 310 50 30 (Notfall)",
+      "href": "tel:+41213105030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-cecil@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Clinique Cecil",
+      "href": "/de/clinique-cecil/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "/de/clinique-des-grangettes/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Chemin des Grangettes 7\n1224 Chêne-Bougeries",
+      "href": "/de/clinique-des-grangettes/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 305 07 77 (Notfall)",
+      "href": "tel:+41223050777",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@grangettes.ch",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "Zur Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "/de/clinique-la-colline/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Avenue de Beau-Séjour 6\n1206 Genève",
+      "href": "/de/clinique-la-colline/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 22 702 21 44 (Notfall)",
+      "href": "tel:+41227022144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@lacolline.ch",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "Zur Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schänisweg\n5001 Aarau",
+      "href": "/de/hirslanden-klinik-aarau/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 76 76 (Notfall)",
+      "href": "tel:+41628367676",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-aarau@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Aarau",
+      "href": "/de/hirslanden-klinik-aarau/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Witellikerstrasse 40\n          8032 Zürich",
+      "href": "/de/klinik-hirslanden/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 35 35 (Notfall)",
+      "href": "tel:+41443873535",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-hirslanden@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Hirslanden",
+      "href": "/de/klinik-hirslanden/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seestrasse 220\n          8027 Zürich",
+      "href": "https://www.google.ch/maps/place/Hirslanden+Klinik+Im+Park/@47.3526742,8.5294549,17z/data=!3m1!4b1!4m5!3m4!1s0x479009e3df5af7fd:0x5b9caa426a3b4aee!8m2!3d47.3526706!4d8.5316489",
+      "isButton": false,
+      "classes": "hir-ext-link"
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 28 50 (Notfall)",
+      "href": "tel:+41442092850",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-impark@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Im Park",
+      "href": "/de/klinik-im-park/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blumenrain 105\n          2503 Biel",
+      "href": "/de/klinik-linde/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 12 (Notfall)",
+      "href": "tel:+41323664112",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-linde@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Hirslanden Klinik Linde",
+      "href": "/de/klinik-linde/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "/de/andreasklinik-cham-zug/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rigistrasse 1\n          6330 Cham",
+      "href": "/de/andreasklinik-cham-zug/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 784 01 44 (Notfall)",
+      "href": "tel:+41417840144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.andreasklinik@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schänzlihalde 11\n           3013 Bern",
+      "href": "/de/klinik-beau-site/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 335 30 30 (Notfall)",
+      "href": "tel:+41313353030",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.beau-site@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Beau-Site",
+      "href": "/de/klinik-beau-site/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bümplizstrasse 83\n          3018 Bern",
+      "href": "/de/klinik-permanence/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 990 41 11  (Notfall)",
+      "href": "tel:+41319904111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.permanence@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Permanence",
+      "href": "/de/klinik-permanence/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "/content/salem-spital/de_bk/home",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "/content/salem-spital/de_bk/home",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "/de/klinik-st--anna/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "St. Anna-Strasse 32\n          6006 Luzern",
+      "href": "/de/klinik-st--anna/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 44 44 (Notfall)",
+      "href": "tel:+41412084444",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-stanna@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "/de/klinik-stephanshorn/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brauerstrasse 95\n          9016 St.Gallen",
+      "href": "/de/klinik-stephanshorn/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 74 74 (Notfall)",
+      "href": "tel:+41712827474",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik.stephanshorn@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zur Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Ambulantes OPERAtionszentrum St.Gallen",
+      "href": "/de/ambulantes-operationszentrum-st-gallen/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schuppisstrasse 10\n9016 St. Gallen",
+      "href": "/de/ambulantes-operationszentrum-st-gallen/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 525 44 70",
+      "href": "tel:+41715254470",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-stgallen@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-st-gallen.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden OPERA Bern",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/739.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nordring 4 / Eingang: Viktoriarain\n        3013 Bern",
+      "href": "/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 555 26 00",
+      "href": "tel:+41315552600",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-bern@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Hirslanden OPERA Zumikon",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/737.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morgental 35\n        8126 Zumikon",
+      "href": "/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 43 222 31 22",
+      "href": "tel:+41432223122",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-zumikon@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum OPERAtionszentrum Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Operationszentrum Bellaria",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/29.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bellariastrasse 38\n        8038 Zürich",
+      "href": "/de/klinik-im-park/centers/operationszentrum-bellaria/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 25 25",
+      "href": "tel:+41442092525",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:ozb.Impark@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Ambulantes Operationszentrum / Tagesklinik",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/558.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 556 62 30",
+      "href": "tel:+41415566230",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:%20osu.stanna@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Operationszentrum St.Anna im Bahnhof",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/centers/ambulantes-operationszentrum.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Medical Center Wankdorf",
+      "href": "/de/medical-center-wankdorf/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Papiermühlestrasse 79\n          3014 Bern",
+      "href": "/de/medical-center-wankdorf/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 525 98 00",
+      "href": "tel:+41315259800",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:medicalcenterwankdorf@hirslanden.ch",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zum Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "isButton": true,
+      "classes": "button"
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "#",
+      "isButton": false,
+      "classes": "footer_top-scroll"
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/",
+      "isButton": false,
+      "classes": "footer_logo"
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Quick Links",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hotellerie",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "/de/corporate/datenschutzerklaerung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "/de/corporate/cookie-richtlinie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Impressum",
+      "href": "/de/corporate/impressum.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "ot-cookie-policy-link"
+    },
+    {
+      "label": "Cookie-Einstellungen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle Cookies akzeptieren",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "privacy-notice-link"
+    },
+    {
+      "label": "Alle zulassen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Back Button",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-link-btn back-btn-handler"
+    },
+    {
+      "label": "Filter Icon",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Clear",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Apply",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Cancel",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-pc-refuse-all-handler"
+    },
+    {
+      "label": "Meine Auswahl bestätigen",
+      "href": null,
+      "isButton": true,
+      "classes": "save-preference-btn-handler onetrust-close-btn-handler"
+    }
+  ],
+  "links": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#nav",
+      "internal": true
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#content",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/cliniques-et-centres/hirslanden-pres-de-chez-vous.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/hospitals-and-centres/hirslanden-near-you.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#sidebar",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/notfall.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Über uns",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/cliniques-et-centres/hirslanden-pres-de-chez-vous.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/hospitals-and-centres/hirslanden-near-you.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "internal": false
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientengeschichten.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Krebs",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "internal": false
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "https://www.hirslanden.ch/de/corporate/kampagnen/arbeiten.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "internal": true
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "internal": true
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "internal": true
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/unternehmensportrait.html",
+      "internal": true
+    },
+    {
+      "label": "Together We Care",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/together-we-care.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "internal": true
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/forschung-lehre.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/partneraerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "internal": true
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/zuweiser.html",
+      "internal": true
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fort-und-weiterbildungsangebot.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-unternehmen.html",
+      "internal": true
+    },
+    {
+      "label": "cug",
+      "href": "https://www.hirslanden.ch/de/corporate/cug.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Operationszentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/medizinische-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Alle Zentren und Institute",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/institute.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall?\n\nDie meisten Hirslanden-Kliniken verfügen über eine Notfallstation. Hie",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "back",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "Reinacherstrasse 28\n          4142 Münchenstein",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/archive/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "internal": false
+    },
+    {
+      "label": "+41 61 335 25 75 (Notfall)",
+      "href": "tel:+41613352575",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-birshof@hirslanden.ch;",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Birshof",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue d'Ouchy 31\n1006 Lausanne",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-boiscerf@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique Bois-Cerf",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue Ruchonnet 53\n1003 Lausanne",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "internal": false
+    },
+    {
+      "label": "+41 21 310 50 30 (Notfall)",
+      "href": "tel:+41213105030",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-cecil@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique Cecil",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "Chemin des Grangettes 7\n1224 Chêne-Bougeries",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "internal": false
+    },
+    {
+      "label": "+41 22 305 07 77 (Notfall)",
+      "href": "tel:+41223050777",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@grangettes.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue de Beau-Séjour 6\n1206 Genève",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "internal": false
+    },
+    {
+      "label": "+41 22 702 21 44 (Notfall)",
+      "href": "tel:+41227022144",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@lacolline.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schänisweg\n5001 Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "internal": false
+    },
+    {
+      "label": "+41 62 836 76 76 (Notfall)",
+      "href": "tel:+41628367676",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-aarau@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "Witellikerstrasse 40\n          8032 Zürich",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 387 35 35 (Notfall)",
+      "href": "tel:+41443873535",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-hirslanden@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Hirslanden",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "Seestrasse 220\n          8027 Zürich",
+      "href": "https://www.google.ch/maps/place/Hirslanden+Klinik+Im+Park/@47.3526742,8.5294549,17z/data=!3m1!4b1!4m5!3m4!1s0x479009e3df5af7fd:0x5b9caa426a3b4aee!8m2!3d47.3526706!4d8.5316489",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 28 50 (Notfall)",
+      "href": "tel:+41442092850",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-impark@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Im Park",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "Blumenrain 105\n          2503 Biel",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "internal": false
+    },
+    {
+      "label": "+41 32 366 41 12 (Notfall)",
+      "href": "tel:+41323664112",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-linde@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Linde",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "Rigistrasse 1\n          6330 Cham",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "internal": false
+    },
+    {
+      "label": "+41 41 784 01 44 (Notfall)",
+      "href": "tel:+41417840144",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.andreasklinik@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schänzlihalde 11\n           3013 Bern",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 30 30 (Notfall)",
+      "href": "tel:+41313353030",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.beau-site@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Beau-Site",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "Bümplizstrasse 83\n          3018 Bern",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "+41 31 990 41 11  (Notfall)",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.permanence@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Permanence",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "https://www.hirslanden.ch/content/salem-spital/de_bk/home",
+      "internal": true
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "https://www.hirslanden.ch/content/salem-spital/de_bk/home",
+      "internal": true
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "St. Anna-Strasse 32\n          6006 Luzern",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "internal": false
+    },
+    {
+      "label": "+41 41 208 44 44 (Notfall)",
+      "href": "tel:+41412084444",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "Brauerstrasse 95\n          9016 St.Gallen",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "internal": false
+    },
+    {
+      "label": "+41 71 282 74 74 (Notfall)",
+      "href": "tel:+41712827474",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik.stephanshorn@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulantes OPERAtionszentrum St.Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operationszentrum-st-gallen/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schuppisstrasse 10\n9016 St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operationszentrum-st-gallen/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 525 44 70",
+      "href": "tel:+41715254470",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-stgallen@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-st-gallen.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden OPERA Bern",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/739.html",
+      "internal": true
+    },
+    {
+      "label": "Nordring 4 / Eingang: Viktoriarain\n        3013 Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 555 26 00",
+      "href": "tel:+41315552600",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-bern@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden OPERA Zumikon",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/737.html",
+      "internal": true
+    },
+    {
+      "label": "Morgental 35\n        8126 Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 43 222 31 22",
+      "href": "tel:+41432223122",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-zumikon@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon.html",
+      "internal": true
+    },
+    {
+      "label": "Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/29.html",
+      "internal": true
+    },
+    {
+      "label": "Bellariastrasse 38\n        8038 Zürich",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 209 25 25",
+      "href": "tel:+41442092525",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:ozb.Impark@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulantes Operationszentrum / Tagesklinik",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/558.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 556 62 30",
+      "href": "tel:+41415566230",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:%20osu.stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Operationszentrum St.Anna im Bahnhof",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/centers/ambulantes-operationszentrum.html",
+      "internal": true
+    },
+    {
+      "label": "Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Papiermühlestrasse 79\n          3014 Bern",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 525 98 00",
+      "href": "tel:+41315259800",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:medicalcenterwankdorf@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Birshof",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "Reinacherstrasse 28\n          4142 Münchenstein",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/archive/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 61 335 22 22",
+      "href": "tel:+41613352222",
+      "internal": false
+    },
+    {
+      "label": "+41 61 335 25 75 (Notfall)",
+      "href": "tel:+41613352575",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-birshof@hirslanden.ch;",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Birshof",
+      "href": "https://www.hirslanden.ch/de/klinik-birshof/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Bois-Cerf",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue d'Ouchy 31\n1006 Lausanne",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 619 69 69",
+      "href": "tel:+41216196969",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-boiscerf@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique Bois-Cerf",
+      "href": "https://www.hirslanden.ch/de/clinique-bois-cerf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique Cecil",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue Ruchonnet 53\n1003 Lausanne",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 21 310 50 00",
+      "href": "tel:+41213105000",
+      "internal": false
+    },
+    {
+      "label": "+41 21 310 50 30 (Notfall)",
+      "href": "tel:+41213105030",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:clinique-cecil@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique Cecil",
+      "href": "https://www.hirslanden.ch/de/clinique-cecil/home.html",
+      "internal": true
+    },
+    {
+      "label": "Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "Chemin des Grangettes 7\n1224 Chêne-Bougeries",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 305 01 11",
+      "href": "tel:+41223050111",
+      "internal": false
+    },
+    {
+      "label": "+41 22 305 07 77 (Notfall)",
+      "href": "tel:+41223050777",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@grangettes.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Clinique des Grangettes",
+      "href": "https://www.hirslanden.ch/de/clinique-des-grangettes/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "Avenue de Beau-Séjour 6\n1206 Genève",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 22 702 20 22",
+      "href": "tel:+41227022022",
+      "internal": false
+    },
+    {
+      "label": "+41 22 702 21 44 (Notfall)",
+      "href": "tel:+41227022144",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@lacolline.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Clinique La Colline",
+      "href": "https://www.hirslanden.ch/de/clinique-la-colline/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schänisweg\n5001 Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 62 836 70 00",
+      "href": "tel:+41628367000",
+      "internal": false
+    },
+    {
+      "label": "+41 62 836 76 76 (Notfall)",
+      "href": "tel:+41628367676",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-aarau@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Hirslanden",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "Witellikerstrasse 40\n          8032 Zürich",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+ 41 44 387 21 11",
+      "href": "tel:+41443872111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 387 35 35 (Notfall)",
+      "href": "tel:+41443873535",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-hirslanden@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Hirslanden",
+      "href": "https://www.hirslanden.ch/de/klinik-hirslanden/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Im Park",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "Seestrasse 220\n          8027 Zürich",
+      "href": "https://www.google.ch/maps/place/Hirslanden+Klinik+Im+Park/@47.3526742,8.5294549,17z/data=!3m1!4b1!4m5!3m4!1s0x479009e3df5af7fd:0x5b9caa426a3b4aee!8m2!3d47.3526706!4d8.5316489",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 21 11",
+      "href": "tel:+41442092111",
+      "internal": false
+    },
+    {
+      "label": "+41 44 209 28 50 (Notfall)",
+      "href": "tel:+41442092850",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-impark@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Im Park",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Linde",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "Blumenrain 105\n          2503 Biel",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 41 11",
+      "href": "tel:+41323664111",
+      "internal": false
+    },
+    {
+      "label": "+41 32 366 41 12 (Notfall)",
+      "href": "tel:+41323664112",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-linde@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Hirslanden Klinik Linde",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/home.html",
+      "internal": true
+    },
+    {
+      "label": "AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "Rigistrasse 1\n          6330 Cham",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 784 07 84",
+      "href": "tel:+41417840784",
+      "internal": false
+    },
+    {
+      "label": "+41 41 784 01 44 (Notfall)",
+      "href": "tel:+41417840144",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.andreasklinik@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur AndreasKlinik Cham Zug",
+      "href": "https://www.hirslanden.ch/de/andreasklinik-cham-zug/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Beau-Site",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schänzlihalde 11\n           3013 Bern",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 335 33 33",
+      "href": "tel:+41313353333",
+      "internal": false
+    },
+    {
+      "label": "+41 31 335 30 30 (Notfall)",
+      "href": "tel:+41313353030",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.beau-site@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Beau-Site",
+      "href": "https://www.hirslanden.ch/de/klinik-beau-site/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Permanence",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "Bümplizstrasse 83\n          3018 Bern",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 990 41 11",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "+41 31 990 41 11  (Notfall)",
+      "href": "tel:+41319904111",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info.permanence@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Permanence",
+      "href": "https://www.hirslanden.ch/de/klinik-permanence/home.html",
+      "internal": true
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "https://www.hirslanden.ch/content/salem-spital/de_bk/home",
+      "internal": true
+    },
+    {
+      "label": "Zum Salem-Spital",
+      "href": "https://www.hirslanden.ch/content/salem-spital/de_bk/home",
+      "internal": true
+    },
+    {
+      "label": "Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "St. Anna-Strasse 32\n          6006 Luzern",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 208 32 32",
+      "href": "tel:+41412083232",
+      "internal": false
+    },
+    {
+      "label": "+41 41 208 44 44 (Notfall)",
+      "href": "tel:+41412084444",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik-stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/home.html",
+      "internal": true
+    },
+    {
+      "label": "Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "Brauerstrasse 95\n          9016 St.Gallen",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 282 71 11",
+      "href": "tel:+41712827111",
+      "internal": false
+    },
+    {
+      "label": "+41 71 282 74 74 (Notfall)",
+      "href": "tel:+41712827474",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:klinik.stephanshorn@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zur Klinik Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/home.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulantes OPERAtionszentrum St.Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operationszentrum-st-gallen/home.html",
+      "internal": true
+    },
+    {
+      "label": "Schuppisstrasse 10\n9016 St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operationszentrum-st-gallen/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 525 44 70",
+      "href": "tel:+41715254470",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-stgallen@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum St. Gallen",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-st-gallen.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden OPERA Bern",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/739.html",
+      "internal": true
+    },
+    {
+      "label": "Nordring 4 / Eingang: Viktoriarain\n        3013 Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 555 26 00",
+      "href": "tel:+41315552600",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-bern@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum Bern",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-bern.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden OPERA Zumikon",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/737.html",
+      "internal": true
+    },
+    {
+      "label": "Morgental 35\n        8126 Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 43 222 31 22",
+      "href": "tel:+41432223122",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:opera-zumikon@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum OPERAtionszentrum Zumikon",
+      "href": "https://www.hirslanden.ch/de/ambulantes-operieren/operationszentren/ambulantes-operationszentrum-zumikon.html",
+      "internal": true
+    },
+    {
+      "label": "Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/29.html",
+      "internal": true
+    },
+    {
+      "label": "Bellariastrasse 38\n        8038 Zürich",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 209 25 25",
+      "href": "tel:+41442092525",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:ozb.Impark@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Operationszentrum Bellaria",
+      "href": "https://www.hirslanden.ch/de/klinik-im-park/centers/operationszentrum-bellaria.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulantes Operationszentrum / Tagesklinik",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.center.html/558.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 556 62 30",
+      "href": "tel:+41415566230",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:%20osu.stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Operationszentrum St.Anna im Bahnhof",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/centers/ambulantes-operationszentrum.html",
+      "internal": true
+    },
+    {
+      "label": "Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "internal": true
+    },
+    {
+      "label": "Papiermühlestrasse 79\n          3014 Bern",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 525 98 00",
+      "href": "tel:+41315259800",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:medicalcenterwankdorf@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Zum Medical Center Wankdorf",
+      "href": "https://www.hirslanden.ch/de/medical-center-wankdorf/home.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.facebook.com/Hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.instagram.com/hirslanden/",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.tiktok.com/@hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://ch.linkedin.com/company/hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.youtube.com/user/Privatklinikgruppe",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://blog.hirslanden.ch/",
+      "internal": false
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/",
+      "internal": true
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "internal": false
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "https://www.hirslanden.ch/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "https://www.hirslanden.ch/de/corporate/datenschutzerklaerung.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "https://www.hirslanden.ch/de/corporate/cookie-richtlinie.html",
+      "internal": true
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.hirslanden.ch/de/corporate/impressum.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.onetrust.com/products/cookie-consent/",
+      "internal": false
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.hirslanden.ch/de/corporate/search.html",
+      "method": "GET",
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort...",
+          "ariaLabel": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 28.140625,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/HIR_Grafikkarte_Schweiz_Kantone_0320_web?wid=1176&fmt=png-alpha&_ck=1616227927110",
+      "srcset": null,
+      "alt": "HIR_Grafikkarte_Schweiz_Kantone_0320_web",
+      "width": 588,
+      "height": 390,
+      "rect": {
+        "x": 120,
+        "y": 1024.875,
+        "w": 1200,
+        "h": 795.90625
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-birshof-ansicht-klinik-gesamt",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-bois-cerf-batiment",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-cecil-clinique",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Clinique des Grangettes",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-la-colline-grangettes-fusion-1",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Haus B der Hirslanden Klinik Aarau",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik Hirsladen aussen grün",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-im-park-aussenaufnahme",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Privatklinik Linde",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "AndreasKlinik - Aussenansicht",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-beau-site-aussenansicht",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik Permanence",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Aussenansicht Salem-Spital",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik_St_Anna",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-stephanshorn-klinik",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "OPERA-St-Gallen-Empfang",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "OPERA Bern_Empfang",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-opera-zumikon-aussen-2",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "bellaria_03",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "stanna-im-bahnhof-empfang-tagesklinik",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-bern-mcw-empfang-mockup",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-birshof-ansicht-klinik-gesamt",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-bois-cerf-batiment",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-cecil-clinique",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Clinique des Grangettes",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "clinique-la-colline-grangettes-fusion-1",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Haus B der Hirslanden Klinik Aarau",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik Hirsladen aussen grün",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-im-park-aussenaufnahme",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Privatklinik Linde",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "AndreasKlinik - Aussenansicht",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-beau-site-aussenansicht",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik Permanence",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Aussenansicht Salem-Spital",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "Klinik_St_Anna",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "klinik-stephanshorn-klinik",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "OPERA-St-Gallen-Empfang",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "OPERA Bern_Empfang",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-opera-zumikon-aussen-2",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "bellaria_03",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "stanna-im-bahnhof-empfang-tagesklinik",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "srcset": null,
+      "alt": "hirslanden-bern-mcw-empfang-mockup",
+      "width": 1,
+      "height": 1,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden Home",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 2433.328125,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "srcset": null,
+      "alt": "Firmenlogo",
+      "width": 2042,
+      "height": 280,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "srcset": null,
+      "alt": "Powered by Onetrust",
+      "width": 568,
+      "height": 53,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bgs": [
+    {
+      "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-search.svg",
+      "tag": "input",
+      "cls": "type-ahead-search search-overlay-input",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "tag": "button",
+      "cls": "onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-ic",
+      "rect": {
+        "x": 662,
+        "y": 703.84375,
+        "w": 44,
+        "h": 44
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png",
+      "tag": "div",
+      "cls": "ot-floating-button__front custom-persistent-icon",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Notfall?",
+      "innerTextLen": 901,
+      "innerText": "Die Hirslanden-Gruppe ist in der ganzen Schweiz zu Hause. Sie finden eine unserer Kliniken vom Bodensee im Osten über Zürich, die Zentralschweiz, Basel und Bern bis ganz im Westen am Genfersee.\n\nJede unserer Kliniken ist in ruhiger, naturbelassener Umgebung gelegen und besitzt ihren eigenen Charakter: Manche bieten einmalige Aussichten auf Seen und Alpen, andere sind in weltberühmter Architektur untergebracht, und manche schreiben seit Jahrzehnten Geschichte. Dass einige alle drei Eigenschaften vereinen, ist mehr als nur eine Randbemerkung. Allen gemein sind die erstklassigen medizinischen Dienstleistungen, ausgezeichnet ausgebildete Ärzte und Mitarbeiter, moderne Infrastruktur und eine warme, persönliche Atmosphäre. \n\nNotfall?\n\nDie meisten Hirslanden-Kliniken verfügen über eine Notfallstation. Hier finden Sie eine Übersicht inklusive Adressen und Telefonnummern.\n\nZu den Notfall-Kontakten",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 193,
+      "innerText": "Die Hirslanden-Gruppe ist in der ganzen Schweiz zu Hause. Sie finden eine unserer Kliniken vom Bodensee im Osten über Zürich, die Zentralschweiz, Basel und Bern bis ganz im Westen am Genfersee.",
+      "cls": "lead-text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 532,
+      "innerText": "Jede unserer Kliniken ist in ruhiger, naturbelassener Umgebung gelegen und besitzt ihren eigenen Charakter: Manche bieten einmalige Aussichten auf Seen und Alpen, andere sind in weltberühmter Architektur untergebracht, und manche schreiben seit Jahrzehnten Geschichte. Dass einige alle drei Eigenschaften vereinen, ist mehr als nur eine Randbemerkung. Allen gemein sind die erstklassigen medizinischen Dienstleistungen, ausgezeichnet ausgebildete Ärzte und Mitarbeiter, moderne Infrastruktur und eine warme, persönliche Atmosphäre. ",
+      "cls": "text section"
+    },
+    {
+      "heading": "Notfall?",
+      "innerTextLen": 172,
+      "innerText": "Notfall?\n\nDie meisten Hirslanden-Kliniken verfügen über eine Notfallstation. Hier finden Sie eine Übersicht inklusive Adressen und Telefonnummern.\n\nZu den Notfall-Kontakten",
+      "cls": "text-teaser section"
+    },
+    {
+      "heading": "Unsere Kliniken, Zentren und Institute in der Schweiz",
+      "innerTextLen": 1224,
+      "innerText": "Unsere Kliniken, Zentren und Institute in der Schweiz\nKlinik Birshof\nClinique Bois-Cerf\nClinique Cecil\nClinique des Grangettes\nClinique La Colline\nHirslanden Klinik Aarau\nKlinik Hirslanden\nKlinik Im Park\nKlinik Linde\nAndreasKlinik Cham Zug\nKlinik Beau-Site\nKlinik Permanence\nSalem-Spital\nKlinik St. Anna\nKlinik Stephanshorn\nOPERA St.Gallen\nOPERA Bern\nOPERA Zumikon\nOperationszentrum Bellaria\nAmbulantes Operationszentrum St. Anna im Bahnhof\nMedical Center Wankdorf\nÄrztezentrum Seefeld\nSt. Anna im Bahnhof\nRadiologie Hirslanden Zürich\nHirslanden Radiologie Düdingen\nHirslanden Radiologie Wankdorf\nInstitut für Radiologie St. Anna im Bahnhof\nInstitut de Radiologie de l'ouest lausannois\nInstitut für Radiotherapie Männedorf\nInstitut für Radiotherapie Zürich\nInstitut für Radiotherapie Aarau\nInstitut für Radiotherapie St. Gallen\nInstitut de Radio-Oncologie Lausanne\nInstitut de Radio-Oncologie Genève\nSt. Anna in Meggen\nHirslanden-Kliniken\nAmbulante Operationszentren\nAmbulante Clinics\nRadiologieinstitute*\nRadiotherapieinstitute\n\n* Neben diesen eigenständigen Einheiten betreibt Hirslanden in allen eigenen Kliniken Radiologieinstitute; Ausnahmen sind die Clinique La Colline, die Klinik Am Rosenberg und St. Anna in Meggen.",
+      "cls": "fullwidth section"
+    },
+    {
+      "heading": "Unsere Kliniken, Zentren und Institute in der Schweiz",
+      "innerTextLen": 53,
+      "innerText": "Unsere Kliniken, Zentren und Institute in der Schweiz",
+      "cls": "text section"
+    },
+    {
+      "heading": "Hirslanden Klinik Birshof",
+      "innerTextLen": 974,
+      "innerText": "Klinik Birshof\nClinique Bois-Cerf\nClinique Cecil\nClinique des Grangettes\nClinique La Colline\nHirslanden Klinik Aarau\nKlinik Hirslanden\nKlinik Im Park\nKlinik Linde\nAndreasKlinik Cham Zug\nKlinik Beau-Site\nKlinik Permanence\nSalem-Spital\nKlinik St. Anna\nKlinik Stephanshorn\nOPERA St.Gallen\nOPERA Bern\nOPERA Zumikon\nOperationszentrum Bellaria\nAmbulantes Operationszentrum St. Anna im Bahnhof\nMedical Center Wankdorf\nÄrztezentrum Seefeld\nSt. Anna im Bahnhof\nRadiologie Hirslanden Zürich\nHirslanden Radiologie Düdingen\nHirslanden Radiologie Wankdorf\nInstitut für Radiologie St. Anna im Bahnhof\nInstitut de Radiologie de l'ouest lausannois\nInstitut für Radiotherapie Männedorf\nInstitut für Radiotherapie Zürich\nInstitut für Radiotherapie Aarau\nInstitut für Radiotherapie St. Gallen\nInstitut de Radio-Oncologie Lausanne\nInstitut de Radio-Oncologie Genève\nSt. Anna in Meggen\nHirslanden-Kliniken\nAmbulante Operationszentren\nAmbulante Clinics\nRadiologieinstitute*\nRadiotherapieinstitute",
+      "cls": "hotspot-container section"
+    },
+    {
+      "heading": "Hirslanden Klinik Birshof",
+      "innerTextLen": 956,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n          \n              \n                  \n  \n  \n\n  \n  \n  \n    Hirslanden Klinik Birshof\n    \n      \n        \n          \n          Reinacherstrasse 28\n          4142 Münchenstein\n          \n          \n        \n      \n      \n        \n          +41 61 335 22 22\n      \n      \n        \n          +41 61 335 25 75 (Notfall)\n      \n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 408,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Hirslanden Klinik Birshof",
+      "innerTextLen": 351,
+      "innerText": "\n  \n  \n\n  \n  \n  \n    Hirslanden Klinik Birshof\n    \n      \n        \n          \n          Reinacherstrasse 28\n          4142 Münchenstein\n          \n          \n        \n      \n      \n        \n          +41 61 335 22 22\n      \n      \n        \n          +41 61 335 25 75 (Notfall)\n      \n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n",
+      "cls": "contact-info section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1641,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n  \n  \n\n  \n    \n      Zur Hirslanden Klinik Birshof\n    \n  \n\n\n\n\n              \n          \n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unserer Privatklinik in Basel sind Sie in besten Händen. Unsere Klinik Birshof befindet sich in ruhiger, idyllischer Lage in der Nähe des St. Jakob Parks und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Klinik Birshof ist spezialisiert auf orthopädische Chirurgie, Handchirurgie, Wirbelsäulen- und Sportmedizin, Rheumatologie, rekonstruktive Chirurgie, Gesichtschirurgie, Viszeralchirurgie, Gefässchirurgie und plastische Chirurgie. Die Klinik hat sich ebenfalls auf die professionelle Nachbetreuung spezialisiert, einschliesslich der Physiotherapie, Sportphysiotherapie und Ergotherapie, um Ihre vollständige Genesung sicherzustellen.\nDie Klinik Birshof wurde 1991 gegründet und gehört seit 2002 zur Privatklinikgruppe Hirslanden. Die Klinik verfügt über 48 Betten und einen Hirslanden Privé-Bereich. 70 Belegärzte und festangestellte Ärzte praktizieren zusammen mit hausinternen Ärzten und über 230 hochqualifizierten Angestellten, die sich engagier",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 61,
+      "innerText": "\n  \n  \n\n  \n    \n      Zur Hirslanden Klinik Birshof\n    \n  \n\n",
+      "cls": "link-teaser section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 414,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unserer Privatklinik in Basel sind Sie in besten Händen. Unsere Klinik Birshof befindet sich in ruhiger, idyllischer Lage in der Nähe des St. Jakob Parks und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "divider section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 967,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Klinik Birshof ist spezialisiert auf orthopädische Chirurgie, Handchirurgie, Wirbelsäulen- und Sportmedizin, Rheumatologie, rekonstruktive Chirurgie, Gesichtschirurgie, Viszeralchirurgie, Gefässchirurgie und plastische Chirurgie. Die Klinik hat sich ebenfalls auf die professionelle Nachbetreuung spezialisiert, einschliesslich der Physiotherapie, Sportphysiotherapie und Ergotherapie, um Ihre vollständige Genesung sicherzustellen.\nDie Klinik Birshof wurde 1991 gegründet und gehört seit 2002 zur Privatklinikgruppe Hirslanden. Die Klinik verfügt über 48 Betten und einen Hirslanden Privé-Bereich. 70 Belegärzte und festangestellte Ärzte praktizieren zusammen mit hausinternen Ärzten und über 230 hochqualifizierten Angestellten, die sich engagiert um das Wohlergehen ihrer Patienten kümmern.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique Bois-Cerf",
+      "innerTextLen": 934,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n          \n              \n                  \n  \n  \n\n  \n  \n  \n    Clinique Bois-Cerf\n    \n      \n        \n          Avenue d'Ouchy 31\n1006 Lausanne\n          \n          \n          \n          \n          \n        \n      \n      \n        \n          +41 21 619 69 69\n      \n      \n      \n        +41 21 619 68 25\n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 408,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique Bois-Cerf",
+      "innerTextLen": 329,
+      "innerText": "\n  \n  \n\n  \n  \n  \n    Clinique Bois-Cerf\n    \n      \n        \n          Avenue d'Ouchy 31\n1006 Lausanne\n          \n          \n          \n          \n          \n        \n      \n      \n        \n          +41 21 619 69 69\n      \n      \n      \n        +41 21 619 68 25\n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n",
+      "cls": "contact-info section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1843,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n  \n  \n\n  \n    \n      Zur Clinique Bois-Cerf\n    \n  \n\n\n\n\n              \n          \n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unserer Privatklinik in Waadt sind Sie in besten Händen. Die Clinique Bois-Cerf befindet sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Klinik bietet ihren Gästen hochqualifizierte Ärzte mit grösster Erfahrung und Expertise in ihrem Fach. Die Gäste haben ausserdem Zugang zu angeschlossenen Instituten und Kompetenzzentren, etwa dem Zentrum für Herz-Gefäss-Rehabilitation, dem Zentrum für orthopädische Chirurgie, dem Ophtalmologie Zentrum, dem Zentrum für Nierensteinzertrümmerung, dem Onkozentrum, dem Institut für Radiologie an mehreren Standorten und dem Institut für Radiotherapie. Die hochmodernen medizinischen Einrichtungen und die extrem hohen Qualitätsstandards der Klinik sind weltbekannt. Die Patienten profitieren von einem auf ihre Bedürfnisse abgestimmten Service, erstklassiger Unterbringung, feinstem Catering und dem höchsten Niveau der Privatmedizin.\nDie Klinik Bois-Cerf ist ",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 54,
+      "innerText": "\n  \n  \n\n  \n    \n      Zur Clinique Bois-Cerf\n    \n  \n\n",
+      "cls": "link-teaser section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 410,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unserer Privatklinik in Waadt sind Sie in besten Händen. Die Clinique Bois-Cerf befindet sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "divider section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1180,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Klinik bietet ihren Gästen hochqualifizierte Ärzte mit grösster Erfahrung und Expertise in ihrem Fach. Die Gäste haben ausserdem Zugang zu angeschlossenen Instituten und Kompetenzzentren, etwa dem Zentrum für Herz-Gefäss-Rehabilitation, dem Zentrum für orthopädische Chirurgie, dem Ophtalmologie Zentrum, dem Zentrum für Nierensteinzertrümmerung, dem Onkozentrum, dem Institut für Radiologie an mehreren Standorten und dem Institut für Radiotherapie. Die hochmodernen medizinischen Einrichtungen und die extrem hohen Qualitätsstandards der Klinik sind weltbekannt. Die Patienten profitieren von einem auf ihre Bedürfnisse abgestimmten Service, erstklassiger Unterbringung, feinstem Catering und dem höchsten Niveau der Privatmedizin.\nDie Klinik Bois-Cerf ist seit 1998 Teil der Privatklinikgruppe Hirslanden. Sie verfügt über 68 Betten, davon 11 für die kontinuierliche Pflege, 5 Operationssäle sowie 280 angeschlossene Spezialisten und mehrere hausinterne Ärzte, die Sie individuell medizinisch versorgen.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique Cecil",
+      "innerTextLen": 985,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n          \n              \n                  \n  \n  \n\n  \n  \n  \n    Clinique Cecil\n    \n      \n        \n          Avenue Ruchonnet 53\n1003 Lausanne\n          \n          \n          \n          \n          \n        \n      \n      \n        \n          +41 21 310 50 00\n      \n      \n        \n          +41 21 310 50 30 (Notfall)\n      \n      \n        +41 21 310 50 01\n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 408,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique Cecil",
+      "innerTextLen": 380,
+      "innerText": "\n  \n  \n\n  \n  \n  \n    Clinique Cecil\n    \n      \n        \n          Avenue Ruchonnet 53\n1003 Lausanne\n          \n          \n          \n          \n          \n        \n      \n      \n        \n          +41 21 310 50 00\n      \n      \n        \n          +41 21 310 50 30 (Notfall)\n      \n      \n        +41 21 310 50 01\n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n",
+      "cls": "contact-info section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1690,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n  \n  \n\n  \n    \n      Zur Clinique Cecil\n    \n  \n\n\n\n\n              \n          \n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unseren Privatklinik in Waadt sind Sie in besten Händen. Die Hirslanden Clinique Cecil befinden sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Clinique Cecil bietet hochspezialisierte Behandlungen und profitiert von der Forschung und der Expertise eines Netzwerks aus verschiedenen Instituten wie einem multidisziplinären Schmerzzentrum, einem Zentrum für ärztlich unterstützte Fortpflanzung, der interventionellen Kardiologie, der Herzchirurgie, dem Dialysezentrum, einer von der Schweizerischen Gesellschaft für Intensivmedizin (SGI) anerkannten Intensivstation, einer Geburten- und Geburtshilfeabteilung und einem Notfallzentrum, das sieben Tage pro Woche 24 Stunden geöffnet ist.\nDie Clinique Cecil wurde 1931 gegründet und verfügt über 86 Betten, davon 7 für die Intensivpflege, 6 Operationssäle und 2 Gebärsäle. Zudem arbeitet die Klinik mit 340 angeschlossenen Spezialisten und einigen hausin",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 50,
+      "innerText": "\n  \n  \n\n  \n    \n      Zur Clinique Cecil\n    \n  \n\n",
+      "cls": "link-teaser section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 417,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unseren Privatklinik in Waadt sind Sie in besten Händen. Die Hirslanden Clinique Cecil befinden sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnet sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "divider section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1024,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Clinique Cecil bietet hochspezialisierte Behandlungen und profitiert von der Forschung und der Expertise eines Netzwerks aus verschiedenen Instituten wie einem multidisziplinären Schmerzzentrum, einem Zentrum für ärztlich unterstützte Fortpflanzung, der interventionellen Kardiologie, der Herzchirurgie, dem Dialysezentrum, einer von der Schweizerischen Gesellschaft für Intensivmedizin (SGI) anerkannten Intensivstation, einer Geburten- und Geburtshilfeabteilung und einem Notfallzentrum, das sieben Tage pro Woche 24 Stunden geöffnet ist.\nDie Clinique Cecil wurde 1931 gegründet und verfügt über 86 Betten, davon 7 für die Intensivpflege, 6 Operationssäle und 2 Gebärsäle. Zudem arbeitet die Klinik mit 340 angeschlossenen Spezialisten und einigen hausinternen Ärzten zusammen, um Sie mit individualisierter Pflege auf höchstem Niveau zu versorgen.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique des Grangettes",
+      "innerTextLen": 974,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n          \n              \n                  \n  \n  \n\n  \n  \n  \n    Clinique des Grangettes\n    \n      \n        \n          Chemin des Grangettes 7\n1224 Chêne-Bougeries\n          \n          \n          \n          \n          \n        \n      \n      \n        \n           +41 22 305 01 11\n      \n      \n        \n          +41 22 305 07 77 (Notfall)\n      \n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 408,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Clinique des Grangettes",
+      "innerTextLen": 369,
+      "innerText": "\n  \n  \n\n  \n  \n  \n    Clinique des Grangettes\n    \n      \n        \n          Chemin des Grangettes 7\n1224 Chêne-Bougeries\n          \n          \n          \n          \n          \n        \n      \n      \n        \n           +41 22 305 01 11\n      \n      \n        \n          +41 22 305 07 77 (Notfall)\n      \n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n",
+      "cls": "contact-info section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 1472,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n  \n  \n\n  \n    \n      Zur Clinique des Grangettes\n    \n  \n\n\n\n\n              \n          \n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unseren Privatkliniken in Genf sind Sie in besten Händen. Unsere Clinique la Colline und die Hirslanden Clinique des Grangettes befinden sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnen sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Clinique des Grangettes ist ein führendes Privatspital in Genf, das eine breite Palette an medizinischen Dienstleistungen anbietet und sich auf die Bereiche Mutterschaftsbetreuung, Kinderheilkunde, Kardiologie, Onkologie, Radiologie und Notfallversorgung spezialisiert hat.\nDie Clinique des Grangettes verfügt über modernste diagnostische und therapeutische Einrichtungen, die von mehr als 450 Belegärzten genutzt werden. Die Klinik verfügt über rund 106 Betten und betreut pro Jahr rund 6500 stationäre Patientinnen und Patienten. Der Flughafen ist ca. 20 Minuten (13km) entfernt. \n\n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 59,
+      "innerText": "\n  \n  \n\n  \n    \n      Zur Clinique des Grangettes\n    \n  \n\n",
+      "cls": "link-teaser section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 458,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                In unseren Privatkliniken in Genf sind Sie in besten Händen. Unsere Clinique la Colline und die Hirslanden Clinique des Grangettes befinden sich in ruhiger, idyllischer Lage in der Nähe des Genfersees und zeichnen sich durch ihre persönliche Atmosphäre und eine moderne Infrastruktur aus.\n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "divider section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 756,
+      "innerText": "\n\n  \n  \n\n    \n      \n        \n          \n          \n              \n                \n                \n                Die Clinique des Grangettes ist ein führendes Privatspital in Genf, das eine breite Palette an medizinischen Dienstleistungen anbietet und sich auf die Bereiche Mutterschaftsbetreuung, Kinderheilkunde, Kardiologie, Onkologie, Radiologie und Notfallversorgung spezialisiert hat.\nDie Clinique des Grangettes verfügt über modernste diagnostische und therapeutische Einrichtungen, die von mehr als 450 Belegärzten genutzt werden. Die Klinik verfügt über rund 106 Betten und betreut pro Jahr rund 6500 stationäre Patientinnen und Patienten. Der Flughafen ist ca. 20 Minuten (13km) entfernt. \n\n              \n        \n      \n      \n    \n\n    \n\n\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Hirslanden Clinique La Colline",
+      "innerTextLen": 1003,
+      "innerText": "\n  \n  \n\n\n    \n\n      \n\n      \n          \n              \n                  \n\n  \n  \n\n    \n      \n        \n          \n          \n                      \n                        \n                            \n  \n    \n        \n            \n\n            \n                \n                    \n                \n            \n            \n        \n    \n\n  \n\n                        \n                        \n                      \n          \n              \n        \n      \n      \n    \n\n    \n\n\n\n\n\n              \n          \n      \n          \n              \n                  \n  \n  \n\n  \n  \n  \n    Hirslanden Clinique La Colline\n    \n      \n        \n          Avenue de Beau-Séjour 6\n1206 Genève\n          \n          \n          \n          \n          \n        \n      \n      \n        \n          +41 22 702 20 22\n      \n      \n        \n          +41 22 702 21 44 (Notfall)\n      \n      \n        +41 22 702 27 06\n      \n      \n        \n          E-Mail\n        \n      \n    \n  \n\n\n\n\n\n              \n          \n      \n\n    \n\n",
+      "cls": "columncontainer section"
+    }
+  ],
+  "bodyParas": [
+    "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.",
+    "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei.",
+    "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+  ],
+  "faqs": [
+    {
+      "q": "Cookies für Marketingzwecke",
+      "a": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben."
+    },
+    {
+      "q": "Unbedingt erforderliche Cookies",
+      "a": "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten."
+    },
+    {
+      "q": "Funktionelle Cookies",
+      "a": "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei."
+    },
+    {
+      "q": "Leistungs-Cookies",
+      "a": "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+    }
+  ],
+  "colorCounts": {
+    "rgb(0, 0, 0)": 134,
+    "rgb(83, 76, 70)": 3057,
+    "rgb(0, 148, 212)": 371,
+    "rgb(255, 255, 255)": 250,
+    "rgba(0, 0, 0, 0)": 4,
+    "rgb(247, 246, 245)": 50,
+    "rgb(244, 58, 17)": 6,
+    "rgb(208, 202, 198)": 63,
+    "rgb(247, 247, 246)": 4,
+    "rgb(128, 128, 128)": 1,
+    "rgb(51, 51, 51)": 80,
+    "rgb(223, 19, 27)": 52,
+    "rgb(247, 163, 0)": 12,
+    "rgb(190, 215, 71)": 8,
+    "rgb(182, 173, 165)": 12,
+    "rgb(229, 134, 177)": 14,
+    "rgb(240, 239, 237)": 2,
+    "rgb(114, 102, 91)": 13,
+    "rgba(0, 0, 0, 0.5)": 1,
+    "rgb(88, 89, 91)": 32,
+    "rgb(85, 85, 85)": 16,
+    "rgb(249, 255, 250)": 1,
+    "rgb(39, 69, 92)": 8,
+    "rgb(118, 118, 118)": 3,
+    "rgb(233, 233, 233)": 4,
+    "rgb(56, 96, 190)": 2,
+    "rgb(105, 105, 105)": 1,
+    "rgb(244, 244, 244)": 1,
+    "rgb(101, 101, 101)": 2,
+    "rgb(106, 170, 228)": 1
+  },
+  "fontCounts": {
+    "\"Times New Roman\"": 83,
+    "Metropolis, Arial, sans-serif": 3052,
+    "Metropolis, Arial, Helvetica, sans-serif": 554,
+    "sans-serif": 4,
+    "Metropolis": 1,
+    "Metropolis-Medium, Arial, Helvetica, sans-serif": 2,
+    "Arial": 51
+  },
+  "fontSizeCounts": {
+    "16px": 1141,
+    "14px": 2295,
+    "10px": 5,
+    "13px": 17,
+    "24px": 35,
+    "12px": 17,
+    "1px": 4,
+    "18px": 95,
+    "22px": 42,
+    "42px": 3,
+    "34px": 1,
+    "13.3333px": 51,
+    "40px": 1,
+    "13.008px": 6,
+    "14.4px": 15,
+    "13.6px": 9,
+    "12.992px": 9,
+    "12.8px": 1
+  },
+  "radiusCounts": {
+    "50%": 83,
+    "1px": 11,
+    "18px": 4,
+    "2px": 21,
+    "6px": 40,
+    "100%": 42,
+    "2.5px": 2,
+    "3px": 2,
+    "20px": 3,
+    "50px": 1,
+    "17px": 1,
+    "100px": 2
+  },
+  "shadowCounts": {
+    "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px": 1,
+    "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px": 4,
+    "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px": 5,
+    "rgba(204, 169, 44, 0.4) 0px 0px 0px 0px": 80,
+    "rgba(0, 0, 0, 0.2) 0px 5px 10px 0px": 40,
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px": 1,
+    "rgb(153, 153, 153) 0px 2px 10px -3px": 1,
+    "rgb(199, 197, 199) -3px -3px 5px -2px": 1,
+    "rgb(199, 197, 199) 0px 0px 12px 2px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px": 2
+  },
+  "heroCandidates": [],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "heroHeadline": "Hirslanden in Ihrer Nähe",
+  "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+  "bodyInnerText": "Zur Navigation springen\nZum Inhalt springen\nJobs\nKontakt\nMedien\nDE\nFR\nEN\nHealthline\nKliniken\nÄrzte\nFachgebiete\nSuche\nKliniken und Zentren\nHirslanden in Ihrer Nähe\nHirslanden in Ihrer Nähe\n\nDie Hirslanden-Gruppe ist in der ganzen Schweiz zu Hause. Sie finden eine unserer Kliniken vom Bodensee im Osten über Zürich, die Zentralschweiz, Basel und Bern bis ganz im Westen am Genfersee.\n\nJede unserer Kliniken ist in ruhiger, naturbelassener Umgebung gelegen und besitzt ihren eigenen Charakter: Manche bieten einmalige Aussichten auf Seen und Alpen, andere sind in weltberühmter Architektur untergebracht, und manche schreiben seit Jahrzehnten Geschichte. Dass einige alle drei Eigenschaften vereinen, ist mehr als nur eine Randbemerkung. Allen gemein sind die erstklassigen medizinischen Dienstleistungen, ausgezeichnet ausgebildete Ärzte und Mitarbeiter, moderne Infrastruktur und eine warme, persönliche Atmosphäre. \n\nNotfall?\n\nDie meisten Hirslanden-Kliniken verfügen über eine Notfallstation. Hier finden Sie eine Übersicht inklusive Adressen und Telefonnummern.\n\nZu den Notfall-Kontakten\n\nUnsere Kliniken, Zentren und Institute in der Schweiz\nKlinik Birshof\nClinique Bois-Cerf\nClinique Cecil\nClinique des Grangettes\nClinique La Colline\nHirslanden Klinik Aarau\nKlinik Hirslanden\nKlinik Im Park\nKlinik Linde\nAndreasKlinik Cham Zug\nKlinik Beau-Site\nKlinik Permanence\nSalem-Spital\nKlinik St. Anna\nKlinik Stephanshorn\nOPERA St.Gallen\nOPERA Bern\nOPERA Zumikon\nOperationszentrum Bellaria\nAmbulantes Operationszentrum St. Anna im Bahnhof\nMedical Center Wankdorf\nÄrztezentrum Seefeld\nSt. Anna im Bahnhof\nRadiologie Hirslanden Zürich\nHirslanden Radiologie Düdingen\nHirslanden Radiologie Wankdorf\nInstitut für Radiologie St. Anna im Bahnhof\nInstitut de Radiologie de l'ouest lausannois\nInstitut für Radiotherapie Männedorf\nInstitut für Radiotherapie Zürich\nInstitut für Radiotherapie Aarau\nInstitut für Radiotherapie St. Gallen\nInstitut de Radio-Oncologie Lausanne\nInstitut de Radio-Oncologie Genève\nSt. Anna in Meggen\nHirslanden-Kliniken\nAmbulante Operationszentren\nAmbulante Clinics\nRadiologieinstitute*\nRadiotherapieinstitute\n\n* Neben diesen eigenständigen Einheiten betreibt Hirslanden in allen eigenen Kliniken Radiologieinstitute; Ausnahmen sind die Clinique La Colline, die Klinik Am Rosenberg und St. Anna in Meggen.\n\nHIRSLANDEN-GRUPPE\n\n16 Kliniken, über 300 medizinische Zentren und Institute sowie über 3 000 Ärztinnen und Ärzte – Ihre Gesundheit steht bei uns im Mittelpunkt!\n\nFOLGEN SIE UNS\nZurück zum Seitenanfang\nHirslanden Home\nNotfallnummer\n144\nQuick Links\nBesucher-Informationen\nHirslanden Baby\nVersicherungsfragen\nInternationale Patienten\nKurse & Veranstaltungen\nGesundheitsvideos\nLeistungsangebot\nKliniken & Zentren\nHirslanden in Ihrer Region\nÄrzte und Ärztinnen finden\nHotellerie\nÜber uns\nHirslanden-Gruppe\nQualität\nJobs & Karriere\nMedien & News\nDatenschutz\nKontakt\n© Hirslanden-Gruppe 2026\nNutzungsbedingungen\nDatenschutz Website\nCookie Richtlinie\nImpressum\nWenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen. Cookie Policy\nCookie-Einstellungen\nAlle ablehnen Alle Cookies akzeptieren"
+}

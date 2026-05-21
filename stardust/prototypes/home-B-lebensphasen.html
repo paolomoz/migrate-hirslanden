@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Hirslanden — Variant B · Lebensphasen</title>
+<!-- Variant B · New direction · Lebensphasen narrative.
+     AMPLIFIED CAPTURED TRAIT: the lead paragraph's claim
+     "von der Geburt bis ins hohe Alter, von der Prävention bis zur Heilung"
+     is captured in copy but NOT expressed visually anywhere on the live
+     site. B leans into the life-stage continuum as the primary visual
+     story, using the captured photography at large asymmetric scale
+     instead of the filler-thumbnail treatment it gets today.
+
+     Differs from A by ≥ 2 changes:
+       1. New Lebensphasen narrative strip (sections 3-7) replaces the
+          5-up teaser grid AND the lead-text section.
+       2. Finder strip moves to position 8 (after the narrative). Hero
+          + narrative + finder forms a "story → tools" pacing instead
+          of A's "tools-up-front" pacing.
+       3. Photography treatment: full-bleed asymmetric stage per
+          life-stage, captioned in editorial register.
+     -->
+<style>
+:root{
+  --color-bg:#FFFFFF; --color-surface:#F7F6F5; --color-text:#534C46;
+  --color-muted:#72665B; --color-primary:#0094D4; --color-primary-soft:#E5F2F8;
+  --color-primary-deep:#006FA0; --color-secondary:#27455C; --color-accent:#F43A11;
+  --color-border:#E5E1DC;
+  --font-sans:"Metropolis","Helvetica Neue",Arial,sans-serif;
+  --radius-btn:999px; --radius-card:8px; --radius-input:6px; --radius-chip:18px;
+  --shadow-card:0 6px 24px -8px rgba(83,76,70,.18);
+  --section-pad:48px; --section-pad-sm:32px; --gap:24px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font-sans);color:var(--color-text);background:var(--color-bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--color-primary-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{font-family:var(--font-sans);color:var(--color-text);margin:0;font-weight:600}
+h1{font-size:51px;line-height:1.05;letter-spacing:.5px;text-transform:uppercase}
+h2{font-size:41px;line-height:1.1;letter-spacing:.3px;text-transform:uppercase}
+h3{font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:.2px}
+h4{font-size:17px;line-height:1.4}
+.eyebrow{font-size:14px;letter-spacing:1.4px;text-transform:uppercase;color:var(--color-primary-deep);font-weight:600;margin-bottom:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:var(--section-pad) 0}
+@media (max-width:720px){section{padding:var(--section-pad-sm) 0}h1{font-size:33px}h2{font-size:28px}h3{font-size:21px}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:var(--radius-btn);font-weight:600;font-size:14px;letter-spacing:.6px;text-transform:uppercase;border:1.5px solid transparent;transition:all .15s}
+.btn-primary{background:var(--color-primary);color:#fff;border-color:var(--color-primary)}
+.btn-primary:hover{background:var(--color-primary-deep);border-color:var(--color-primary-deep);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.btn-outline{background:#fff;color:var(--color-primary-deep);border-color:var(--color-primary)}
+.btn-outline:hover{background:var(--color-primary-soft);text-decoration:none}
+.btn-text{color:var(--color-primary-deep);font-weight:600;font-size:14px;letter-spacing:.6px;text-transform:uppercase}
+.btn-text::after{content:" →"}
+
+/* Header */
+.header{position:sticky;top:0;background:#fff;z-index:50;border-bottom:1px solid var(--color-border)}
+.utility{background:var(--color-surface);font-size:13px}
+.utility .wrap{display:flex;justify-content:flex-end;align-items:center;gap:20px;padding:8px 24px;color:var(--color-muted)}
+.utility a{color:var(--color-muted);font-size:13px}
+.utility .lang{color:var(--color-text);font-weight:600}
+.nav{padding:14px 0}
+.nav .wrap{display:flex;align-items:center;gap:40px}
+.logo{height:40px;display:block}
+.logo img{height:100%;display:block}
+.nav ul{list-style:none;padding:0;margin:0;display:flex;gap:32px;flex:1}
+.nav li a{color:var(--color-text);font-weight:600;font-size:15px;letter-spacing:.3px}
+.nav li a:hover{color:var(--color-primary-deep)}
+.icon-search{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1.5px solid var(--color-border);color:var(--color-text)}
+
+/* Hero */
+.hero{position:relative;height:520px;overflow:hidden;background:#2a2a2a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(83,76,70,.7) 0%,rgba(83,76,70,.25) 55%,transparent 100%)}
+.hero .wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;z-index:2}
+.hero h1{color:#fff;max-width:780px;white-space:pre-line}
+.hero .lede{color:rgba(255,255,255,.92);margin-top:18px;font-size:18px;max-width:540px}
+.hero .cta-row{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* Lebensphasen intro */
+.lpintro{background:#fff;padding:64px 0 24px}
+.lpintro .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:end}
+@media (max-width:820px){.lpintro .wrap{grid-template-columns:1fr;gap:24px}}
+.lpintro .left .eyebrow{margin-bottom:14px}
+.lpintro h2{margin:0}
+.lpintro .right p{font-size:19px;line-height:1.55;color:var(--color-text);margin:0;max-width:560px}
+.lpintro .rule{margin-top:32px;border-top:1.5px solid var(--color-text);grid-column:1/-1;padding-top:0}
+
+/* Lebensphasen — 4-stage strip; each stage is its own panel with large photo */
+.stage{padding:48px 0;border-bottom:1px solid var(--color-border)}
+.stage:nth-of-type(odd){background:#fff}
+.stage:nth-of-type(even){background:var(--color-surface)}
+.stage .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.stage.flip .wrap{grid-template-columns:1.15fr 1fr}
+.stage.flip .text{order:2}
+.stage.flip .image{order:1}
+@media (max-width:820px){.stage .wrap,.stage.flip .wrap{grid-template-columns:1fr;gap:28px}.stage.flip .text,.stage.flip .image{order:initial}}
+.stage .image{aspect-ratio:5/4;border-radius:var(--radius-card);overflow:hidden;background:#eee}
+.stage .image img{width:100%;height:100%;object-fit:cover}
+.stage .text .age{display:inline-block;padding:6px 14px;border-radius:var(--radius-chip);background:var(--color-primary-soft);color:var(--color-primary-deep);font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:18px}
+.stage .text h3{margin:0 0 14px;color:var(--color-text)}
+.stage .text p{font-size:17px;line-height:1.6;color:var(--color-text);margin:0 0 22px;max-width:480px}
+.stage .text .quick{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.stage .text .quick a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:var(--radius-chip);background:#fff;border:1.5px solid var(--color-border);color:var(--color-text);font-size:13px;font-weight:600;text-decoration:none}
+.stage .text .quick a:hover{border-color:var(--color-primary);color:var(--color-primary-deep)}
+
+/* Finder strip (now post-narrative) */
+.finder{background:var(--color-secondary);color:#fff}
+.finder .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:24px}
+@media (max-width:820px){.finder .head{grid-template-columns:1fr}}
+.finder .head h2{color:#fff}
+.finder .head p{color:rgba(255,255,255,.85);font-size:17px;margin:8px 0 0;max-width:480px}
+.finder-card{background:#fff;color:var(--color-text);border-radius:var(--radius-card);padding:22px}
+.finder-tabs{display:flex;gap:4px;margin-bottom:16px;border-bottom:1px solid var(--color-border)}
+.finder-tab{padding:10px 18px;font-weight:600;font-size:14px;letter-spacing:.6px;text-transform:uppercase;color:var(--color-muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;border-left:none;border-right:none;border-top:none}
+.finder-tab.is-active{color:var(--color-primary-deep);border-bottom-color:var(--color-primary)}
+.finder-row{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end}
+@media (max-width:820px){.finder-row{grid-template-columns:1fr}}
+.finder-field label{font-size:12px;font-weight:600;color:var(--color-muted);text-transform:uppercase;letter-spacing:.8px;display:block;margin-bottom:6px}
+.finder-field input,.finder-field select{width:100%;padding:14px;font-size:16px;border:1.5px solid var(--color-border);border-radius:var(--radius-input);background:#fff;color:var(--color-text);font-family:inherit}
+.finder-field input:focus,.finder-field select:focus{outline:none;border-color:var(--color-primary)}
+
+/* Quicklinks (compressed to a single row) */
+.quicklinks{background:#fff}
+.quicklinks h2{margin-bottom:28px}
+.quicklinks .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+@media (max-width:820px){.quicklinks .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.quicklinks .grid{grid-template-columns:1fr}}
+.ql{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1.5px solid var(--color-border);border-radius:var(--radius-card);background:#fff;color:var(--color-text)}
+.ql:hover{border-color:var(--color-primary);background:var(--color-primary-soft);text-decoration:none}
+.ql .ico{width:40px;height:40px;flex:none;border-radius:50%;background:var(--color-primary-soft);display:flex;align-items:center;justify-content:center;color:var(--color-primary-deep);font-size:18px;font-weight:700}
+.ql .label{font-weight:600;font-size:15px}
+.ql .arrow{margin-left:auto;color:var(--color-muted)}
+
+/* News row — list style (4 horizontal items) */
+.news{background:var(--color-surface)}
+.news .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+.news .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+@media (max-width:980px){.news .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.news .grid{grid-template-columns:1fr}}
+.news-card{background:#fff;border-radius:var(--radius-card);padding:22px;box-shadow:var(--shadow-card);display:flex;flex-direction:column}
+.news-card time{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--color-muted);font-weight:600}
+.news-card h4{font-size:17px;line-height:1.35;margin:10px 0 12px;color:var(--color-text)}
+.news-card p{font-size:14px;color:var(--color-muted);margin:0 0 16px;flex:1}
+.news-card a{font-size:13px;letter-spacing:.6px;text-transform:uppercase;font-weight:600;color:var(--color-primary-deep)}
+
+/* Events */
+.events{background:#fff}
+.events .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+.events .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+@media (max-width:820px){.events .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.events .grid{grid-template-columns:1fr}}
+.event{display:flex;gap:16px;padding:20px;border:1.5px solid var(--color-border);border-radius:var(--radius-card)}
+.event .date{flex:none;width:60px;text-align:center}
+.event .date .d{font-size:33px;font-weight:700;color:var(--color-primary-deep);line-height:1}
+.event .date .m{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--color-muted);font-weight:600;margin-top:2px}
+.event .body h4{font-size:15px;line-height:1.35;margin:0 0 6px}
+.event .body .kicker{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--color-muted);font-weight:600;margin-bottom:4px}
+.event .body .meta{font-size:12px;color:var(--color-muted)}
+
+/* Footer */
+footer{background:#1f1c19;color:rgba(255,255,255,.78);padding:64px 0 32px;font-size:14px}
+footer .grid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px}
+@media (max-width:820px){footer .grid{grid-template-columns:repeat(2,1fr)}}
+footer h5{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:#fff;font-weight:600;margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+footer a{color:rgba(255,255,255,.78);font-size:14px}
+footer a:hover{color:#fff}
+.f-brand .logo-w img{filter:brightness(0) invert(1);height:36px;margin-bottom:16px}
+.f-brand p{font-size:13px;color:rgba(255,255,255,.6);max-width:280px;margin:0}
+.f-bottom{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body data-variant="B" data-section-pad="48">
+
+<header class="header">
+  <div class="utility">
+    <div class="wrap">
+      <a href="#">Jobs</a><a href="#">Kontakt</a><a href="#">Medien</a>
+      <a href="#" class="lang">DE</a><a href="#">FR</a><a href="#">EN</a>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <div class="wrap">
+      <a href="/" class="logo" aria-label="Hirslanden Startseite">
+        <img src="https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png" alt="Hirslanden">
+      </a>
+      <ul>
+        <li><a href="#">Healthline</a></li>
+        <li><a href="#">Kliniken</a></li>
+        <li><a href="#">Ärzte</a></li>
+        <li><a href="#">Fachgebiete</a></li>
+      </ul>
+      <a href="#" class="icon-search" aria-label="Suche">⌕</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" data-section="hero">
+  <img src="https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14:14:16.938Z&wid=2900&dpr=off" alt="Hirslanden Onkologie — kompetente Pflege">
+  <div class="wrap">
+    <h1>Kompetenz, die
+Vertrauen schafft</h1>
+    <p class="lede">Eine Gesundheitsversorgung für jede Lebenssituation — von der Geburt bis ins hohe Alter, von der Prävention bis zur Heilung.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#finder">Klinik finden</a>
+      <a class="btn btn-ghost" href="#stages">Lebensphasen entdecken ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="lpintro" data-section="lebensphasen-intro" id="stages">
+  <div class="wrap">
+    <div class="left">
+      <div class="eyebrow">Hirslanden begleitet</div>
+      <h2>Für jede Phase
+des Lebens</h2>
+    </div>
+    <div class="right">
+      <p>Wir denken Gesundheit nicht in Diagnosen, sondern in Menschen und ihren Lebensphasen. Vier Kapitel — vier Wege, wie Hirslanden Sie und Ihre Familie über die Jahre begleitet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Stage 1 — Geburt -->
+<section class="stage" data-section="stage" data-stage="birth">
+  <div class="wrap">
+    <div class="text">
+      <span class="age">01 · Geburt & Familie</span>
+      <h3>Ankommen — in Geborgenheit</h3>
+      <p>Hirslanden Baby begleitet werdende Eltern von der Schwangerschaft über die Geburt bis ins erste Lebensjahr. Mit familienfreundlicher Geburtshilfe, Hebammen-Sprechstunden und individueller Wochenbett-Betreuung.</p>
+      <div class="quick">
+        <a href="#">Geburtskliniken</a>
+        <a href="#">Schwangerschaftsgymnastik</a>
+        <a href="#">RSV-Immunisierung</a>
+      </div>
+      <a class="btn btn-outline" href="#">Hirslanden Baby</a>
+    </div>
+    <div class="image"><img src="https://mediclinic.scene7.com/is/image/mediclinic/gettyimages-1455280026-170667a?_ck=2024-11-14T06&wid=1100" alt="Familie mit Neugeborenem"></div>
+  </div>
+</section>
+
+<!-- Stage 2 — Prävention -->
+<section class="stage flip" data-section="stage" data-stage="prevention">
+  <div class="wrap">
+    <div class="image"><img src="https://mediclinic.scene7.com/is/image/mediclinic/Healthline?_ck=2023-10-25T14:09:24.043Z&wid=1100" alt="Wanderin am Smartphone — Healthline"></div>
+    <div class="text">
+      <span class="age">02 · Prävention</span>
+      <h3>Hinhören, bevor es ernst wird</h3>
+      <p>Die Hirslanden Healthline berät Sie telefonisch bei allen Anliegen rund um Ihre Gesundheit und vermittelt — falls nötig — den passenden Fachspezialisten in Ihrer Nähe. Plus: Vorsorge-Checks, Hautkrebs-Screening, BMI-Berechnung.</p>
+      <div class="quick">
+        <a href="#">Healthline anrufen</a>
+        <a href="#">Hautkrebs-Vorsorge</a>
+        <a href="#">BMI berechnen</a>
+      </div>
+      <a class="btn btn-outline" href="#">Zur Prävention</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stage 3 — Behandlung -->
+<section class="stage" data-section="stage" data-stage="treatment">
+  <div class="wrap">
+    <div class="text">
+      <span class="age">03 · Diagnose & Behandlung</span>
+      <h3>Kompetenz, die trägt</h3>
+      <p>Über 300 Kompetenzzentren und 3 000 Ärztinnen und Ärzte in 16 Kliniken — vom Bodensee bis zum Genfersee. Spezialisierte Onkologie, Kardiologie, Orthopädie, Neurologie und mehr, mit der Spitzenmedizin, die Sie brauchen.</p>
+      <div class="quick">
+        <a href="#">Krankheitsbilder A–Z</a>
+        <a href="#">Behandlungen A–Z</a>
+        <a href="#">Ärztin/Arzt finden</a>
+      </div>
+      <a class="btn btn-outline" href="#">Fachgebiete</a>
+    </div>
+    <div class="image"><img src="https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hautkrebs-web?_ck=2026-03-26T07:50&wid=1100" alt="Diagnostik in der Klinik"></div>
+  </div>
+</section>
+
+<!-- Stage 4 — Genesung -->
+<section class="stage flip" data-section="stage" data-stage="recovery">
+  <div class="wrap">
+    <div class="image"><img src="https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hingabe-pflege-3?_ck=2025-06-19T15:00&wid=1100" alt="Pflegerin kämmt Patientin die Haare"></div>
+    <div class="text">
+      <span class="age">04 · Genesung & Pflege</span>
+      <h3>Hingabe, die man spürt</h3>
+      <p>Gelebte Hingabe — medizinische Exzellenz, persönliche Betreuung und ein Engagement, das über den Standard hinausgeht. Vom ersten Tag der Reha bis zur Rückkehr in den Alltag.</p>
+      <div class="quick">
+        <a href="#">Rehabilitation</a>
+        <a href="#">Wochenbett</a>
+        <a href="#">Rückmeldung Aufenthalt</a>
+      </div>
+      <a class="btn btn-outline" href="#">Unser Pflegeversprechen</a>
+    </div>
+  </div>
+</section>
+
+<section class="finder" id="finder" data-section="finder">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow" style="color:#83C8E5">Direkt zum Ziel</div>
+        <h2>Finden Sie Ihre Klinik</h2>
+      </div>
+      <p>16 Privatkliniken in der ganzen Schweiz. Suchen Sie nach Region, Fachgebiet oder Versicherungsklasse.</p>
+    </div>
+    <div class="finder-card">
+      <div class="finder-tabs">
+        <button class="finder-tab is-active">Klinik</button>
+        <button class="finder-tab">Ärztin/Arzt</button>
+        <button class="finder-tab">Fachgebiet</button>
+      </div>
+      <form class="finder-row" action="https://www.hirslanden.ch/de/corporate/search.html">
+        <div class="finder-field"><label>Region oder PLZ</label><input type="text" placeholder="z. B. Zürich oder 8032"></div>
+        <div class="finder-field"><label>Fachgebiet</label><select><option>Alle Fachgebiete</option><option>Onkologie</option><option>Kardiologie</option><option>Orthopädie</option><option>Gynäkologie / Geburt</option></select></div>
+        <div class="finder-field"><label>Versicherungsklasse</label><select><option>Alle Klassen</option><option>Allgemein</option><option>Halbprivat</option><option>Privat</option></select></div>
+        <button class="btn btn-primary" type="submit">Suchen</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="quicklinks" data-section="quicklink-grid">
+  <div class="wrap">
+    <h2>Häufig gesucht</h2>
+    <div class="grid">
+      <a href="#" class="ql"><span class="ico">▣</span><span class="label">Kliniksuche</span><span class="arrow">→</span></a>
+      <a href="#" class="ql"><span class="ico">✚</span><span class="label">Ärztesuche</span><span class="arrow">→</span></a>
+      <a href="#" class="ql"><span class="ico">⚐</span><span class="label">Jobs und Karriere</span><span class="arrow">→</span></a>
+      <a href="#" class="ql"><span class="ico">✈</span><span class="label">Internationale Patienten</span><span class="arrow">→</span></a>
+      <a href="#" class="ql"><span class="ico">⊞</span><span class="label">Leistungsübersicht pro Versicherungsklasse</span><span class="arrow">→</span></a>
+      <a href="#" class="ql"><span class="ico">✦</span><span class="label">Rückmeldung Klinikaufenthalt</span><span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="news" data-section="news">
+  <div class="wrap">
+    <div class="head"><h2>News & Mitteilungen</h2><a class="btn-text" href="#">Alle News</a></div>
+    <div class="grid">
+      <article class="news-card"><time>15. Mai 2026</time><h4>Erstes Symposium der Hirslanden Research Foundation</h4><p>Forschende und Kliniker im Dialog über translationale Medizin.</p><a href="#">Weiterlesen</a></article>
+      <article class="news-card"><time>08. Mai 2026</time><h4>LUCERNE TOOLBOX 3 — ein digitaler Kompass bei Brustkrebs</h4><p>Neues Tool unterstützt Patientinnen entlang ihres Behandlungspfads.</p><a href="#">Weiterlesen</a></article>
+      <article class="news-card"><time>02. Mai 2026</time><h4>Official Medical Partner von Corinne Suter</h4><p>Hirslanden begleitet die Skirennfahrerin medizinisch.</p><a href="#">Weiterlesen</a></article>
+      <article class="news-card"><time>28. April 2026</time><h4>Mehdi Bensouda wird neuer Direktor der Lausanner Kliniken</h4><p>Wechsel an der Spitze der Westschweizer Standorte.</p><a href="#">Weiterlesen</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="events" data-section="events">
+  <div class="wrap">
+    <div class="head"><h2>Veranstaltungen</h2><a class="btn-text" href="#">Alle Veranstaltungen</a></div>
+    <div class="grid">
+      <article class="event"><div class="date"><div class="d">20</div><div class="m">Mai</div></div><div class="body"><div class="kicker">Vortrag</div><h4>Übergewicht — spritzen oder operieren?</h4><div class="meta">19:00 · Klinik Aarau</div></div></article>
+      <article class="event"><div class="date"><div class="d">21</div><div class="m">Mai</div></div><div class="body"><div class="kicker">Informationsabend</div><h4>Geburt — was Sie erwartet</h4><div class="meta">18:30 · Klinik Im Park</div></div></article>
+      <article class="event"><div class="date"><div class="d">26</div><div class="m">Mai</div></div><div class="body"><div class="kicker">Kurs</div><h4>Rückbildungsgymnastik</h4><div class="meta">10:00 · Klinik Hirslanden</div></div></article>
+      <article class="event"><div class="date"><div class="d">26</div><div class="m">Mai</div></div><div class="body"><div class="kicker">Kurs</div><h4>Schwangerschaftsgymnastik & Yoga</h4><div class="meta">17:30 · Klinik St. Anna</div></div></article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div class="f-brand">
+        <div class="logo-w"><img src="https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png" alt="Hirslanden"></div>
+        <p>Eine Gesundheitsversorgung für jede Lebenssituation — physisch und digital, jederzeit.</p>
+      </div>
+      <div><h5>Für Patienten</h5><ul><li><a href="#">Kliniksuche</a></li><li><a href="#">Ärztesuche</a></li><li><a href="#">Healthline</a></li><li><a href="#">Internationale Patienten</a></li></ul></div>
+      <div><h5>Für Fachpersonen</h5><ul><li><a href="#">Zuweiserportal</a></li><li><a href="#">Fortbildung</a></li><li><a href="#">Forschung</a></li></ul></div>
+      <div><h5>Unternehmen</h5><ul><li><a href="#">Über uns</a></li><li><a href="#">Jobs & Karriere</a></li><li><a href="#">Medien</a></li><li><a href="#">Hingabe</a></li></ul></div>
+      <div><h5>Hilfe</h5><ul><li><a href="#">Kontakt</a></li><li><a href="#">FAQ</a></li><li><a href="#">Standorte</a></li></ul></div>
+    </div>
+    <div class="f-bottom"><span>© 2026 Hirslanden AG, ein Unternehmen der Mediclinic Gruppe</span><span><a href="#">Impressum</a> · <a href="#">Datenschutz</a> · <a href="#">Cookies</a></span></div>
+  </div>
+</footer>
+
+</body>
+</html>

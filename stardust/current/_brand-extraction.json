@@ -1,0 +1,635 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "fetchedAt": "2026-05-20T16:17:43.022Z",
+    "source": "https://www.hirslanden.ch",
+    "aggregatedFrom": [
+      "home",
+      "kliniken",
+      "hirslanden-in-ihrer-naehe",
+      "onkologie",
+      "brustkrebs",
+      "dr-med-jean-pierre-elsig",
+      "healthline",
+      "medien-und-news",
+      "karrierepfade",
+      "news-imageable-genome"
+    ]
+  },
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "palette": [
+    [
+      "rgb(83, 76, 70)",
+      9938
+    ],
+    [
+      "rgb(0, 148, 212)",
+      1480
+    ],
+    [
+      "rgb(0, 0, 0)",
+      829
+    ],
+    [
+      "rgb(255, 255, 255)",
+      742
+    ],
+    [
+      "rgb(88, 89, 91)",
+      320
+    ],
+    [
+      "rgb(208, 202, 198)",
+      253
+    ],
+    [
+      "rgb(114, 102, 91)",
+      212
+    ],
+    [
+      "rgb(247, 246, 245)",
+      208
+    ],
+    [
+      "rgb(85, 85, 85)",
+      160
+    ],
+    [
+      "rgb(244, 58, 17)",
+      130
+    ],
+    [
+      "rgb(51, 51, 51)",
+      112
+    ],
+    [
+      "rgb(147, 136, 128)",
+      85
+    ],
+    [
+      "rgb(39, 69, 92)",
+      80
+    ],
+    [
+      "rgb(182, 173, 165)",
+      70
+    ],
+    [
+      "rgb(223, 19, 27)",
+      52
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      48
+    ],
+    [
+      "rgb(247, 247, 246)",
+      48
+    ],
+    [
+      "rgb(233, 233, 233)",
+      40
+    ],
+    [
+      "rgb(0, 148, 211)",
+      32
+    ],
+    [
+      "rgb(251, 167, 56)",
+      32
+    ],
+    [
+      "rgb(118, 118, 118)",
+      30
+    ],
+    [
+      "rgb(255, 0, 0)",
+      28
+    ],
+    [
+      "rgb(56, 96, 190)",
+      20
+    ],
+    [
+      "rgb(101, 101, 101)",
+      20
+    ],
+    [
+      "rgba(0, 148, 212, 0.1)",
+      18
+    ],
+    [
+      "rgb(240, 239, 237)",
+      14
+    ],
+    [
+      "rgb(229, 134, 177)",
+      14
+    ],
+    [
+      "rgb(247, 163, 0)",
+      12
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      10
+    ],
+    [
+      "rgb(249, 255, 250)",
+      10
+    ]
+  ],
+  "type": {
+    "families": [
+      [
+        "Metropolis, Arial, sans-serif",
+        9565
+      ],
+      [
+        "Metropolis, Arial, Helvetica, sans-serif",
+        3113
+      ],
+      [
+        "\"Times New Roman\"",
+        695
+      ],
+      [
+        "Arial",
+        137
+      ],
+      [
+        "sans-serif",
+        43
+      ],
+      [
+        "Metropolis-Medium, Arial, Helvetica, sans-serif",
+        24
+      ],
+      [
+        "Metropolis",
+        12
+      ]
+    ],
+    "sizes": [
+      [
+        "14px",
+        5724
+      ],
+      [
+        "16px",
+        5246
+      ],
+      [
+        "18px",
+        1043
+      ],
+      [
+        "24px",
+        341
+      ],
+      [
+        "13px",
+        179
+      ],
+      [
+        "12px",
+        170
+      ],
+      [
+        "14.4px",
+        150
+      ],
+      [
+        "13.3333px",
+        132
+      ],
+      [
+        "22px",
+        101
+      ],
+      [
+        "13.6px",
+        90
+      ],
+      [
+        "12.992px",
+        90
+      ],
+      [
+        "13.008px",
+        60
+      ],
+      [
+        "34px",
+        52
+      ],
+      [
+        "10px",
+        50
+      ],
+      [
+        "1px",
+        43
+      ],
+      [
+        "20px",
+        26
+      ],
+      [
+        "42px",
+        25
+      ],
+      [
+        "48px",
+        14
+      ],
+      [
+        "40px",
+        10
+      ],
+      [
+        "12.8px",
+        10
+      ],
+      [
+        "11px",
+        9
+      ],
+      [
+        "9px",
+        8
+      ],
+      [
+        "0px",
+        5
+      ],
+      [
+        "30px",
+        4
+      ],
+      [
+        "44px",
+        3
+      ],
+      [
+        "70px",
+        2
+      ],
+      [
+        "32px",
+        2
+      ]
+    ],
+    "files": [
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      },
+      {
+        "url": "https://chat.aiaibot.com/fonts/materialdesignicons-webfont.fbaef2a9.woff2",
+        "file": "assets/fonts/materialdesignicons-webfont.fbaef2a9.woff2",
+        "hash": "4e20f6cc"
+      },
+      {
+        "url": "https://storage.aiaibot.com/fonts/opensans-italic.woff2",
+        "file": "assets/fonts/opensans-italic.woff2",
+        "hash": "ed3c1943"
+      },
+      {
+        "url": "https://storage.aiaibot.com/fonts/opensans-normal.woff2",
+        "file": "assets/fonts/opensans-normal.woff2",
+        "hash": "3ad6d908"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-SemiBold.woff",
+        "file": "assets/fonts/Metropolis-SemiBold.woff",
+        "hash": "5c5307c0"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Bold.woff",
+        "file": "assets/fonts/Metropolis-Bold.woff",
+        "hash": "5577fe0c"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/Metropolis-Regular.woff",
+        "file": "assets/fonts/Metropolis-Regular.woff",
+        "hash": "c42a2a19"
+      },
+      {
+        "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend-min/resources/font/icons.woff?v=1.0.0",
+        "file": "assets/fonts/icons.woff",
+        "hash": "a05c31e9"
+      }
+    ]
+  },
+  "motifs": {
+    "radii": [
+      [
+        "2px",
+        202
+      ],
+      [
+        "50%",
+        148
+      ],
+      [
+        "1px",
+        110
+      ],
+      [
+        "18px",
+        74
+      ],
+      [
+        "6px",
+        56
+      ],
+      [
+        "100%",
+        42
+      ],
+      [
+        "50px",
+        30
+      ],
+      [
+        "20px",
+        30
+      ],
+      [
+        "2.5px",
+        20
+      ],
+      [
+        "3px",
+        20
+      ],
+      [
+        "100px",
+        20
+      ],
+      [
+        "17px",
+        10
+      ]
+    ],
+    "shadows": [
+      [
+        "rgba(204, 169, 44, 0.4) 0px 0px 0px 0px",
+        96
+      ],
+      [
+        "rgba(0, 0, 0, 0.2) 0px 5px 10px 0px",
+        56
+      ],
+      [
+        "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px",
+        50
+      ],
+      [
+        "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px",
+        48
+      ],
+      [
+        "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px",
+        20
+      ],
+      [
+        "rgba(204, 169, 44, 0.04) 0px 0px 0px 9.49739px",
+        16
+      ],
+      [
+        "rgba(0, 0, 0, 0.4) 0px 5px 25px -10px",
+        11
+      ],
+      [
+        "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px",
+        10
+      ]
+    ]
+  },
+  "voice": {
+    "heroHeadline": "KOMPETENZ, DIE\nVERTRAUEN SCHAFFT",
+    "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "ctaLabels": [
+      "Zur Navigation springen",
+      "Zum Inhalt springen",
+      "Jobs",
+      "Kontakt",
+      "Medien",
+      "FR",
+      "EN",
+      "Healthline",
+      "Kliniken",
+      "Ärzte",
+      "Fachgebiete",
+      "Healthline",
+      "Kliniken",
+      "Ärzte",
+      "Fachgebiete",
+      "Suche"
+    ],
+    "heroImage": {
+      "kind": "img",
+      "url": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14%3A14%3A16.938Z&wid=2900&dpr=off",
+      "area": 1249425,
+      "alt": "hirslanden-her-onkologie"
+    },
+    "meta": {
+      "title": "Hirslanden-Gruppe, Schweiz",
+      "description": "16 Privatkliniken, über 300 Kompetenzzentren sowie über 3000 Ärztinnen und Ärzte - Ihre Gesundheit steht bei uns im Mittelpunkt!",
+      "ogTitle": "Hirslanden-Gruppe, Schweiz",
+      "ogDescription": "16 Privatkliniken, über 300 Kompetenzzentren sowie über 3000 Ärztinnen und Ärzte - Ihre Gesundheit steht bei uns im Mittelpunkt!",
+      "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/icon-hirslanden-mediclinic-web-3?fmt=png-alpha&_ck=1616254705285",
+      "lang": "de"
+    }
+  },
+  "heroCandidates": [
+    {
+      "kind": "img",
+      "url": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14%3A14%3A16.938Z&wid=2900&dpr=off",
+      "area": 1249425,
+      "alt": "hirslanden-her-onkologie"
+    }
+  ]
+}

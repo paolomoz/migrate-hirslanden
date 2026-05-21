@@ -1,0 +1,152 @@
+[
+  {
+    "file": "brustkrebs-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "brustkrebs-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/brustkrebs-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/brustkrebs-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "brustkrebs-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/brustkrebs-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/brustkrebs-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "dr-med-jean-pierre-elsig-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "dr-med-jean-pierre-elsig-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/dr-med-jean-pierre-elsig-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/dr-med-jean-pierre-elsig-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "dr-med-jean-pierre-elsig-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/dr-med-jean-pierre-elsig-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/dr-med-jean-pierre-elsig-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "healthline-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "healthline-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/healthline-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/healthline-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "healthline-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/healthline-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/healthline-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "hirslanden-in-ihrer-naehe-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "hirslanden-in-ihrer-naehe-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/hirslanden-in-ihrer-naehe-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/hirslanden-in-ihrer-naehe-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "hirslanden-in-ihrer-naehe-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/hirslanden-in-ihrer-naehe-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/hirslanden-in-ihrer-naehe-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "home-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "home-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/home-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/home-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "home-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/home-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/home-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "karrierepfade-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "karrierepfade-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/karrierepfade-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/karrierepfade-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "karrierepfade-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/karrierepfade-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/karrierepfade-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "kliniken-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "kliniken-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/kliniken-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/kliniken-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "kliniken-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/kliniken-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/kliniken-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "medien-und-news-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "medien-und-news-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/medien-und-news-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/medien-und-news-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "medien-und-news-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/medien-und-news-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/medien-und-news-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "news-imageable-genome-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "news-imageable-genome-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/news-imageable-genome-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/news-imageable-genome-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "news-imageable-genome-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/news-imageable-genome-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/news-imageable-genome-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  },
+  {
+    "file": "onkologie-proposed.html",
+    "reports": [
+      {
+        "vp": 1440,
+        "label": "onkologie-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/onkologie-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/onkologie-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      },
+      {
+        "vp": 360,
+        "label": "onkologie-proposed.html",
+        "error": "page.goto: net::ERR_INVALID_URL at file://stardust/prototypes/onkologie-proposed.html\nCall log:\n\u001b[2m  - navigating to \"file://stardust/prototypes/onkologie-proposed.html\", waiting until \"networkidle\"\u001b[22m\n"
+      }
+    ]
+  }
+]

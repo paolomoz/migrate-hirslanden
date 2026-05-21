@@ -1,0 +1,155 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-05-20T16:10:00Z",
+    "mode": "brand-faithful-A",
+    "variant": "C-Zentrale",
+    "schemaVersion": 2
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F7F6F5",
+    "surfaceMuted": "#EFEDEA",
+    "text": "#534C46",
+    "muted": "#72665B",
+    "primary": "#0094D4",
+    "primarySoft": "#E5F2F8",
+    "primaryDeep": "#006FA0",
+    "secondary": "#27455C",
+    "accent": "#F43A11",
+    "border": "#E5E1DC"
+  },
+  "typography": {
+    "heading": "Metropolis, 'Helvetica Neue', Arial, sans-serif",
+    "body": "Metropolis, 'Helvetica Neue', Arial, sans-serif",
+    "headingCase": "uppercase (H1 + section labels only)",
+    "baseSize": "16px",
+    "scaleRatio": 1.25,
+    "scaleSizes": [12, 13, 16, 20, 26, 33, 41]
+  },
+  "rounded": { "buttons": "999px", "cards": "8px", "inputs": "6px", "chips": "18px" },
+  "spacing": { "sectionPadding": { "desktop": 48, "tablet": 36, "mobile": 32 }, "gridGap": 20 },
+  "breakpoints": [375, 414, 800, 1280, 1440, 1920],
+
+  "extensions": {
+    "colorMeta": {
+      "captured": ["#534C46", "#0094D4", "#000000", "#FFFFFF", "#72665B", "#58595B", "#D0CAC6", "#555555", "#F7F6F5", "#CCE5F0", "#27455C", "#F43A11"],
+      "derived": {
+        "primarySoft": { "from": "#0094D4", "method": "85% lightness in OKLCH" },
+        "primaryDeep": { "from": "#0094D4", "method": "darker 25% for hover" },
+        "surfaceMuted": { "from": "#F7F6F5", "method": "−2% lightness" }
+      },
+      "rules": {
+        "primary": "reserved to CTA · link · focus ring",
+        "primarySoft": "decorative tinted surface (chip background, hover bg, hero-side gradient)",
+        "secondary": "dark substrate for high-impact bands (finder-pinned on home, hero on listing pages)",
+        "accent": "alerts / emergency / red flags only — not decorative"
+      }
+    },
+    "typographyMeta": {
+      "headingFamily": { "name": "Metropolis", "captured": true, "weights": [400, 500, 600, 700] },
+      "bodyFamily":    { "name": "Metropolis", "captured": true, "weights": [400, 500, 600] },
+      "scaleAudit": { "current": "ad-hoc (19 sizes captured)", "target": "modular 1.25 (7 sizes)" },
+      "headingCase": { "rule": "uppercase for H1 + section labels only; H3/H4 sentence-case" }
+    },
+    "shadows": {
+      "card": "0 6px 24px -8px rgba(83,76,70,.18)",
+      "note": "single shadow token; captured shadows toned to taupe instead of pure black"
+    },
+    "motion": {
+      "easing": "cubic-bezier(.2,.7,.2,1)",
+      "duration": { "fast": "150ms", "base": "250ms" },
+      "policy": "no decorative motion; transitions on hover/focus only; respect prefers-reduced-motion"
+    },
+
+    "divergence": {
+      "mode": "brand-faithful-A",
+      "seed": {
+        "decade":         { "value": "2025-now",     "picked_by": "default (refresh)" },
+        "craft":          { "value": "digital-web",  "picked_by": "default" },
+        "register":       { "value": "corporate-multi-audience", "picked_by": "inherited from current/PRODUCT.md" },
+        "ground_family":  { "value": "stark-white",  "picked_by": "brand-inherited", "override": "brand-faithful" }
+      },
+      "font_deck": { "name": "brand-inherited", "picked_by": "user-constraint (Mode A pin)" },
+      "palette":   { "source": "inherited from _brand-extraction.json", "picked_by": "user-constraint (Mode A pin)" },
+      "brand_faithful_inversions": [
+        { "rule": "uppercase headings", "scope": "H1 + section labels only", "rationale": "captured surface used uppercase across all headings; restraint is the improvement" },
+        { "rule": "pure-white background retained", "rationale": "brand ground is stark-white; no tint override" },
+        { "rule": "pure-black avoided for body text", "rationale": "warm taupe #534C46 is the captured body color and the brand's quiet signature" }
+      ],
+      "anti_toolbox_hits": []
+    },
+
+    "componentStyle": {
+      "buttons": {
+        "primary":  { "fill": "primary",          "text": "white",          "border": "primary",       "radius": "999px", "case": "uppercase", "size": "12px label / 22px padding" },
+        "outline":  { "fill": "background",       "text": "primaryDeep",    "border": "primary",       "radius": "999px" },
+        "ghost":    { "fill": "transparent",      "text": "white",          "border": "rgba(255,255,255,.6)", "scope": "on-dark substrates" },
+        "textArrow":{ "fill": "transparent",      "text": "primaryDeep",    "trailingGlyph": "→",       "scope": "more / see-all" }
+      },
+      "cards": { "radius": "8px", "border": "1px solid border", "shadow": "card", "padding": "18px" },
+      "inputs": { "radius": "6px", "border": "1.5px solid border", "focus": "border-color primary" },
+      "dualCTAPattern": "refused (anti-toolbox: Generic-2026-SaaS silhouette)"
+    },
+
+    "systemComponentRoles": {
+      "header": { "purpose": "site nav + utility nav + sticky", "positionClass": "sticky-top", "constraints": ["captured", "preserve audience entries"] },
+      "breadcrumb": { "purpose": "trail to home", "positionClass": "directly-under-header", "constraints": ["every non-home page"] },
+      "footer": { "purpose": "audience-grouped link list + brand block + legal row", "positionClass": "page-bottom", "constraints": ["5 columns desktop", "brand block carries Healthline 0848"] },
+      "finder-pinned": { "purpose": "primary conversion surface (clinic / doctor / specialty search)", "positionClass": "home: secondary-band post-tabs; finder-results: hero-band", "constraints": ["always 3+ tabs", "submit button always rightmost"] },
+      "tab-bar": { "purpose": "audience tabs on home; local tabs on destinations", "positionClass": "under-hero", "constraints": ["max 5 tabs", "active tab in primaryDeep"] },
+      "kpi-strip": { "purpose": "4-up numeric proof inside hero or below lead", "positionClass": "hero-right-rail OR section-internal", "constraints": ["4 cells", "n value in primaryDeep 26px"] },
+      "meta-strip": { "purpose": "single-row inline meta (address, phone, language, hours)", "positionClass": "below-hero or below-article-deck", "constraints": ["glyph + label + value"] }
+    },
+
+    "voice": {
+      "do": [
+        "Use the Healthline 0848 number wherever the brand owes a phone path",
+        "Carry the 16/300+/3000+ Kennzahlen in headers, footers, About blocks",
+        "Reserve uppercase to H1 and major section labels",
+        "Lead audience-routing copy with the audience noun (Patient · Zuweiser · Karriere · International)"
+      ],
+      "dont": [
+        "Editorial-register vocabulary ('atelier', 'the studio', 'mise-en-place')",
+        "Wellness-lifestyle softeners ('your journey', 'we celebrate you')",
+        "Hero text on photo without a contrast scrim",
+        "Decorative gradients on body text or on large surfaces"
+      ]
+    },
+
+    "iaPriorities": [
+      { "signal": "commercial-conversion", "evidence": "captured nav: Kliniken / Ärzte / Fachgebiete + quicklinks Kliniksuche / Ärztesuche / Internationale Patienten", "preserveAs": "primary-finder-above-fold", "scope": "site-wide", "mutability": "locked" },
+      { "signal": "phone-conversion", "evidence": "captured: 0848 333 999 Healthline 24/7; appears in hero, footer, dedicated page", "preserveAs": "hero-CTA-and-footer", "scope": "site-wide", "mutability": "locked" },
+      { "signal": "audience-routing", "evidence": "5 captured audiences (patients, doctors, candidates, international, press); each has a first-class entry", "preserveAs": "audience-tab-or-quicklink-or-footer-column", "scope": "site-wide", "mutability": "locked" },
+      { "signal": "AZ-index-pattern", "evidence": "captured Krankheitsbilder A–Z + Behandlungen A–Z quicklinks", "preserveAs": "destination-pages-must-link-back-to-AZ", "scope": "destination-pages", "mutability": "locked" }
+    ],
+
+    "narrative": {
+      "northStar": "Variant C — the multi-audience service dashboard. Hirslanden operationally IS a national health-services switchboard; the refresh stops hiding the conversion paths under typography and shows them.",
+      "overview": "Compact split-panel hero + KPI strip + audience-or-local tab bar + finder-or-content + dense list-rows for editorial / data sections + sticky aside for forms. Section padding 48px / 32px. Photography reused at small framed scale.",
+      "keyCharacteristics": [
+        "Service-dashboard register over editorial-lifestyle register",
+        "Photography small + framed, not full-bleed",
+        "Cyan reserved for action; warm taupe for trust",
+        "Dense list-rows replace card-grids in news / listings"
+      ],
+      "rules": [
+        "Section padding ≤ 64px ≥ 40px on every page (multi-audience-IA hard floor satisfied at 48px)",
+        "Hero text never on photo without a diagonal taupe scrim",
+        "Captured photos reused at the same semantic position they occupy on the live site",
+        "Healthline 0848 number visible on every page (hero CTA or footer)",
+        "Mode A: no fonts outside Metropolis; no colors outside the captured palette"
+      ]
+    },
+
+    "capturedImages": {
+      "hero":         "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-her-onkologie?_ck=2024-10-31T14:14:16.938Z&wid=2900&dpr=off",
+      "healthline":   "https://mediclinic.scene7.com/is/image/mediclinic/Healthline?_ck=2023-10-25T14:09:24.043Z&wid=1100",
+      "hautkrebs":    "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hautkrebs-web?_ck=2026-03-26T07:50&wid=1100",
+      "standorte":    "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-in-ihrer-naehe-karte?_ck=2024-07-29T11&wid=1100",
+      "hingabe":      "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-hingabe-pflege-3?_ck=2025-06-19T15:00&wid=1100",
+      "babygallery":  "https://mediclinic.scene7.com/is/image/mediclinic/gettyimages-1455280026-170667a?_ck=2024-11-14T06&wid=1100",
+      "logo":         "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png"
+    }
+  }
+}

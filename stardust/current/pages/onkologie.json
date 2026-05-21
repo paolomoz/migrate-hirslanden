@@ -1,0 +1,4823 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-05-20T16:17:17.110Z",
+    "waitMs": 3096,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "consentMethod": "button#onetrust-accept-btn-handler",
+    "url": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html"
+  },
+  "meta": {
+    "title": "Medizinische Onkologie - Fachgebiet und Zentren | Hirslanden",
+    "description": "Erfahrene Spezialisten der Medizinischen Onkologie: Diagnostik, Therapie und Nachsorge aus einer Hand. Kontaktieren Sie uns! ",
+    "ogTitle": "Medizinische Onkologie - Fachgebiet und Zentren ",
+    "ogDescription": "Erfahrene Spezialisten der Medizinischen Onkologie: Diagnostik, Therapie und Nachsorge aus einer Hand. Kontaktieren Sie uns! ",
+    "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-logo-detailansicht-praxiszentren?_ck=1616179864108",
+    "lang": "de"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Medizinische Onkologie",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Zentren 26",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Affidea brustCare Brust-Zentrum Zürich",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Bern Biel - Standort Bern",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Bern Biel - Standort Biel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Stephanshorn",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Darmkrebszentrum Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Gynäkologisches Tumorzentrum Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Kopf-Hals-Tumorzentrum Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Mammographie-Screening",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Onko-Netz Standort Bern",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Onko-Netz Standort Thun",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Events 1",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "17",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Begegnungskaffee Tumorzentrum St. Anna",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Publikationen 41",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Gene und Darmkrebs: Risiko erkennen, Vorsorge und Therapie optimieren",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Tumorboard: Zusammen ist besser als allein",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Erfolgreiche Brustkrebs-Behandlung dank individueller Betreuung und fachübergreifender Zusammenarbeit",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Auf dem Weg zur Besserung nach der Darmkrebs-Operation - ein Gespräch mit Giuseppe Caporaso und Prof. Dr. med. Othmar Schöb",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Brustrekonstruktion",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Krebserkrankungen",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Datenschutz-Präferenz-Center",
+      "id": "ot-pc-title"
+    },
+    {
+      "level": 3,
+      "text": "Einwilligungspräferenzen verwalten",
+      "id": "ot-category-title"
+    },
+    {
+      "level": 4,
+      "text": "Cookies für Marketingzwecke",
+      "id": "ot-header-id-C0004"
+    },
+    {
+      "level": 4,
+      "text": "Unbedingt erforderliche Cookies",
+      "id": "ot-header-id-C0001"
+    },
+    {
+      "level": 4,
+      "text": "Funktionelle Cookies",
+      "id": "ot-header-id-C0003"
+    },
+    {
+      "level": 4,
+      "text": "Leistungs-Cookies",
+      "id": "ot-header-id-C0002"
+    },
+    {
+      "level": 3,
+      "text": "Cookie-Liste",
+      "id": null
+    }
+  ],
+  "landmarks": [
+    {
+      "tag": "header",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 145
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 43
+    },
+    {
+      "tag": "div",
+      "role": "menu",
+      "ariaLabel": null,
+      "innerTextLen": 7596
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 738
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": "Seitennavigation für Suchmaschinen",
+      "innerTextLen": 25
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": "Seitennavigation für Suchmaschinen",
+      "innerTextLen": 73
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 652
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 137
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 100
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 77
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Cookie banner",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Preference center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz-Präferenz-Center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "img",
+      "ariaLabel": "Firmenlogo",
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 2105
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 167
+    },
+    {
+      "tag": "p",
+      "role": "status",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 38
+    },
+    {
+      "tag": "div",
+      "role": "list",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "div",
+      "role": "listitem",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 83
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "#nav",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "#content",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/specialites-medicales/oncologie-medicale.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/specialities/medical-oncology.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override"
+    },
+    {
+      "label": "Notfall",
+      "href": "/de/corporate/notfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/specialites-medicales/oncologie-medicale.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/specialities/medical-oncology.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override  show-on-mobile logo-mobile"
+    },
+    {
+      "label": "Suche",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-search"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "/de/corporate/publications/patientengeschichten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Krebs",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "/de/corporate/kampagnen/arbeiten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "/de/corporate/ueber-uns/unternehmensportrait.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Together We Care",
+      "href": "/de/corporate/ueber-uns/together-we-care.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "/de/corporate/ueber-uns/forschung-lehre.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "/de/corporate/partneraerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "/de/corporate/fuer-interessierte-aerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "/de/corporate/zuweiser.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "/de/corporate/fort-und-weiterbildungsangebot.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "/de/corporate/fuer-unternehmen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "cug",
+      "href": "/de/corporate/cug.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Wirbelsäulenchirurgie",
+      "href": "/de/corporate/fachgebiete/wirbelsaeulenchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Allgemeine Innere Medizin",
+      "href": "/de/corporate/fachgebiete/innere-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Praxislabor (KHM)",
+      "href": "/de/corporate/fachgebiete/praxislabor.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neonatologie",
+      "href": "/de/corporate/fachgebiete/neonatologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Prävention und Gesundheitswesen",
+      "href": "/de/corporate/fachgebiete/praevention-und-gesundheitswesen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Vertrauensarzt (SGV)",
+      "href": "/de/corporate/fachgebiete/vertrauensarzt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Plastische, Rekonstruktive und Ästhetische Chirurgie",
+      "href": "/de/corporate/fachgebiete/plastische-rekonstruktiveundaesthetischechirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gynäkologische Zytologie",
+      "href": "/de/corporate/fachgebiete/gynaekologiesche-zytologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schlafmedizin",
+      "href": "/de/corporate/fachgebiete/schlafmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tropen- und Reisemedizin",
+      "href": "/de/corporate/fachgebiete/tropen--und-reisemedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gastroenterologie (Magen-Darmkrankheiten)",
+      "href": "/de/corporate/fachgebiete/gastroenterologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hepatologie (Lebererkrankungen)",
+      "href": "/de/corporate/fachgebiete/hepatologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sonographie (SGUM)",
+      "href": "/de/corporate/fachgebiete/sonographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Akupunktur - Traditionelle Chinesische Medizin (ASA)",
+      "href": "/de/corporate/fachgebiete/akupunktur-traditionelle-chinesische-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Endokrinologie / Diabetologie",
+      "href": "/de/corporate/fachgebiete/endokrinologie-unddiabetologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Orale Implantologie (SSO)",
+      "href": "/de/corporate/fachgebiete/orale-implantologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ophthalmochirurgie (Augenchirurgie)",
+      "href": "/de/corporate/fachgebiete/ophthalmochirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ophthalmologie (Augenheilkunde)",
+      "href": "/de/corporate/fachgebiete/ophthalmologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinische Notfallmedizin (SGNOR)",
+      "href": "/de/corporate/fachgebiete/klinische-notfallmedizinsgnor.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kinderchirurgie",
+      "href": "/de/corporate/fachgebiete/kinderchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pharmazeutische Medizin",
+      "href": "/de/corporate/fachgebiete/pharmazeutische-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sachkunde für dosisintensives Röntgen (KHM)",
+      "href": "/de/corporate/fachgebiete/sachkunde-fuer-dosisintensives-roentgen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Notarzt (SGNOR)",
+      "href": "/de/corporate/fachgebiete/notarzt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hüftsonographie nach Graf beim Neugeborenen und Säugling (SGUM)",
+      "href": "/de/corporate/fachgebiete/hueftsonografie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Konsiliar- und Liaisonpsychiatrie",
+      "href": "/de/corporate/fachgebiete/konsiliar-und-liasonpsychiatrie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schwangerschaftsultraschall (SGUM)",
+      "href": "/de/corporate/fachgebiete/schwangerschaftsultraschall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinische Pharmakologie und Toxikologie",
+      "href": "/de/corporate/fachgebiete/klinische-pharmakologie-und-toxikologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Alterspsychiatrie und Alterspsychotherapie",
+      "href": "/de/corporate/fachgebiete/alterspsychiatrie-und-alterspsychotherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gynäkologische Onkologie",
+      "href": "/de/corporate/fachgebiete/gynaekologische-onkologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herz- und thorakale Gefässchirurgie",
+      "href": "/de/corporate/fachgebiete/herz--und-thorakalegefaesschirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tauch- und Hyperbarmedizin (SUHMS)",
+      "href": "/de/corporate/fachgebiete/tauch--und-hyperbarmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Chirurgie",
+      "href": "/de/corporate/fachgebiete/chirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Intensivmedizin",
+      "href": "/de/corporate/fachgebiete/intensivmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schädelbasischirurgie",
+      "href": "/de/corporate/fachgebiete/schaedelbasischirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Revisionschirurgie",
+      "href": "/de/corporate/fachgebiete/revisionschirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Laserbehandlungen der Haut und hautnahen Schleimhäute (FMCH)",
+      "href": "/de/corporate/fachgebiete/laserbehandlungen-der-haut-und-hautnahen-schleimhaeuten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nuklearmedizin",
+      "href": "/de/corporate/fachgebiete/nuklearmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gastroskopie (Magenspiegelung)",
+      "href": "/de/corporate/fachgebiete/gastroskopie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Check-up",
+      "href": "/de/corporate/fachgebiete/checkup.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Operative Gynäkologie und Geburtshilfe",
+      "href": "/de/corporate/fachgebiete/operative-gynaekologie-und-geburtshilfe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Delegierte Psychotherapie (FMPP)",
+      "href": "/de/corporate/fachgebiete/delegierte-psychotherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Phoniatrie",
+      "href": "/de/corporate/fachgebiete/phoniatrie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fachgebiete/radiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fetomaternale Medizin",
+      "href": "/de/corporate/fachgebiete/fetomaternale-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zytopathologie",
+      "href": "/de/corporate/fachgebiete/zytopathologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Psychiatrie und Psychotherapie",
+      "href": "/de/corporate/fachgebiete/psychiatrie-und-psychotherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kardiologie",
+      "href": "/de/corporate/fachgebiete/kardiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinische Ernährung",
+      "href": "/de/corporate/fachgebiete/klinische-ernaehrung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Invasive Neuroradiologie",
+      "href": "/de/corporate/fachgebiete/invasive-neuroradiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kinder- und Jugendmedizin (Pädiatrie)",
+      "href": "/de/corporate/fachgebiete/kinder--und-jugendmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Psychosomatische und Psychosoziale Medizin (SAPPM)",
+      "href": "/de/corporate/fachgebiete/psychosomatische-und-psychosoziale-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Interventionelle Radiologie",
+      "href": "/de/corporate/fachgebiete/interventionelleradiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Phlebologie (USGG)",
+      "href": "/de/corporate/fachgebiete/phlebologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neuro-Urologie",
+      "href": "/de/corporate/fachgebiete/neurourologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Thoraxchirurgie",
+      "href": "/de/corporate/fachgebiete/thoraxchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Urologie",
+      "href": "/de/corporate/fachgebiete/urologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rheumatologie",
+      "href": "/de/corporate/fachgebiete/rheumatologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Unfallchirurgie",
+      "href": "/de/corporate/fachgebiete/unfallchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Osteopathie",
+      "href": "/de/corporate/fachgebiete/osteopathie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sachkunde für dosisintensive Röntgenuntersuchungen in der Kardiologie (SGK)",
+      "href": "/de/corporate/fachgebiete/sachkunde-fuer-dosisintensive-roentgenuntersuchungen-in-der-kard.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kinder- und Jugendpsychiatrie und -psychotherapie",
+      "href": "/de/corporate/fachgebiete/kinder-und-jugendpsychiatrie-und-psychotherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Handchirurgie",
+      "href": "/de/corporate/fachgebiete/handchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pathologie",
+      "href": "/de/corporate/fachgebiete/pathologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Endoskopisch Retrograde Cholangio-Pankreatographie ERCP (SGG)",
+      "href": "/de/corporate/fachgebiete/endoskopisch-retrograde-cholangio-pankreatographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rhythmologie",
+      "href": "/de/corporate/fachgebiete/rhythmologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzbildgebung",
+      "href": "/de/corporate/fachgebiete/herzbildgebung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Elektroneuromyographie (SGKN)",
+      "href": "/de/corporate/fachgebiete/elektroneuromyographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Physikalische Medizin und Rehabilitation",
+      "href": "/de/corporate/fachgebiete/physikalische-medizinundrehabilitation.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pneumologie (Lungenkrankheiten)",
+      "href": "/de/corporate/fachgebiete/pneumologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Proktologie",
+      "href": "/de/corporate/fachgebiete/proktologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neuraltherapie (SANTH)",
+      "href": "/de/corporate/fachgebiete/neuraltherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Muskuloskelettale Radiologie",
+      "href": "/de/corporate/fachgebiete/muskuloskelettaleradiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gefässchirurgie",
+      "href": "/de/corporate/fachgebiete/gefaesschirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Abdominelle Radiologie",
+      "href": "/de/corporate/fachgebiete/abdominelle-radiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zahnmedizin",
+      "href": "/de/corporate/fachgebiete/zahnmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neurochirurgie",
+      "href": "/de/corporate/fachgebiete/neurochirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Interventionelle Schmerztherapie (SSIPM)",
+      "href": "/de/corporate/fachgebiete/schmerztherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neurologie",
+      "href": "/de/corporate/fachgebiete/neurologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Labormedizinische Analytik FAMH",
+      "href": "/de/corporate/fachgebiete/labormedizinische-analytik.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Allergologie und klinische Immunologie",
+      "href": "/de/corporate/fachgebiete/allergologie-undklinischeimmunologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Angiologie (Gefässmedizin)",
+      "href": "/de/corporate/fachgebiete/angiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Genetik",
+      "href": "/de/corporate/fachgebiete/medizinische-genetik.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nephrologie (Nierenkrankheiten)",
+      "href": "/de/corporate/fachgebiete/nephrologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Oralchirurgie (BAG)",
+      "href": "/de/corporate/fachgebiete/oralchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sport- und Bewegungsmedizin (SEMS)",
+      "href": "/de/corporate/fachgebiete/sportmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hämatologie",
+      "href": "/de/corporate/fachgebiete/haematologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Elektroencephalographie (SGKN)",
+      "href": "/de/corporate/fachgebiete/elektroencephalographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Homöopathie (SVHA)",
+      "href": "/de/corporate/fachgebiete/homoeopathie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Arbeitsmedizin",
+      "href": "/de/corporate/fachgebiete/arbeitsmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lymphologie - Fachgebiet und Zentren",
+      "href": "/de/corporate/fachgebiete/lymphologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Onkologie",
+      "href": "/de/corporate/fachgebiete/onkologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Infektiologie",
+      "href": "/de/corporate/fachgebiete/infektiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Dermatologie und Venerologie",
+      "href": "/de/corporate/fachgebiete/dermatologie-undvenerologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zerebrovaskuläre Krankheiten (SGKN)",
+      "href": "/de/corporate/fachgebiete/zerebrovaskulaere-krankheiten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Senologie / Brustmedizin",
+      "href": "/de/corporate/fachgebiete/senologie-brustmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gynäkologie",
+      "href": "/de/corporate/fachgebiete/gynaekologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Viszeralchirurgie",
+      "href": "/de/corporate/fachgebiete/viszeralchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Anästhesiologie",
+      "href": "/de/corporate/fachgebiete/anaesthesiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Phytotherapie (SMGP)",
+      "href": "/de/corporate/fachgebiete/phytotherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Allgemeine Zahnmedizin (SSO)",
+      "href": "/de/corporate/fachgebiete/allgemeine-zahnmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Geriatrie (Altersmedizin)",
+      "href": "/de/corporate/fachgebiete/geriatrie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Hypnose",
+      "href": "/de/corporate/fachgebiete/medizinische-hypnose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hals-Nasen-Ohren-Krankheiten",
+      "href": "/de/corporate/fachgebiete/hals-nasen-ohren-krankheiten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Radio-Onkologie (Strahlentherapie)",
+      "href": "/de/corporate/fachgebiete/radio-onkologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Endovenöse thermische Ablation von Stammvenen bei Varikose (USGG)",
+      "href": "/de/corporate/fachgebiete/endovenoese-thermische-ablation-von-stammvenen-bei-varikose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rekonstruktive Zahnmedizin (BAG)",
+      "href": "/de/corporate/fachgebiete/rekonstruktive-zahnmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Operative Urologie",
+      "href": "/de/corporate/fachgebiete/operative-urologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Manuelle Medizin (SAMM)",
+      "href": "/de/corporate/fachgebiete/manuelle-medizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Osteologie",
+      "href": "/de/corporate/fachgebiete/osteologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Diagnostische Neuroradiologie",
+      "href": "/de/corporate/fachgebiete/neuroradiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Mund-, Kiefer- und Gesichtschirurgie",
+      "href": "/de/corporate/fachgebiete/kiefer--und-gesichtschirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Orthopädische Chirurgie und Traumatologie des Bewegungsapparates",
+      "href": "/de/corporate/fachgebiete/orthopaedische-chirurgieundtraumatologiedesbewegungsapparates.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Reproduktionsmedizin und gynäkologische Endokrinologie",
+      "href": "/de/corporate/fachgebiete/reproduktionsmedizinundgynaekologischeendokrinologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hals- und Gesichtschirurgie",
+      "href": "/de/corporate/fachgebiete/hals-und-gesichtschirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schmerzspezialist (SPS)",
+      "href": "/de/corporate/fachgebiete/schmerzspezialist.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Molekularpathologie",
+      "href": "/de/corporate/fachgebiete/molekularpathologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Praktische Ärztin / Praktischer Arzt",
+      "href": "/de/corporate/fachgebiete/praktische-aerztin-praktischer-arzt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Point of Care-Ultraschall POCUS (SGUM)",
+      "href": "/de/corporate/fachgebiete/point-of-care-ultraschall-POCUS.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Entwicklungspädiatrie",
+      "href": "/de/corporate/fachgebiete/entwicklungspaediatrie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kindernotfallmedizin",
+      "href": "/de/corporate/fachgebiete/kindernotfallmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Nephrologie",
+      "href": "/de/corporate/fachgebiete/paediatrische-nephrologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Urogynäkologie",
+      "href": "/de/corporate/fachgebiete/urogynaekologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Gastroenterologie und Hepatologie",
+      "href": "/de/corporate/fachgebiete/paediatrische-gastroenterlogie-hepatologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Kardiologie",
+      "href": "/de/corporate/fachgebiete/paediatrische-kardiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Kardiologische Intensivpflege",
+      "href": "/de/corporate/fachgebiete/paediatrische-kardiologische-intensivpflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische und fötale Echokardiographie",
+      "href": "/de/corporate/fachgebiete/paediatrische-foetale-echokardiographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pelvis-Perineologie",
+      "href": "/de/corporate/fachgebiete/pelvis-perineologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Palliativmedizin",
+      "href": "/de/corporate/fachgebiete/palliativmedizin.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Frührehabilitation",
+      "href": "/de/corporate/fachgebiete/fruehrehabilitation.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neuropädiatrie",
+      "href": "/de/corporate/fachgebiete/neuropaediatrie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gynäkologische Senologie",
+      "href": "/de/corporate/fachgebiete/gynaekologische-senologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Sonographie",
+      "href": "/de/corporate/fachgebiete/paediatrische-sonographie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Infektionsprävention und Infektionskontrolle im Gesundheitswesen",
+      "href": "/de/corporate/fachgebiete/infektionspraevention-infektionskontrolle-gesundheitswesen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Onkologie-Hämatologie",
+      "href": "/de/corporate/fachgebiete/paediatrische-onkologie-haematologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Interventionelle Angiologie (SGA)",
+      "href": "/de/corporate/fachgebiete/interventionelle-angiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der Angiologie (SGA)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-angiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der Kardiologie / pädiatrische Kardiologie (SGK / SGPK)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-kardiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nicht-invasive Kardiologie",
+      "href": "/de/corporate/fachgebiete/nicht-invasive-kardiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Chirurgische Senologie",
+      "href": "/de/corporate/fachgebiete/chirurgische-senologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Spezialisierte Traumatologie",
+      "href": "/de/corporate/fachgebiete/spezialisierte-traumatologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kieferorthopädie",
+      "href": "/de/corporate/fachgebiete/kieferorthopaedie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz Chirurgie",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-chirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz Orthopädische Chirurgie und Traumatologie des Bewegungsapparates",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-orthopaedische-chirurgie-traumatologie-bewegungsapparat.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Röntgenaufnahmen im niedrigen und mittleren Dosisbereich (KHM)",
+      "href": "/de/corporate/fachgebiete/roentgenaufnahme-im-niedrigen-mittleren-dosisbereich-khm.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Wirbelsäulenchirurgie",
+      "href": "/de/corporate/fachgebiete/wirbelsaeulen-chirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der Neurochirurgie (SGNC)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-in-der-neurochirurgie-SGNC.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Präklinische Notfallmedizin / Notarzt (SGNOR)",
+      "href": "/de/corporate/fachgebiete/praeklinische-notfallmedizin-notarzt-sgnor.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der Kinderchirurgie (SGKC)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-kinderchirurgie-sgkc.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pädiatrische Radiologie",
+      "href": "/de/corporate/fachgebiete/paediatrische-radiologie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der interventionellen Schmerztherapie (SSIPM)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-schmerztherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medical Examiner of Divers (SUHMS)",
+      "href": "/de/corporate/fachgebiete/medical-examiner-of-divers.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlenschutz in der Handchirurgie (SGH)",
+      "href": "/de/corporate/fachgebiete/strahlenschutz-handchirurgie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gynäkologie und Geburtshilfe",
+      "href": "/de/corporate/fachgebiete/gynaekologie-undgeburtshilfe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Anwenden",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-primary"
+    },
+    {
+      "label": "Affidea brustCare Brust-Zentrum Zürich",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/380.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 533 81 00",
+      "href": "tel:+41445338100",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustcare.zuerich@affidea.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Bern",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/525.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Haus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern",
+      "href": "/de/salem-spital/centers/brustzentrum-bern-biel/kontakt-anfahrt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 337 89 70",
+      "href": "tel:+41313378970",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.bern@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Biel",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/525.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blumenrain 91\n2503 Biel",
+      "href": "/de/salem-spital/centers/brustzentrum-bern-biel.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 42 60",
+      "href": "tel:+41323664260",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.biel@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Klinik St. Anna",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/343.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 419 03 00",
+      "href": "tel:+41414190300",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stanna@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Stephanshorn",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/298.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brauerstrasse 95\nCH-9016 St.Gallen",
+      "href": "/de/klinik-stephanshorn/centers/brustzentrum-stephanshorn/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 73 73",
+      "href": "tel:+41712827373",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stephanshorn@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Darmkrebszentrum Klinik St. Anna",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/635.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 208 38 80",
+      "href": "tel:+41412083880",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:chirurgie.stanna@hin.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Gynäkologisches Tumorzentrum Klinik St. Anna",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/707.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 419 03 03",
+      "href": "tel:+41414190303",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:gyn-zentrum@hin.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/18.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 37 80",
+      "href": "tel:+41443873780",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@kho.ch%20",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Kopf-Hals-Tumorzentrum Klinik St. Anna",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/641.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 544 07 08",
+      "href": "tel:+41415440708",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:khc@hin.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Mammographie-Screening",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/642.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Onko-Netz Standort Bern",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/817.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 33 225 60 60",
+      "href": "tel:+41332256060",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:onko-netz-bern@hin.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Onko-Netz Standort Thun",
+      "href": "/de/corporate/fachgebiete/onkologie.center.html/817.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 33 225 60 60",
+      "href": "tel:+41332256060",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:onko-netz@hin.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Mehr anzeigen",
+      "href": null,
+      "isButton": true,
+      "classes": "load-more"
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/20/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/30/40.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/20/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Mehr anzeigen",
+      "href": null,
+      "isButton": true,
+      "classes": "load-more"
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/15/20.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 4",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/20/25.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 5",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/25/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 6",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/30/35.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 7",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/35/40.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 8",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/40/45.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 9",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/45/50.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "#",
+      "isButton": false,
+      "classes": "footer_top-scroll"
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/",
+      "isButton": false,
+      "classes": "footer_logo"
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Quick Links",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hotellerie",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "/de/corporate/datenschutzerklaerung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "/de/corporate/cookie-richtlinie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Impressum",
+      "href": "/de/corporate/impressum.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "ot-cookie-policy-link"
+    },
+    {
+      "label": "Cookie-Einstellungen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle Cookies akzeptieren",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "privacy-notice-link"
+    },
+    {
+      "label": "Alle zulassen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Back Button",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-link-btn back-btn-handler"
+    },
+    {
+      "label": "Filter Icon",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Clear",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Apply",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Cancel",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-pc-refuse-all-handler"
+    },
+    {
+      "label": "Meine Auswahl bestätigen",
+      "href": null,
+      "isButton": true,
+      "classes": "save-preference-btn-handler onetrust-close-btn-handler"
+    }
+  ],
+  "links": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#nav",
+      "internal": true
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#content",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/specialites-medicales/oncologie-medicale.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/specialities/medical-oncology.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#sidebar",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/notfall.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Über uns",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/specialites-medicales/oncologie-medicale.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/specialities/medical-oncology.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "internal": false
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientengeschichten.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Krebs",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "internal": false
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "https://www.hirslanden.ch/de/corporate/kampagnen/arbeiten.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "internal": true
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "internal": true
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "internal": true
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/unternehmensportrait.html",
+      "internal": true
+    },
+    {
+      "label": "Together We Care",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/together-we-care.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "internal": true
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/forschung-lehre.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/partneraerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "internal": true
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/zuweiser.html",
+      "internal": true
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fort-und-weiterbildungsangebot.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-unternehmen.html",
+      "internal": true
+    },
+    {
+      "label": "cug",
+      "href": "https://www.hirslanden.ch/de/corporate/cug.html",
+      "internal": true
+    },
+    {
+      "label": "Wirbelsäulenchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/wirbelsaeulenchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Allgemeine Innere Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/innere-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Praxislabor (KHM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/praxislabor.html",
+      "internal": true
+    },
+    {
+      "label": "Sachkunde für dosisintensive Untersuchungen und therapeutische Eingriffe in der ",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sachkunde-fuer-dosisintensive-untersuchungen-und-therapeutische-.html",
+      "internal": true
+    },
+    {
+      "label": "Neonatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neonatologie.html",
+      "internal": true
+    },
+    {
+      "label": "Prävention und Gesundheitswesen",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/praevention-und-gesundheitswesen.html",
+      "internal": true
+    },
+    {
+      "label": "Vertrauensarzt (SGV)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/vertrauensarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Plastische, Rekonstruktive und Ästhetische Chirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/plastische-rekonstruktiveundaesthetischechirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Gynäkologische Zytologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gynaekologiesche-zytologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schlafmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/schlafmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Tropen- und Reisemedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/tropen--und-reisemedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Gastroenterologie (Magen-Darmkrankheiten)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gastroenterologie.html",
+      "internal": true
+    },
+    {
+      "label": "Hepatologie (Lebererkrankungen)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/hepatologie.html",
+      "internal": true
+    },
+    {
+      "label": "Sonographie (SGUM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sonographie.html",
+      "internal": true
+    },
+    {
+      "label": "Akupunktur - Traditionelle Chinesische Medizin (ASA)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/akupunktur-traditionelle-chinesische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Endokrinologie / Diabetologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/endokrinologie-unddiabetologie.html",
+      "internal": true
+    },
+    {
+      "label": "Orale Implantologie (SSO)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/orale-implantologie.html",
+      "internal": true
+    },
+    {
+      "label": "Ophthalmochirurgie (Augenchirurgie)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/ophthalmochirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Ophthalmologie (Augenheilkunde)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/ophthalmologie.html",
+      "internal": true
+    },
+    {
+      "label": "Klinische Notfallmedizin (SGNOR)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/klinische-notfallmedizinsgnor.html",
+      "internal": true
+    },
+    {
+      "label": "Kinderchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kinderchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Pharmazeutische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/pharmazeutische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Sachkunde für dosisintensives Röntgen (KHM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sachkunde-fuer-dosisintensives-roentgen.html",
+      "internal": true
+    },
+    {
+      "label": "Notarzt (SGNOR)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/notarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Hüftsonographie nach Graf beim Neugeborenen und Säugling (SGUM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/hueftsonografie.html",
+      "internal": true
+    },
+    {
+      "label": "Konsiliar- und Liaisonpsychiatrie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/konsiliar-und-liasonpsychiatrie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaftsultraschall (SGUM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/schwangerschaftsultraschall.html",
+      "internal": true
+    },
+    {
+      "label": "Klinische Pharmakologie und Toxikologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/klinische-pharmakologie-und-toxikologie.html",
+      "internal": true
+    },
+    {
+      "label": "Alterspsychiatrie und Alterspsychotherapie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/alterspsychiatrie-und-alterspsychotherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Gynäkologische Onkologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gynaekologische-onkologie.html",
+      "internal": true
+    },
+    {
+      "label": "Herz- und thorakale Gefässchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/herz--und-thorakalegefaesschirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Tauch- und Hyperbarmedizin (SUHMS)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/tauch--und-hyperbarmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Chirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/chirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Intensivmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/intensivmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Schädelbasischirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/schaedelbasischirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Revisionschirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/revisionschirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Laserbehandlungen der Haut und hautnahen Schleimhäute (FMCH)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/laserbehandlungen-der-haut-und-hautnahen-schleimhaeuten.html",
+      "internal": true
+    },
+    {
+      "label": "Nuklearmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/nuklearmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Gastroskopie (Magenspiegelung)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gastroskopie.html",
+      "internal": true
+    },
+    {
+      "label": "Check-up",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/checkup.html",
+      "internal": true
+    },
+    {
+      "label": "Operative Gynäkologie und Geburtshilfe",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/operative-gynaekologie-und-geburtshilfe.html",
+      "internal": true
+    },
+    {
+      "label": "Delegierte Psychotherapie (FMPP)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/delegierte-psychotherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Phoniatrie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/phoniatrie.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/radiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Fetomaternale Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/fetomaternale-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Zytopathologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/zytopathologie.html",
+      "internal": true
+    },
+    {
+      "label": "Psychiatrie und Psychotherapie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/psychiatrie-und-psychotherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Kardiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Klinische Ernährung",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/klinische-ernaehrung.html",
+      "internal": true
+    },
+    {
+      "label": "Invasive Neuroradiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/invasive-neuroradiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Kinder- und Jugendmedizin (Pädiatrie)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kinder--und-jugendmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Psychosomatische und Psychosoziale Medizin (SAPPM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/psychosomatische-und-psychosoziale-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Interventionelle Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/interventionelleradiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Phlebologie (USGG)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/phlebologie.html",
+      "internal": true
+    },
+    {
+      "label": "Neuro-Urologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neurourologie.html",
+      "internal": true
+    },
+    {
+      "label": "Sachkunde für dosisintensive Untersuchungen und therapeutische Eingriffe in der ",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sachkunde-fuer-dosisintensive-untersuchungen-und-therapeutische-0.html",
+      "internal": true
+    },
+    {
+      "label": "Thoraxchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/thoraxchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Urologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/urologie.html",
+      "internal": true
+    },
+    {
+      "label": "Rheumatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/rheumatologie.html",
+      "internal": true
+    },
+    {
+      "label": "Unfallchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/unfallchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Osteopathie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/osteopathie.html",
+      "internal": true
+    },
+    {
+      "label": "Sachkunde für dosisintensive Röntgenuntersuchungen in der Kardiologie (SGK)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sachkunde-fuer-dosisintensive-roentgenuntersuchungen-in-der-kard.html",
+      "internal": true
+    },
+    {
+      "label": "Kinder- und Jugendpsychiatrie und -psychotherapie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kinder-und-jugendpsychiatrie-und-psychotherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Handchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/handchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Pathologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/pathologie.html",
+      "internal": true
+    },
+    {
+      "label": "Endoskopisch Retrograde Cholangio-Pankreatographie ERCP (SGG)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/endoskopisch-retrograde-cholangio-pankreatographie.html",
+      "internal": true
+    },
+    {
+      "label": "Rhythmologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/rhythmologie.html",
+      "internal": true
+    },
+    {
+      "label": "Herzbildgebung",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/herzbildgebung.html",
+      "internal": true
+    },
+    {
+      "label": "Elektroneuromyographie (SGKN)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/elektroneuromyographie.html",
+      "internal": true
+    },
+    {
+      "label": "Physikalische Medizin und Rehabilitation",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/physikalische-medizinundrehabilitation.html",
+      "internal": true
+    },
+    {
+      "label": "Pneumologie (Lungenkrankheiten)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/pneumologie.html",
+      "internal": true
+    },
+    {
+      "label": "Proktologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/proktologie.html",
+      "internal": true
+    },
+    {
+      "label": "Neuraltherapie (SANTH)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neuraltherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Muskuloskelettale Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/muskuloskelettaleradiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Gefässchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gefaesschirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Abdominelle Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/abdominelle-radiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Zahnmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/zahnmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Neurochirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neurochirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Interventionelle Schmerztherapie (SSIPM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/schmerztherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Neurologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neurologie.html",
+      "internal": true
+    },
+    {
+      "label": "Labormedizinische Analytik FAMH",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/labormedizinische-analytik.html",
+      "internal": true
+    },
+    {
+      "label": "Allergologie und klinische Immunologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/allergologie-undklinischeimmunologie.html",
+      "internal": true
+    },
+    {
+      "label": "Angiologie (Gefässmedizin)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/angiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Genetik",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/medizinische-genetik.html",
+      "internal": true
+    },
+    {
+      "label": "Nephrologie (Nierenkrankheiten)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/nephrologie.html",
+      "internal": true
+    },
+    {
+      "label": "Oralchirurgie (BAG)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/oralchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Sport- und Bewegungsmedizin (SEMS)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Hämatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/haematologie.html",
+      "internal": true
+    },
+    {
+      "label": "Elektroencephalographie (SGKN)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/elektroencephalographie.html",
+      "internal": true
+    },
+    {
+      "label": "Homöopathie (SVHA)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/homoeopathie.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitsmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/arbeitsmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Lymphologie - Fachgebiet und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/lymphologie.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Onkologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html",
+      "internal": true
+    },
+    {
+      "label": "Infektiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/infektiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Dermatologie und Venerologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/dermatologie-undvenerologie.html",
+      "internal": true
+    },
+    {
+      "label": "Zerebrovaskuläre Krankheiten (SGKN)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/zerebrovaskulaere-krankheiten.html",
+      "internal": true
+    },
+    {
+      "label": "Senologie / Brustmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/senologie-brustmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Gynäkologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gynaekologie.html",
+      "internal": true
+    },
+    {
+      "label": "Viszeralchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/viszeralchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Anästhesiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/anaesthesiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Phytotherapie (SMGP)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/phytotherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Allgemeine Zahnmedizin (SSO)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/allgemeine-zahnmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Geriatrie (Altersmedizin)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/geriatrie.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Hypnose",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/medizinische-hypnose.html",
+      "internal": true
+    },
+    {
+      "label": "Hals-Nasen-Ohren-Krankheiten",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/hals-nasen-ohren-krankheiten.html",
+      "internal": true
+    },
+    {
+      "label": "Radio-Onkologie (Strahlentherapie)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/radio-onkologie.html",
+      "internal": true
+    },
+    {
+      "label": "Endovenöse thermische Ablation von Stammvenen bei Varikose (USGG)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/endovenoese-thermische-ablation-von-stammvenen-bei-varikose.html",
+      "internal": true
+    },
+    {
+      "label": "Rekonstruktive Zahnmedizin (BAG)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/rekonstruktive-zahnmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Operative Urologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/operative-urologie.html",
+      "internal": true
+    },
+    {
+      "label": "Manuelle Medizin (SAMM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/manuelle-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Osteologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/osteologie.html",
+      "internal": true
+    },
+    {
+      "label": "Diagnostische Neuroradiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neuroradiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Mund-, Kiefer- und Gesichtschirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kiefer--und-gesichtschirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädische Chirurgie und Traumatologie des Bewegungsapparates",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/orthopaedische-chirurgieundtraumatologiedesbewegungsapparates.html",
+      "internal": true
+    },
+    {
+      "label": "Reproduktionsmedizin und gynäkologische Endokrinologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/reproduktionsmedizinundgynaekologischeendokrinologie.html",
+      "internal": true
+    },
+    {
+      "label": "Hals- und Gesichtschirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/hals-und-gesichtschirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Schmerzspezialist (SPS)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/schmerzspezialist.html",
+      "internal": true
+    },
+    {
+      "label": "Molekularpathologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/molekularpathologie.html",
+      "internal": true
+    },
+    {
+      "label": "Praktische Ärztin / Praktischer Arzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/praktische-aerztin-praktischer-arzt.html",
+      "internal": true
+    },
+    {
+      "label": "Point of Care-Ultraschall POCUS (SGUM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/point-of-care-ultraschall-POCUS.html",
+      "internal": true
+    },
+    {
+      "label": "Entwicklungspädiatrie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/entwicklungspaediatrie.html",
+      "internal": true
+    },
+    {
+      "label": "Kindernotfallmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kindernotfallmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Nephrologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-nephrologie.html",
+      "internal": true
+    },
+    {
+      "label": "Urogynäkologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/urogynaekologie.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Gastroenterologie und Hepatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-gastroenterlogie-hepatologie.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Kardiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Kardiologische Intensivpflege",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-kardiologische-intensivpflege.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische und fötale Echokardiographie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-foetale-echokardiographie.html",
+      "internal": true
+    },
+    {
+      "label": "Pelvis-Perineologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/pelvis-perineologie.html",
+      "internal": true
+    },
+    {
+      "label": "Palliativmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/palliativmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Frührehabilitation",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/fruehrehabilitation.html",
+      "internal": true
+    },
+    {
+      "label": "Neuropädiatrie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/neuropaediatrie.html",
+      "internal": true
+    },
+    {
+      "label": "Gynäkologische Senologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gynaekologische-senologie.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Sonographie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-sonographie.html",
+      "internal": true
+    },
+    {
+      "label": "Infektionsprävention und Infektionskontrolle im Gesundheitswesen",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/infektionspraevention-infektionskontrolle-gesundheitswesen.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Onkologie-Hämatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-onkologie-haematologie.html",
+      "internal": true
+    },
+    {
+      "label": "Interventionelle Angiologie (SGA)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/interventionelle-angiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Angiologie (SGA)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-angiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Kardiologie / pädiatrische Kardiologie (SGK / SGPK)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Nicht-invasive Kardiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/nicht-invasive-kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Chirurgische Senologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/chirurgische-senologie.html",
+      "internal": true
+    },
+    {
+      "label": "Spezialisierte Traumatologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/spezialisierte-traumatologie.html",
+      "internal": true
+    },
+    {
+      "label": "Kieferorthopädie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/kieferorthopaedie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz Chirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-chirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz Orthopädische Chirurgie und Traumatologie des Bewegungsapparates",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-orthopaedische-chirurgie-traumatologie-bewegungsapparat.html",
+      "internal": true
+    },
+    {
+      "label": "Röntgenaufnahmen im niedrigen und mittleren Dosisbereich (KHM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/roentgenaufnahme-im-niedrigen-mittleren-dosisbereich-khm.html",
+      "internal": true
+    },
+    {
+      "label": "Wirbelsäulenchirurgie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/wirbelsaeulen-chirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Neurochirurgie (SGNC)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-in-der-neurochirurgie-SGNC.html",
+      "internal": true
+    },
+    {
+      "label": "Präklinische Notfallmedizin / Notarzt (SGNOR)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/praeklinische-notfallmedizin-notarzt-sgnor.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Kinderchirurgie (SGKC)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-kinderchirurgie-sgkc.html",
+      "internal": true
+    },
+    {
+      "label": "Pädiatrische Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/paediatrische-radiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Pneumologie (SGP) und in der pädiatrischen Pneumologie (SG",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-pneumologie.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der interventionellen Schmerztherapie (SSIPM)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-schmerztherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Medical Examiner of Divers (SUHMS)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/medical-examiner-of-divers.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlenschutz in der Handchirurgie (SGH)",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/strahlenschutz-handchirurgie.html",
+      "internal": true
+    },
+    {
+      "label": "Gynäkologie und Geburtshilfe",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/gynaekologie-undgeburtshilfe.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Affidea brustCare Brust-Zentrum Zürich",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/380.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 533 81 00",
+      "href": "tel:+41445338100",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustcare.zuerich@affidea.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Bern",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/525.html",
+      "internal": true
+    },
+    {
+      "label": "Haus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern",
+      "href": "https://www.hirslanden.ch/de/salem-spital/centers/brustzentrum-bern-biel/kontakt-anfahrt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 337 89 70",
+      "href": "tel:+41313378970",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.bern@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Biel",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/525.html",
+      "internal": true
+    },
+    {
+      "label": "Blumenrain 91\n2503 Biel",
+      "href": "https://www.hirslanden.ch/de/salem-spital/centers/brustzentrum-bern-biel.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 42 60",
+      "href": "tel:+41323664260",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.biel@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/343.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 419 03 00",
+      "href": "tel:+41414190300",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/298.html",
+      "internal": true
+    },
+    {
+      "label": "Brauerstrasse 95\nCH-9016 St.Gallen",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/centers/brustzentrum-stephanshorn/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 282 73 73",
+      "href": "tel:+41712827373",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stephanshorn@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Darmkrebszentrum Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/635.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 208 38 80",
+      "href": "tel:+41412083880",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:chirurgie.stanna@hin.ch",
+      "internal": false
+    },
+    {
+      "label": "Gynäkologisches Tumorzentrum Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/707.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 419 03 03",
+      "href": "tel:+41414190303",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:gyn-zentrum@hin.ch",
+      "internal": false
+    },
+    {
+      "label": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/18.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 387 37 80",
+      "href": "tel:+41443873780",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@kho.ch%20",
+      "internal": false
+    },
+    {
+      "label": "Kopf-Hals-Tumorzentrum Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/641.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 544 07 08",
+      "href": "tel:+41415440708",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:khc@hin.ch",
+      "internal": false
+    },
+    {
+      "label": "Mammographie-Screening",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/642.html",
+      "internal": true
+    },
+    {
+      "label": "Onko-Netz Standort Bern",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/817.html",
+      "internal": true
+    },
+    {
+      "label": "+41 33 225 60 60",
+      "href": "tel:+41332256060",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:onko-netz-bern@hin.ch",
+      "internal": false
+    },
+    {
+      "label": "Onko-Netz Standort Thun",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.center.html/817.html",
+      "internal": true
+    },
+    {
+      "label": "+41 33 225 60 60",
+      "href": "tel:+41332256060",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:onko-netz@hin.ch",
+      "internal": false
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/20/30.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/30/40.html",
+      "internal": true
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/content/list-centers.filter.html/20/30.html",
+      "internal": true
+    },
+    {
+      "label": "17\nJun.\n\t\nLuzern, weitere Termine verfügbar\nBegegnungskaffee Tumorzentrum St. An",
+      "href": "https://www.hirslanden.ch/de/klinik-st--anna/kurse-und-veranstaltungen/gesundheitsthemen/tumorzentrum-begegnungskaffee.html",
+      "internal": true
+    },
+    {
+      "label": "Gene und Darmkrebs: Risiko erkennen, Vorsorge und Therapie optimieren\n\nMedizin P",
+      "href": "https://www.hirslanden.ch/de/hirslandenblog/medizin/gene-und-darmkrebs-risiko-erkennen-vorsorge-und-therapie.html",
+      "internal": true
+    },
+    {
+      "label": "Tumorboard: Zusammen ist besser als allein\n\nMedizin Prof. Dr. med. Christoph Ren",
+      "href": "https://www.hirslanden.ch/de/hirslandenblog/medizin/tumorboard-zusammen-ist-besser-als-allein.html",
+      "internal": true
+    },
+    {
+      "label": "Erfolgreiche Brustkrebs-Behandlung dank individueller Betreuung und fachübergrei",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientenzeitschrift--news-/moderne-brustkrebs-behandlung--fachuebergreifende-zusammenarbeit.html",
+      "internal": true
+    },
+    {
+      "label": "Auf dem Weg zur Besserung nach der Darmkrebs-Operation - ein Gespräch mit Giusep",
+      "href": "https://www.hirslanden.ch/de/hirslandenblog/medizin/auf-dem-weg-zur-besserung-nach-der-darmkrebs-operation--ein-ges.html",
+      "internal": true
+    },
+    {
+      "label": "Brustrekonstruktion\n\nGesundheitssendung CheckUp Dr. med. Marina Barandun 06.11.2",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri/brustrekonstruktion.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/15/20.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 4",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/20/25.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 5",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/25/30.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 6",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/30/35.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 7",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/35/40.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 8",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/40/45.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 9",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/45/50.html",
+      "internal": true
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "internal": true
+    },
+    {
+      "label": "Krebserkrankungen\n\nErfahren Sie mehr über die Diagnose und Behandlungsmöglichkei",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.facebook.com/Hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.instagram.com/hirslanden/",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.tiktok.com/@hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://ch.linkedin.com/company/hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.youtube.com/user/Privatklinikgruppe",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://blog.hirslanden.ch/",
+      "internal": false
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/",
+      "internal": true
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "internal": false
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "https://www.hirslanden.ch/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "https://www.hirslanden.ch/de/corporate/datenschutzerklaerung.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "https://www.hirslanden.ch/de/corporate/cookie-richtlinie.html",
+      "internal": true
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.hirslanden.ch/de/corporate/impressum.html",
+      "internal": true
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.onetrust.com/products/cookie-consent/",
+      "internal": false
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.hirslanden.ch/de/corporate/search.html",
+      "method": "GET",
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort...",
+          "ariaLabel": null
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort/Name",
+          "ariaLabel": null
+        },
+        {
+          "type": "text",
+          "name": "",
+          "placeholder": "Ort",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 120,
+        "y": 18,
+        "w": 60,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-more-white.svg",
+      "srcset": null,
+      "alt": "Mehr anzeigen",
+      "width": 24,
+      "height": 24,
+      "rect": {
+        "x": 428.609375,
+        "y": 3904.75,
+        "w": 24,
+        "h": 24
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-more-white.svg",
+      "srcset": null,
+      "alt": "Mehr anzeigen",
+      "width": 24,
+      "height": 24,
+      "rect": {
+        "x": 1040.609375,
+        "y": 1348.78125,
+        "w": 24,
+        "h": 24
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/28_Wendepunkt-1200x627_72dpi:1-1?_ck=2023-09-06T09%253A14%253A24.319Z&wid=625&hei=627&dpr=off",
+      "srcset": null,
+      "alt": "1354243827",
+      "width": 625,
+      "height": 627,
+      "rect": {
+        "x": 936,
+        "y": 1462.78125,
+        "w": 384,
+        "h": 384
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden Home",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 4334.0625,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "srcset": null,
+      "alt": "Firmenlogo",
+      "width": 2042,
+      "height": 280,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "srcset": null,
+      "alt": "Powered by Onetrust",
+      "width": 568,
+      "height": 53,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bgs": [
+    {
+      "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-search.svg",
+      "tag": "input",
+      "cls": "type-ahead-search search-overlay-input",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "tag": "button",
+      "cls": "onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-ic",
+      "rect": {
+        "x": 662,
+        "y": 703.84375,
+        "w": 44,
+        "h": 44
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png",
+      "tag": "div",
+      "cls": "ot-floating-button__front custom-persistent-icon",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "innerTextLen": 656,
+      "innerText": "Der Onkologe veranlasst beim Verdacht auf eine Krebserkrankung die nötigen Untersuchungen. Abhängig vom Resultat wird er die geeignete Behandlungsmethode auswählen. Er entscheidet z.B., welches Medikament bei einer so genannten Chemotherapie eingesetzt wird oder ob der Tumor operativ entfernt werden soll. Gegebenenfalls lässt er eine Bestrahlung durchführen. Dazu arbeitet er eng mit dem Radio-Onkologen, dem Spezialisten für Strahlentherapie, zusammen.\n\nDer Onkologe behandelt ebenfalls die Begleiterscheinungen (z.B. Schmerzen) von Krebserkrankungen. Er begleitet seinen Patienten auch nach der Therapie und führt die nötigen Nachuntersuchungen durch.\n",
+      "cls": "text section"
+    },
+    {
+      "heading": "Zentren 26",
+      "innerTextLen": 1351,
+      "innerText": "Zentren 26\nStichwort/Name\nAnwenden\nAffidea brustCare Brust-Zentrum Zürich\nSeefeldstrasse 214\n8008 Zürich\nT +41 44 533 81 00\nE-Mail\nReguläre Sprechstunden\nMontag – Freitag\n8.15 – 17.30\n\nAbendsprechstunde\nMittwoch\n8.15 – 20.00\nBrustzentrum Bern Biel - Standort Bern\nHaus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern\nT +41 31 337 89 70\nE-Mail\nBrustzentrum Bern Biel - Standort Biel\nBlumenrain 91\n2503 Biel\nT +41 32 366 42 60\nE-Mail\nBrustzentrum Klinik St. Anna\nLützelmatt 3\n6006 Luzern\nT +41 41 419 03 00\nE-Mail\nBrustzentrum Stephanshorn\nBrauerstrasse 95\nCH-9016 St.Gallen\nT +41 71 282 73 73\nF +41 71 282 75 30\nE-Mail\nDarmkrebszentrum Klinik St. Anna\nKontakt Chirurgie Zentrum St. Anna\nÄrztehaus Lützelmatt 1\n6006 Luzern\nT +41 41 208 38 80\nE-Mail\nGynäkologisches Tumorzentrum Klinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\nT +41 41 419 03 03\nE-Mail\nKlinik für Hämatologie & Onkologie Hirslanden Zürich\nWitellikerstrasse 40\n8032 Zürich\nT +41 44 387 37 80\nF +41 44 387 22 75\nE-Mail\nKopf-Hals-Tumorzentrum Klinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\nT +41 41 544 07 08\nE-Mail\nMammographie-Screening\nMedbase Bern Bahnhof\n\nParkterrasse 10\n3012 Bern\nOnko-Netz Standort Bern\nMonbijoustrasse 10\n3011 Bern\nT +41 33 225 60 60\nE-Mail\nOnko-Netz Standort Thun\nBahnhofstrasse 3\n3600 Thun\nT +41 33 225 60 60\nE-Mail\n Mehr anzeigen\nSeite 2 Seite 3 Next Page",
+      "cls": "centers list section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 14,
+      "innerText": "Stichwort/Name",
+      "cls": "filter-section always-visible-section filter-field typeahead__container"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "filter-section filter-additional"
+    },
+    {
+      "heading": "Events 1",
+      "innerTextLen": 91,
+      "innerText": "Events 1\n17\nJun.\n\t\nLuzern, weitere Termine verfügbar\nBegegnungskaffee Tumorzentrum St. Anna",
+      "cls": "events list section"
+    },
+    {
+      "heading": "Publikationen 41",
+      "innerTextLen": 740,
+      "innerText": "Publikationen 41\nGene und Darmkrebs: Risiko erkennen, Vorsorge und Therapie optimieren\n\nMedizin Prof. Sabina Gallati Kraemer 21.04.2026\n\nTumorboard: Zusammen ist besser als allein\n\nMedizin Prof. Dr. med. Christoph Renner 21.11.2023\n\nErfolgreiche Brustkrebs-Behandlung dank individueller Betreuung und fachübergreifender Zusammenarbeit\n\nPatientenzeitschrift \"News\" PD Dr. Nik Hauser 19.09.2023\n\nAuf dem Weg zur Besserung nach der Darmkrebs-Operation - ein Gespräch mit Giuseppe Caporaso und Prof. Dr. med. Othmar Schöb\n\nMedizin Prof. Dr. med. Othmar Schöb 30.03.2023\n\nBrustrekonstruktion\n\nGesundheitssendung CheckUp Dr. med. Marina Barandun 06.11.2022\n\n Mehr anzeigen\nSeite 2 Seite 3 Seite 4 Seite 5 Seite 6 Seite 7 Seite 8 Seite 9 Next Page",
+      "cls": "publications list section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": "Krebserkrankungen",
+      "innerTextLen": 152,
+      "innerText": "Krebserkrankungen\n\nErfahren Sie mehr über die Diagnose und Behandlungsmöglichkeiten bei Krebs und finden Sie Informationen zu den häufigsten Krebsarten.",
+      "cls": "reference section"
+    },
+    {
+      "heading": "Einwilligungspräferenzen verwalten",
+      "innerTextLen": 2105,
+      "innerText": "Einwilligungspräferenzen verwaltenCookies für Marketingzwecke  Cookies für Marketingzwecke Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.Unbedingt erforderliche CookiesImmer aktivDiese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.Funktionelle Cookies  Funktionelle Cookies Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren eini",
+      "cls": "ot-sdk-row ot-cat-grp"
+    },
+    {
+      "heading": "Cookie-Liste",
+      "innerTextLen": 167,
+      "innerText": "Back ButtonCookie-Liste Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-hide ot-hosts-ui ot-pc-scrollbar"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 38,
+      "innerText": "Clear checkbox label labelApply Cancel",
+      "cls": ""
+    },
+    {
+      "heading": null,
+      "innerTextLen": 83,
+      "innerText": "Consent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-host-cnt ot-pc-scrollbar"
+    }
+  ],
+  "bodyParas": [
+    "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.",
+    "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei.",
+    "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+  ],
+  "faqs": [
+    {
+      "q": "Cookies für Marketingzwecke",
+      "a": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben."
+    },
+    {
+      "q": "Unbedingt erforderliche Cookies",
+      "a": "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten."
+    },
+    {
+      "q": "Funktionelle Cookies",
+      "a": "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei."
+    },
+    {
+      "q": "Leistungs-Cookies",
+      "a": "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+    }
+  ],
+  "colorCounts": {
+    "rgb(0, 0, 0)": 77,
+    "rgb(83, 76, 70)": 1021,
+    "rgb(0, 148, 212)": 131,
+    "rgb(255, 255, 255)": 65,
+    "rgba(0, 0, 0, 0)": 5,
+    "rgb(247, 246, 245)": 30,
+    "rgb(244, 58, 17)": 6,
+    "rgb(208, 202, 198)": 21,
+    "rgb(247, 247, 246)": 4,
+    "rgb(147, 136, 128)": 18,
+    "rgb(0, 148, 211)": 2,
+    "rgb(114, 102, 91)": 16,
+    "rgb(207, 202, 198)": 1,
+    "rgb(182, 173, 165)": 20,
+    "rgb(240, 239, 237)": 1,
+    "rgba(0, 0, 0, 0.5)": 1,
+    "rgb(88, 89, 91)": 32,
+    "rgb(85, 85, 85)": 16,
+    "rgb(249, 255, 250)": 1,
+    "rgb(39, 69, 92)": 8,
+    "rgb(118, 118, 118)": 3,
+    "rgb(233, 233, 233)": 4,
+    "rgb(56, 96, 190)": 2,
+    "rgb(105, 105, 105)": 1,
+    "rgb(244, 244, 244)": 1,
+    "rgb(101, 101, 101)": 2,
+    "rgb(106, 170, 228)": 1
+  },
+  "fontCounts": {
+    "\"Times New Roman\"": 68,
+    "Metropolis, Arial, sans-serif": 844,
+    "Metropolis, Arial, Helvetica, sans-serif": 436,
+    "sans-serif": 5,
+    "Metropolis": 1,
+    "Metropolis-Medium, Arial, Helvetica, sans-serif": 3,
+    "Arial": 9
+  },
+  "fontSizeCounts": {
+    "16px": 623,
+    "14px": 473,
+    "10px": 5,
+    "13px": 17,
+    "24px": 32,
+    "12px": 17,
+    "1px": 5,
+    "18px": 114,
+    "22px": 5,
+    "42px": 3,
+    "34px": 3,
+    "30px": 1,
+    "20px": 13,
+    "48px": 5,
+    "40px": 1,
+    "13.008px": 6,
+    "14.4px": 15,
+    "13.6px": 9,
+    "12.992px": 9,
+    "12.8px": 1,
+    "13.3333px": 9
+  },
+  "radiusCounts": {
+    "50%": 2,
+    "1px": 11,
+    "18px": 17,
+    "36px": 3,
+    "4px": 5,
+    "2.5px": 2,
+    "2px": 20,
+    "3px": 2,
+    "20px": 3,
+    "50px": 1,
+    "17px": 1,
+    "100px": 2
+  },
+  "shadowCounts": {
+    "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px": 1,
+    "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px": 4,
+    "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px": 5,
+    "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px": 1,
+    "rgb(255, 255, 255) 8px 0px 0px 0px, rgb(255, 255, 255) -8px 0px 0px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px": 1,
+    "rgb(153, 153, 153) 0px 2px 10px -3px": 1,
+    "rgb(199, 197, 199) -3px -3px 5px -2px": 1,
+    "rgb(199, 197, 199) 0px 0px 12px 2px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px": 2
+  },
+  "heroCandidates": [],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "heroHeadline": "Medizinische Onkologie",
+  "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+  "bodyInnerText": "Zur Navigation springen\nZum Inhalt springen\nHealthline\nKliniken\nÄrzte\nFachgebiete\nSuche\nFachgebiete\nMedizinische Onkologie\nMedizinische Onkologie\n\nDie Onkologie beschäftigt sich mit den verschiedenen Tumoren, namentlich mit den Krebserkrankungen des Menschen. Der Begriff Krebs steht für etwa 150 verschiedene Formen der Erkrankung. Die bekanntesten und häufigsten Tumorarten sind sicher der Brustkrebs, der Lungen-, der Darm- und der Prostatakrebs. Nach wie vor stellt der Brustkrebs bei Frauen die häufigste Tumorerkrankung dar. Bei Männern ist dies der Lungenkrebs. Je nach Art, Grösse und Lokalisation eines Tumors können sich die Symptome der Erkrankung und auch die Heilungschancen stark unterscheiden.\n\nDer Onkologe veranlasst beim Verdacht auf eine Krebserkrankung die nötigen Untersuchungen. Abhängig vom Resultat wird er die geeignete Behandlungsmethode auswählen. Er entscheidet z.B., welches Medikament bei einer so genannten Chemotherapie eingesetzt wird oder ob der Tumor operativ entfernt werden soll. Gegebenenfalls lässt er eine Bestrahlung durchführen. Dazu arbeitet er eng mit dem Radio-Onkologen, dem Spezialisten für Strahlentherapie, zusammen.\n\nDer Onkologe behandelt ebenfalls die Begleiterscheinungen (z.B. Schmerzen) von Krebserkrankungen. Er begleitet seinen Patienten auch nach der Therapie und führt die nötigen Nachuntersuchungen durch.\n\n\nZentren 26\nStichwort/Name\nAnwenden\nAffidea brustCare Brust-Zentrum Zürich\nSeefeldstrasse 214\n8008 Zürich\nT +41 44 533 81 00\nE-Mail\nReguläre Sprechstunden\nMontag – Freitag\n8.15 – 17.30\n\nAbendsprechstunde\nMittwoch\n8.15 – 20.00\nBrustzentrum Bern Biel - Standort Bern\nHaus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern\nT +41 31 337 89 70\nE-Mail\nBrustzentrum Bern Biel - Standort Biel\nBlumenrain 91\n2503 Biel\nT +41 32 366 42 60\nE-Mail\nBrustzentrum Klinik St. Anna\nLützelmatt 3\n6006 Luzern\nT +41 41 419 03 00\nE-Mail\nBrustzentrum Stephanshorn\nBrauerstrasse 95\nCH-9016 St.Gallen\nT +41 71 282 73 73\nF +41 71 282 75 30\nE-Mail\nDarmkrebszentrum Klinik St. Anna\nKontakt Chirurgie Zentrum St. Anna\nÄrztehaus Lützelmatt 1\n6006 Luzern\nT +41 41 208 38 80\nE-Mail\nGynäkologisches Tumorzentrum Klinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\nT +41 41 419 03 03\nE-Mail\nKlinik für Hämatologie & Onkologie Hirslanden Zürich\nWitellikerstrasse 40\n8032 Zürich\nT +41 44 387 37 80\nF +41 44 387 22 75\nE-Mail\nKopf-Hals-Tumorzentrum Klinik St. Anna\nSt. Anna-Strasse 32\n6006 Luzern\nT +41 41 544 07 08\nE-Mail\nMammographie-Screening\nMedbase Bern Bahnhof\n\nParkterrasse 10\n3012 Bern\nOnko-Netz Standort Bern\nMonbijoustrasse 10\n3011 Bern\nT +41 33 225 60 60\nE-Mail\nOnko-Netz Standort Thun\nBahnhofstrasse 3\n3600 Thun\nT +41 33 225 60 60\nE-Mail\n Mehr anzeigen\nSeite 2 Seite 3 Next Page\nEvents 1\n17\nJun.\n\t\nLuzern, weitere Termine verfügbar\nBegegnungskaffee Tumorzentrum St. Anna\nPublikationen 41\nGene und Darmkrebs: Risiko erkennen, Vorsorge und Therapie optimieren\n\nMedizin Prof. Sabina Gallati Kraemer 21.04.2026\n\nTumorboard: Zusammen ist besser als allein\n\nMedizin Prof. Dr. med. Christoph Renner 21.11.2023\n\nErfolgreiche Brustkrebs-Behandlung dank individueller Betreuung und fachübergreifender Zusammenarbeit\n\nPatientenzeitschrift \"News\" PD Dr. Nik Hauser 19.09.2023\n\nAuf dem Weg zur Besserung nach der Darmkrebs-Operation - ein Gespräch mit Giuseppe Caporaso und Prof. Dr. med. Othmar Schöb\n\nMedizin Prof. Dr. med. Othmar Schöb 30.03.2023\n\nBrustrekonstruktion\n\nGesundheitssendung CheckUp Dr. med. Marina Barandun 06.11.2022\n\n Mehr anzeigen\nSeite 2 Seite 3 Seite 4 Seite 5 Seite 6 Seite 7 Seite 8 Seite 9 Next Page\nKrebserkrankungen\n\nErfahren Sie mehr über die Diagnose und Behandlungsmöglichkeiten bei Krebs und finden Sie Informationen zu den häufigsten Krebsarten.\n\nHIRSLANDEN-GRUPPE\n\n16 Kliniken, über 300 medizinische Zentren und Institute sowie über 3 000 Ärztinnen und Ärzte – Ihre Gesundheit steht bei uns im Mittelpunkt!\n\nFOLGEN SIE UNS\nZurück zum Seitenanfang\nHirslanden Home\nNotfallnummer\n144\nQuick Links\nBesucher-Informationen\nHirslanden Baby\nVersicherungsfragen\nInternationale Patienten\nKurse & Veranstaltungen\nGesundheitsvideos\nLeistungsangebot\nKliniken & Zentren\nHirslanden in Ihrer Region\nÄrzte und Ärztinnen finden\nHotellerie\nÜber uns\nHirslanden-Gruppe\nQualität\nJobs & Karriere\nMedien & News\nDatenschutz\nKontakt\n© Hirslanden-Gruppe 2026\nNutzungsbedingungen\nDatenschutz Website\nCookie Richtlinie\nImpressum\nWenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen. Cookie Policy\nCookie-Einstellungen\nAlle ablehnen Alle Cookies akzeptieren"
+}

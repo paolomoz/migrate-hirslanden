@@ -1,0 +1,33 @@
+{
+  "_provenance": { "skill": "stardust:direct", "updatedAt": "2026-05-20T16:10:00Z" },
+  "site": {
+    "originUrl": "https://www.hirslanden.ch/",
+    "extractedAt": "2026-05-20T16:00:00Z",
+    "pageCap": 10,
+    "totalDiscovered": 10,
+    "crawled": 10,
+    "mode": "brand-faithful-A"
+  },
+  "direction": {
+    "resolvedAt": "2026-05-20T16:10:00Z",
+    "phrase": "brand-faithful refresh of hirslanden.ch — anchored on Variant C (Zentrale, service-dashboard)",
+    "directionFile": "stardust/direction.md",
+    "variantMode": "single",
+    "variants": ["C"],
+    "iaFidelity": "verbatim",
+    "density": "packed",
+    "mode": "brand-faithful-A"
+  },
+  "pages": [
+    { "slug": "home",                       "url": "https://www.hirslanden.ch/de/corporate.html",                                                                                                                                              "status": "directed", "currentStatePath": "stardust/current/pages/home.json" },
+    { "slug": "kliniken",                   "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/kliniken.html",                                                                                                                "status": "directed", "currentStatePath": "stardust/current/pages/kliniken.json" },
+    { "slug": "hirslanden-in-ihrer-naehe",  "url": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",                                                                                               "status": "directed", "currentStatePath": "stardust/current/pages/hirslanden-in-ihrer-naehe.json" },
+    { "slug": "onkologie",                  "url": "https://www.hirslanden.ch/de/corporate/fachgebiete/onkologie.html",                                                                                                                        "status": "directed", "currentStatePath": "stardust/current/pages/onkologie.json" },
+    { "slug": "brustkrebs",                 "url": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html",                                                                                                                  "status": "directed", "currentStatePath": "stardust/current/pages/brustkrebs.json" },
+    { "slug": "dr-med-jean-pierre-elsig",   "url": "https://www.hirslanden.ch/de/corporate/aerzte/3/dr-med-jean-pierre-elsig.html",                                                                                                            "status": "directed", "currentStatePath": "stardust/current/pages/dr-med-jean-pierre-elsig.json" },
+    { "slug": "healthline",                 "url": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",                                                                                                                 "status": "directed", "currentStatePath": "stardust/current/pages/healthline.json" },
+    { "slug": "medien-und-news",            "url": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",                                                                                                                              "status": "directed", "currentStatePath": "stardust/current/pages/medien-und-news.json" },
+    { "slug": "karrierepfade",              "url": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",                                                                                                              "status": "directed", "currentStatePath": "stardust/current/pages/karrierepfade.json" },
+    { "slug": "news-imageable-genome",      "url": "https://www.hirslanden.ch/de/corporate/medien-und-news/medienmitteilungen-und-news/identifikation-des-imageable-genome-eroeffnet-neue-Ansaetze-fuer-die-medizinische-bildgebende-diagnostik.html", "status": "directed", "currentStatePath": "stardust/current/pages/news-imageable-genome.json" }
+  ]
+}

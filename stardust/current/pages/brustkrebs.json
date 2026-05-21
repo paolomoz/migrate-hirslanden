@@ -1,0 +1,5420 @@
+{
+  "_provenance": {
+    "skill": "stardust:extract",
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-05-20T16:17:20.792Z",
+    "waitMs": 3429,
+    "waitMode": "medium",
+    "httpStatus": 200,
+    "consentMethod": "button#onetrust-accept-btn-handler",
+    "url": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html"
+  },
+  "meta": {
+    "title": "Brustkrebs - Symptome, Diagnose & Behandlung | Hirslanden",
+    "description": "Wissenswertes zu Brustkrebs. Informieren Sie sich bei Hirslanden über Symptome & Ursachen von Brustkrebs.",
+    "ogTitle": "Brustkrebs - Symptome, Diagnose & Behandlung ",
+    "ogDescription": "Wissenswertes zu Brustkrebs. Informieren Sie sich bei Hirslanden über Symptome & Ursachen von Brustkrebs.",
+    "ogImage": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-aarau-tumor-zentrum-brustkrebs-ultraschall?_ck=2023-02-14T14%3A03%3A03.601Z",
+    "lang": "de"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Brustkrebs",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Entstehung und Ursachen",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Symptome und Diagnose",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Behandlung und Therapie",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Kliniken & Zentren",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Affidea Plastic Surgery Group",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Affidea brustCare Brust-Zentrum Zürich",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brust Zentrum Hirslanden Klinik Aarau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Bern Biel - Standort Bern",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Bern Biel - Standort Biel",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Klinik St. Anna",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Zürichsee",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Brustzentrum Stephanshorn",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Geburtenabteilung Linde",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Institut für Radiotherapie Aarau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Schönheits- und Pflegetipps für die Frau",
+      "id": null
+    },
+    {
+      "level": 3,
+      "text": "Die Brust richtig abtasten",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Infografik die Brust richtig abtasten",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Publikationen 22",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Brustkrebs: Die Geschichte zweier Schwestern",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Neue Methode zur Erkennung von Brustkrebs",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Mit einer genetischen Abklärung dem Krebs zuvor­kommen",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Als Breast Care Nurse muss ich manchmal einfach nur dasein können",
+      "id": null
+    },
+    {
+      "level": 4,
+      "text": "Genetische Analysen im Bereich Brustkrebs: «Wir schauen uns den ganzen Familienstammbaum an»",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Datenschutz-Präferenz-Center",
+      "id": "ot-pc-title"
+    },
+    {
+      "level": 3,
+      "text": "Einwilligungspräferenzen verwalten",
+      "id": "ot-category-title"
+    },
+    {
+      "level": 4,
+      "text": "Cookies für Marketingzwecke",
+      "id": "ot-header-id-C0004"
+    },
+    {
+      "level": 4,
+      "text": "Unbedingt erforderliche Cookies",
+      "id": "ot-header-id-C0001"
+    },
+    {
+      "level": 4,
+      "text": "Funktionelle Cookies",
+      "id": "ot-header-id-C0003"
+    },
+    {
+      "level": 4,
+      "text": "Leistungs-Cookies",
+      "id": "ot-header-id-C0002"
+    },
+    {
+      "level": 3,
+      "text": "Cookie-Liste",
+      "id": null
+    }
+  ],
+  "landmarks": [
+    {
+      "tag": "header",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 155
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 72
+    },
+    {
+      "tag": "div",
+      "role": "menu",
+      "ariaLabel": null,
+      "innerTextLen": 7596
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 602
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 738
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": "Seitennavigation für Suchmaschinen",
+      "innerTextLen": 25
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": "Seitennavigation für Suchmaschinen",
+      "innerTextLen": 41
+    },
+    {
+      "tag": "footer",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 652
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 137
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 100
+    },
+    {
+      "tag": "nav",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 77
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Cookie banner",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz",
+      "innerTextLen": 304
+    },
+    {
+      "tag": "div",
+      "role": "region",
+      "ariaLabel": "Preference center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "dialog",
+      "ariaLabel": "Datenschutz-Präferenz-Center",
+      "innerTextLen": 3276
+    },
+    {
+      "tag": "div",
+      "role": "img",
+      "ariaLabel": "Firmenlogo",
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 2105
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "input",
+      "role": "switch",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 167
+    },
+    {
+      "tag": "p",
+      "role": "status",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 38
+    },
+    {
+      "tag": "div",
+      "role": "list",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "div",
+      "role": "listitem",
+      "ariaLabel": null,
+      "innerTextLen": 21
+    },
+    {
+      "tag": "section",
+      "role": null,
+      "ariaLabel": null,
+      "innerTextLen": 83
+    },
+    {
+      "tag": "svg",
+      "role": "presentation",
+      "ariaLabel": null,
+      "innerTextLen": 0
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "#nav",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "#content",
+      "isButton": false,
+      "classes": "accessible"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/description-pathologies/cancer-du-sein.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/disease-patterns/breast-cancer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override"
+    },
+    {
+      "label": "Notfall",
+      "href": "/de/corporate/notfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Healthline",
+      "href": "/de/corporate/ueber-uns/kontakt/healthline.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "#",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "FR",
+      "href": "/fr/corporate/description-pathologies/cancer-du-sein.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "EN",
+      "href": "/en/corporate/disease-patterns/breast-cancer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": "hir-logo logo-override  show-on-mobile logo-mobile"
+    },
+    {
+      "label": "Suche",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-search"
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "/de/corporate/publications/patientengeschichten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Krebs",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Radiologie",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "/de/corporate/kampagnen/arbeiten.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "/de/corporate/ueber-uns/unternehmensportrait.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Together We Care",
+      "href": "/de/corporate/ueber-uns/together-we-care.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "/de/corporate/ueber-uns/forschung-lehre.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": null,
+      "isButton": false,
+      "classes": "sidebar_nav-item-link show-on-mobile"
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "/de/corporate/partneraerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "/de/corporate/fuer-interessierte-aerzte.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink"
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "/de/corporate/zuweiser.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "/de/corporate/fort-und-weiterbildungsangebot.html",
+      "isButton": false,
+      "classes": "sidebar_nav-item-sublink sidebar_nav-item-sublink-main"
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/home.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherung",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "/de/corporate/leistungsuebersicht-stationaer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "/de/corporate/gesundheitswissen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlungen",
+      "href": "/de/corporate/behandlungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "/de/corporate/fachgebiete.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "/de/corporate/publications.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "/de/corporate/aerzte-und-pflege.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "/de/corporate/fuer-unternehmen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "cug",
+      "href": "/de/corporate/cug.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Angina pectoris",
+      "href": "/de/corporate/krankheitsbilder/angina-pectoris.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Aortenaneurysma",
+      "href": "/de/corporate/krankheitsbilder/aortenaneurysma.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Arterienverkalkung",
+      "href": "/de/corporate/krankheitsbilder/arterienverkalkung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hohe Blutfettwerte (Hypercholesterinämie)",
+      "href": "/de/corporate/krankheitsbilder/hohes-cholesterin-hohe-blutfettwerte.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Endokarditis",
+      "href": "/de/corporate/krankheitsbilder/endokarditis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Vorhofflimmern",
+      "href": "/de/corporate/krankheitsbilder/vorhofflimmern.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzmuskelentzündung",
+      "href": "/de/corporate/krankheitsbilder/herzmuskelnentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Perikarditis",
+      "href": "/de/corporate/krankheitsbilder/perikarditis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tiefer Blutdruck",
+      "href": "/de/corporate/krankheitsbilder/tiefer-blutdruck.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzinfarkt",
+      "href": "/de/corporate/krankheitsbilder/herzinfarkt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzklappenfehler",
+      "href": "/de/corporate/krankheitsbilder/herzklappenfehler.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzrhythmusstörungen",
+      "href": "/de/corporate/krankheitsbilder/herzrhythmusstoerungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bluthochdruck",
+      "href": "/de/corporate/krankheitsbilder/hoher-blutdruck.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Koronare Herzkrankheit",
+      "href": "/de/corporate/krankheitsbilder/koronare-herzkrankheit.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krampfadern",
+      "href": "/de/corporate/krankheitsbilder/krampfadern.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lungenödem",
+      "href": "/de/corporate/krankheitsbilder/lungenoedem.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schlaganfall",
+      "href": "/de/corporate/krankheitsbilder/schlaganfall-hirnschlag.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Metabolisches Syndrom",
+      "href": "/de/corporate/krankheitsbilder/metabolisches-syndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Periphere arterielle Verschlusskrankheit",
+      "href": "/de/corporate/krankheitsbilder/periphere-arterielle-verschlusskrankheit.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Venenentzündung",
+      "href": "/de/corporate/krankheitsbilder/venenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zuckerkrankheit, Diabetes",
+      "href": "/de/corporate/krankheitsbilder/zuckerkrankheit-diabetes.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bauchhöhlenschwangerschaft",
+      "href": "/de/corporate/krankheitsbilder/bauchhoehlenschwangerschaft.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brustentzündung",
+      "href": "/de/corporate/krankheitsbilder/brustentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brustkrebs",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fehlgeburt",
+      "href": "/de/corporate/krankheitsbilder/fehlgeburt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Menstruationsstörungen",
+      "href": "/de/corporate/krankheitsbilder/menstruationsstoerungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brustzysten",
+      "href": "/de/corporate/krankheitsbilder/brustzysten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Eierstockkrebs",
+      "href": "/de/corporate/krankheitsbilder/eierstockkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Eierstockzysten",
+      "href": "/de/corporate/krankheitsbilder/eierstockzysten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Eileiterentzündung",
+      "href": "/de/corporate/krankheitsbilder/eileiterentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Eileiterschwangerschaft",
+      "href": "/de/corporate/krankheitsbilder/eileiterschwangerschaft.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Endometriose",
+      "href": "/de/corporate/krankheitsbilder/endometriose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Feigwarzen",
+      "href": "/de/corporate/krankheitsbilder/feigwarzen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gebärmutterhalskrebs",
+      "href": "/de/corporate/krankheitsbilder/gebaermutterhalskrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gebärmutterkrebs",
+      "href": "/de/corporate/krankheitsbilder/gebaermutterkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gebärmuttersenkung",
+      "href": "/de/corporate/krankheitsbilder/gebaermuttersenkung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blasenentzündung",
+      "href": "/de/corporate/krankheitsbilder/blasenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Mastopathie",
+      "href": "/de/corporate/krankheitsbilder/mastopathie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Myom",
+      "href": "/de/corporate/krankheitsbilder/myom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Prämenstruelles Syndrom (PMS)",
+      "href": "/de/corporate/krankheitsbilder/praemenstruelles-syndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Scheidenentzündung",
+      "href": "/de/corporate/krankheitsbilder/scheidenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Scheidenkrebs",
+      "href": "/de/corporate/krankheitsbilder/scheidenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Scheidenpilz",
+      "href": "/de/corporate/krankheitsbilder/scheidenpilz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schwangerschaftsbluthochdruck",
+      "href": "/de/corporate/krankheitsbilder/schwangerschaftsbluthochdruck.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schwangerschaftsdiabetes",
+      "href": "/de/corporate/krankheitsbilder/schwangerschaftsdiabetes.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Urininkontinenz",
+      "href": "/de/corporate/krankheitsbilder/urininkontinenz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Baker-Zyste",
+      "href": "/de/corporate/krankheitsbilder/baker-zyste.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bauchspeicheldrüsenkrebs",
+      "href": "/de/corporate/krankheitsbilder/bauchspeicheldruesenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirntumor",
+      "href": "/de/corporate/krankheitsbilder/hirntumor.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Prostatakrebs",
+      "href": "/de/corporate/krankheitsbilder/prostatakrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Scheidenausfluss",
+      "href": "/de/corporate/krankheitsbilder/scheidenausfluss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Achillessehnenriss",
+      "href": "/de/corporate/krankheitsbilder/achillessehnenriss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Darmkrebs",
+      "href": "/de/corporate/krankheitsbilder/darmkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hautkrebs",
+      "href": "/de/corporate/krankheitsbilder/hautkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leberkrebs",
+      "href": "/de/corporate/krankheitsbilder/leberkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Arthrose",
+      "href": "/de/corporate/krankheitsbilder/arthrose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bandscheibenvorfall",
+      "href": "/de/corporate/krankheitsbilder/bandscheibenvorfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Beckenbruch",
+      "href": "/de/corporate/krankheitsbilder/beckenbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ganglion",
+      "href": "/de/corporate/krankheitsbilder/ganglion.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seitenbandriss am Knie",
+      "href": "/de/corporate/krankheitsbilder/seitenbandriss-am-knie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bänderzerrung Sprunggelenk",
+      "href": "/de/corporate/krankheitsbilder/baenderzerrung-sprunggelenk.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fersensporn",
+      "href": "/de/corporate/krankheitsbilder/fersensporn.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hallux valgus",
+      "href": "/de/corporate/krankheitsbilder/hallux-valgus.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hammerzehe, Krallenzehe",
+      "href": "/de/corporate/krankheitsbilder/hammerzehe-krallenzehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Unterarmbruch",
+      "href": "/de/corporate/krankheitsbilder/unterarmbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Karpaltunnelsyndrom",
+      "href": "/de/corporate/krankheitsbilder/karpaltunnelsyndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kniescheibenerkrankung",
+      "href": "/de/corporate/krankheitsbilder/kniescheibenerkrankung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kniescheibenverrenkung",
+      "href": "/de/corporate/krankheitsbilder/kniescheibenverrenkung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Knöchelbruch",
+      "href": "/de/corporate/krankheitsbilder/knoechelbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kompartmentsyndrom",
+      "href": "/de/corporate/krankheitsbilder/kompartmentsyndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kreuzbandriss",
+      "href": "/de/corporate/krankheitsbilder/kreuzbandriss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Meniskusschaden",
+      "href": "/de/corporate/krankheitsbilder/meniskusschaden.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morbus Bechterew",
+      "href": "/de/corporate/krankheitsbilder/morbus-bechterew.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morbus Sudeck",
+      "href": "/de/corporate/krankheitsbilder/morbus-sudeck.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Muskelfaserriss",
+      "href": "/de/corporate/krankheitsbilder/muskelzerrung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Oberarmbruch",
+      "href": "/de/corporate/krankheitsbilder/oberarmbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Osteoporose",
+      "href": "/de/corporate/krankheitsbilder/osteoporose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Rheumatoide Arthritis",
+      "href": "/de/corporate/krankheitsbilder/rheumatoide-arthritis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schleudertrauma",
+      "href": "/de/corporate/krankheitsbilder/schleudertrauma.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schenkelhalsfraktur",
+      "href": "/de/corporate/krankheitsbilder/schenkelhalsfraktur.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schlüsselbeinbruch",
+      "href": "/de/corporate/krankheitsbilder/schluesselbeinbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schultergelenkentzündung",
+      "href": "/de/corporate/krankheitsbilder/schultergelenkentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schulterverrenkung",
+      "href": "/de/corporate/krankheitsbilder/schulterverrenkung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sehnenscheidenentzündung",
+      "href": "/de/corporate/krankheitsbilder/sehnenscheidenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Senkfuss, Plattfuss",
+      "href": "/de/corporate/krankheitsbilder/senkfuss-plattfuss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Skoliose",
+      "href": "/de/corporate/krankheitsbilder/skoliose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tennisarm, Golferellbogen",
+      "href": "/de/corporate/krankheitsbilder/tennisarm-golferellbogen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Unterschenkelbruch",
+      "href": "/de/corporate/krankheitsbilder/unterschenkelbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Wirbelkörperbruch",
+      "href": "/de/corporate/krankheitsbilder/wirbelkoerperbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blasenkrebs",
+      "href": "/de/corporate/krankheitsbilder/blasenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gallenblasenkrebs",
+      "href": "/de/corporate/krankheitsbilder/gallenblasenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gastrointestinale Stromatumore",
+      "href": "/de/corporate/krankheitsbilder/gastrointestinale-stromatumore.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hodenkrebs",
+      "href": "/de/corporate/krankheitsbilder/hodenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kehlkopfkrebs",
+      "href": "/de/corporate/krankheitsbilder/kehlkopfkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Knochenkrebs",
+      "href": "/de/corporate/krankheitsbilder/knochenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leukämie",
+      "href": "/de/corporate/krankheitsbilder/leukaemie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lymphdrüsenkrebs",
+      "href": "/de/corporate/krankheitsbilder/lymphdruesenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Magenkrebs",
+      "href": "/de/corporate/krankheitsbilder/magenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nierenkrebs",
+      "href": "/de/corporate/krankheitsbilder/nierenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Adipositas",
+      "href": "/de/corporate/krankheitsbilder/adipositas.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Peniskrebs",
+      "href": "/de/corporate/krankheitsbilder/peniskrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schilddrüsenkrebs",
+      "href": "/de/corporate/krankheitsbilder/schilddruesenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Speiseröhrenkrebs",
+      "href": "/de/corporate/krankheitsbilder/speiseroehrenkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Thymuskrebs",
+      "href": "/de/corporate/krankheitsbilder/thymuskrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Analfissur",
+      "href": "/de/corporate/krankheitsbilder/analfissur.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bauchfellentzündung",
+      "href": "/de/corporate/krankheitsbilder/bauchfellentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blinddarmentzündung",
+      "href": "/de/corporate/krankheitsbilder/blinddarmentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Darmdivertikel",
+      "href": "/de/corporate/krankheitsbilder/darmdivertikel.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Darmpolypen",
+      "href": "/de/corporate/krankheitsbilder/darmpolypen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gallenblasenentzündung",
+      "href": "/de/corporate/krankheitsbilder/gallenblasenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Aids",
+      "href": "/de/corporate/krankheitsbilder/aids.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gallensteine",
+      "href": "/de/corporate/krankheitsbilder/gallensteine.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hämorrhoiden",
+      "href": "/de/corporate/krankheitsbilder/haemorrhoiden.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistenbruch",
+      "href": "/de/corporate/krankheitsbilder/leistenbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Refluxkrankheit",
+      "href": "/de/corporate/krankheitsbilder/refluxkrankheit.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zwerchfellbruch",
+      "href": "/de/corporate/krankheitsbilder/zwerchfellbruch.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Alzheimer Demenz",
+      "href": "/de/corporate/krankheitsbilder/alzheimer-demenz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Anämie (Blutarmut)",
+      "href": "/de/corporate/krankheitsbilder/anaemie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Asthma",
+      "href": "/de/corporate/krankheitsbilder/asthma.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Basaliom",
+      "href": "/de/corporate/krankheitsbilder/basaliom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bindehautentzündung",
+      "href": "/de/corporate/krankheitsbilder/bindehautentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blasensteine",
+      "href": "/de/corporate/krankheitsbilder/blasensteine.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Bronchitis",
+      "href": "/de/corporate/krankheitsbilder/bronchitis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Burnout",
+      "href": "/de/corporate/krankheitsbilder/burnout.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Colitis ulcerosa",
+      "href": "/de/corporate/krankheitsbilder/colitis-ulcerosa.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "COPD",
+      "href": "/de/corporate/krankheitsbilder/copd.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morbus Crohn",
+      "href": "/de/corporate/krankheitsbilder/morbus-crohn.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Durchfall",
+      "href": "/de/corporate/krankheitsbilder/durchfall.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Eisenmangel",
+      "href": "/de/corporate/krankheitsbilder/eisenmangel.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Epilepsie",
+      "href": "/de/corporate/krankheitsbilder/epilepsie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gicht",
+      "href": "/de/corporate/krankheitsbilder/gicht.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Glaukom",
+      "href": "/de/corporate/krankheitsbilder/glaukom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Glomerulonephritis",
+      "href": "/de/corporate/krankheitsbilder/glomerulonephritis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Grauer Star",
+      "href": "/de/corporate/krankheitsbilder/grauer-star.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gürtelrose",
+      "href": "/de/corporate/krankheitsbilder/guertelrose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hepatitis",
+      "href": "/de/corporate/krankheitsbilder/hepatitis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herpes",
+      "href": "/de/corporate/krankheitsbilder/herpes.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lipom",
+      "href": "/de/corporate/krankheitsbilder/lipom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lungenentzündung",
+      "href": "/de/corporate/krankheitsbilder/lungenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Magen-Darm-Infektion",
+      "href": "/de/corporate/krankheitsbilder/magen-darm-infektion.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Magengeschwür",
+      "href": "/de/corporate/krankheitsbilder/magengeschwuer.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Multiples Myelom",
+      "href": "/de/corporate/krankheitsbilder/multiples-myelom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Makuladegeneration",
+      "href": "/de/corporate/krankheitsbilder/makuladegeneration.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Multiple Sklerose",
+      "href": "/de/corporate/krankheitsbilder/multiple-sklerose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nasenpolypen",
+      "href": "/de/corporate/krankheitsbilder/nasenpolypen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nierenbeckenentzündung",
+      "href": "/de/corporate/krankheitsbilder/nierenbeckenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Niereninsuffizienz",
+      "href": "/de/corporate/krankheitsbilder/niereninsuffizienz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Morbus Parkinson",
+      "href": "/de/corporate/krankheitsbilder/morbus-parkinson.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nierensteine",
+      "href": "/de/corporate/krankheitsbilder/nierensteine.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pfeiffersches Drüsenfieber",
+      "href": "/de/corporate/krankheitsbilder/pfeiffersches-druesenfieber.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Pneumothorax",
+      "href": "/de/corporate/krankheitsbilder/pneumothorax.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Prostatavergrösserung",
+      "href": "/de/corporate/krankheitsbilder/prostatavergroesserung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Restless-Legs-Syndrom",
+      "href": "/de/corporate/krankheitsbilder/restless-legs-syndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Reizdarm",
+      "href": "/de/corporate/krankheitsbilder/reizdarm.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schädel-Hirn-Trauma",
+      "href": "/de/corporate/krankheitsbilder/schaedel-hirn-trauma.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schilddrüsenentzündung",
+      "href": "/de/corporate/krankheitsbilder/schilddruesenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schilddrüsenüberfunktion",
+      "href": "/de/corporate/krankheitsbilder/schilddruesenueberfunktion.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schilddrüsenunterfunktion",
+      "href": "/de/corporate/krankheitsbilder/schilddruesenunterfunktion.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schlafapnoe-Syndrom",
+      "href": "/de/corporate/krankheitsbilder/schlafapnoe-syndrom.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Psoriasis (Schuppenflechten)",
+      "href": "/de/corporate/krankheitsbilder/psoriasis-schuppenflechte.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schlafstörungen",
+      "href": "/de/corporate/krankheitsbilder/schlafstoerungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Speiseröhrenentzündung",
+      "href": "/de/corporate/krankheitsbilder/speiseroehrenentzuendung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tinnitus",
+      "href": "/de/corporate/krankheitsbilder/tinnitus.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Tuberkulose",
+      "href": "/de/corporate/krankheitsbilder/tuberkulose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Verstopfung",
+      "href": "/de/corporate/krankheitsbilder/verstopfung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hörsturz",
+      "href": "/de/corporate/krankheitsbilder/hoersturz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leberzirrhose",
+      "href": "/de/corporate/krankheitsbilder/leberzirrhose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lipödem",
+      "href": "/de/corporate/krankheitsbilder/lipoedem.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Migräne",
+      "href": "/de/corporate/krankheitsbilder/migraene-kopfschmerzen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Schwarzer Hautkrebs",
+      "href": "/de/corporate/krankheitsbilder/schwarzer-hautkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Weisser Hautkrebs",
+      "href": "/de/corporate/krankheitsbilder/weisser-hautkrebs.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Covid-19",
+      "href": "/de/corporate/krankheitsbilder/corona-covid-19.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Chronische Schmerzen",
+      "href": "/de/corporate/krankheitsbilder/chronische-schmerzen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nierenkolik",
+      "href": "/de/corporate/krankheitsbilder/nierenkolik.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nackenstarre - Diagnose und Behandlung",
+      "href": "/de/corporate/krankheitsbilder/nackenstarre.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kammerflimmern",
+      "href": "/de/corporate/krankheitsbilder/kammerflimmern.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Herzinsuffizienz",
+      "href": "/de/corporate/krankheitsbilder/herzinsuffizienz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hexenschuss",
+      "href": "/de/corporate/krankheitsbilder/hexenschuss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Neurodermitis – Symptome, Diagnose & Behandlung",
+      "href": "/de/corporate/krankheitsbilder/neurodermitis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Borreliose",
+      "href": "/de/corporate/krankheitsbilder/borreliose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sinusitis",
+      "href": "/de/corporate/krankheitsbilder/sinusitis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lungenembolie",
+      "href": "/de/corporate/krankheitsbilder/lungenembolie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Thrombose",
+      "href": "/de/corporate/krankheitsbilder/thrombose.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Thrombose, Lungenembolie",
+      "href": "/de/corporate/krankheitsbilder/thrombose-lungenembolie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zeckenbiss - Was ist zu tun?",
+      "href": "/de/corporate/krankheitsbilder/zeckenbiss.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Atemnot",
+      "href": "/de/corporate/krankheitsbilder/atemnot.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Verbrennungen",
+      "href": "/de/corporate/krankheitsbilder/verbrennungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Wunden",
+      "href": "/de/corporate/krankheitsbilder/wunden.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Insektenstich",
+      "href": "/de/corporate/krankheitsbilder/insektenstich.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Fieber",
+      "href": "/de/corporate/krankheitsbilder/fieber.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Misstritt",
+      "href": "/de/corporate/krankheitsbilder/misstritt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Lebensmittelvergiftung",
+      "href": "/de/corporate/krankheitsbilder/lebensmittelvergiftung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gehirnerschütterung",
+      "href": "/de/corporate/krankheitsbilder/gehirnerschuetterung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Sepsis (Blutvergiftung)",
+      "href": "/de/corporate/krankheitsbilder/sepsis.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "/de/corporate/krankheitsbilder.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Entstehung und Ursachen",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.html#entstehen",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Diagnose",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.html#diagnose",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Behandlung und Therapie",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.html#behandlung",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Unterstützung bei der Arztsuche?\n0848 333 999\nHirslanden Healthline",
+      "href": "tel:0848333999",
+      "isButton": false,
+      "classes": "contact-tel-content-wrapper"
+    },
+    {
+      "label": "Erklärvideo «Die Brust richtig abtasten»",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/video/die-brust-richtig-abtasten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Strahlentherapie",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen/strahlentherapie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Anwenden",
+      "href": null,
+      "isButton": true,
+      "classes": "button button-primary"
+    },
+    {
+      "label": "Affidea Plastic Surgery Group",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/538.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "41 44 826 50 60",
+      "href": "tel:41448265060",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:psg.zuerich@affidea.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Affidea brustCare Brust-Zentrum Zürich",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/380.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 533 81 00",
+      "href": "tel:+41445338100",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustcare.zuerich@affidea.ch",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Brust Zentrum Hirslanden Klinik Aarau",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/235.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ziegelrain 29\n5000 Aarau",
+      "href": "/de/hirslanden-klinik-aarau/centers/brust-zentrum-aarau/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 78 40",
+      "href": "tel:+41628367840",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.aarau@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Bern",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/525.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Haus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern",
+      "href": "/de/salem-spital/centers/brustzentrum-bern-biel/kontakt-anfahrt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 31 337 89 70",
+      "href": "tel:+41313378970",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.bern@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Biel",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/525.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Blumenrain 91\n2503 Biel",
+      "href": "/de/salem-spital/centers/brustzentrum-bern-biel.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 42 60",
+      "href": "tel:+41323664260",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.biel@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Klinik St. Anna",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/343.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 41 419 03 00",
+      "href": "tel:+41414190300",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stanna@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Brustzentrum Zürichsee",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/640.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 209 22 22",
+      "href": "tel:+41442092222",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum-zurichsee@hin.ch%20",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Brustzentrum Stephanshorn",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/298.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Brauerstrasse 95\nCH-9016 St.Gallen",
+      "href": "/de/klinik-stephanshorn/centers/brustzentrum-stephanshorn/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 71 282 73 73",
+      "href": "tel:+41712827373",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stephanshorn@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Geburtenabteilung Linde",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/530.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Klinik Linde\nBlumenrain 105\n2503 Biel",
+      "href": "/de/klinik-linde/centers/geburtenabteilung/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 32 366 41 83",
+      "href": "tel:+41323664183",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:geburtenabteilung.linde@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Institut für Radiotherapie Aarau",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/132.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 62 836 78 00",
+      "href": "tel:+41628367800",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:radiotherapie.aarau@hirslanden.ch",
+      "isButton": true,
+      "classes": "button button-contact"
+    },
+    {
+      "label": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "href": "/de/corporate/krankheitsbilder/brustkrebs.center.html/18.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "+41 44 387 37 80",
+      "href": "tel:+41443873780",
+      "isButton": false,
+      "classes": "contact-number"
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@kho.ch%20",
+      "isButton": true,
+      "classes": "button button-contact hir-ext-link"
+    },
+    {
+      "label": "Mehr anzeigen",
+      "href": null,
+      "isButton": true,
+      "classes": "load-more"
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/20/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/30/40.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/20/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Die Brust richtig abtasten",
+      "href": "//www.youtube.com/watch?v=dAaFcl2Ysm4",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Infografik die Brust richtig abtasten\n\nPDF | 2.00 MB",
+      "href": "/content/dam/corporate/downloads/de/oncology/hirslanden-brustabtasten-infografik.pdf",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Mehr anzeigen",
+      "href": null,
+      "isButton": true,
+      "classes": "load-more"
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/15/20.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 4",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/20/25.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Seite 5",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/25/30.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "#",
+      "isButton": false,
+      "classes": "footer_top-scroll"
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "/",
+      "isButton": false,
+      "classes": "footer_logo"
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Quick Links",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "/de/corporate/klinikaufenthalt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "/de/corporate/versicherung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "/de/corporate/kurse-und-veranstaltungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "/de/corporate/kliniken-und-zentren.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Hotellerie",
+      "href": "/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Über uns",
+      "href": null,
+      "isButton": false,
+      "classes": "footer_nav-links-title"
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "/de/corporate/ueber-uns.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Qualität",
+      "href": "/de/corporate/ueber-uns/qualitaet.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "/de/corporate/jobs-und-karriere.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Medien & News",
+      "href": "/de/corporate/medien-und-news.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz",
+      "href": "/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Kontakt",
+      "href": "/de/corporate/ueber-uns/kontakt.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Datenschutz Website",
+      "href": "/de/corporate/datenschutzerklaerung.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Richtlinie",
+      "href": "/de/corporate/cookie-richtlinie.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Impressum",
+      "href": "/de/corporate/impressum.html",
+      "isButton": false,
+      "classes": ""
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "ot-cookie-policy-link"
+    },
+    {
+      "label": "Cookie-Einstellungen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle Cookies akzeptieren",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "More information",
+      "href": "https://www.hirslanden.ch/en/corporate/cookie-notice.html",
+      "isButton": false,
+      "classes": "privacy-notice-link"
+    },
+    {
+      "label": "Alle zulassen",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Back Button",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-link-btn back-btn-handler"
+    },
+    {
+      "label": "Filter Icon",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Clear",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Apply",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Cancel",
+      "href": null,
+      "isButton": true,
+      "classes": ""
+    },
+    {
+      "label": "Alle ablehnen",
+      "href": null,
+      "isButton": true,
+      "classes": "ot-pc-refuse-all-handler"
+    },
+    {
+      "label": "Meine Auswahl bestätigen",
+      "href": null,
+      "isButton": true,
+      "classes": "save-preference-btn-handler onetrust-close-btn-handler"
+    }
+  ],
+  "links": [
+    {
+      "label": "Zur Navigation springen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#nav",
+      "internal": true
+    },
+    {
+      "label": "Zum Inhalt springen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#content",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/description-pathologies/cancer-du-sein.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/disease-patterns/breast-cancer.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Suche",
+      "href": "https://www.hirslanden.ch/de/corporate/search.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#sidebar",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/notfall.html",
+      "internal": true
+    },
+    {
+      "label": "Healthline",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/healthline.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Patienten & Angehörige",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Leistungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Über uns",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Für Ärzte & Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Medien",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "FR",
+      "href": "https://www.hirslanden.ch/fr/corporate/description-pathologies/cancer-du-sein.html",
+      "internal": true
+    },
+    {
+      "label": "EN",
+      "href": "https://www.hirslanden.ch/en/corporate/disease-patterns/breast-cancer.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Ärztesuche",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Baby-Galerie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby/babygalerie.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring-Anfragen",
+      "href": "https://sponsoring.hirslanden.ch/de/",
+      "internal": false
+    },
+    {
+      "label": "Ihr Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Aufenthalt & Besuch",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/aufenthalt-und-besuch.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie & Services",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Rückmeldung Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/rueckmeldung-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Informationen für Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Stationärer Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Privatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-prive.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Halbprivatversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/hirslanden-preference.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungen für Grundversicherte",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer/leistungen-grundversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulanter Aufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ablauf des Aufenthalts",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulanter-aufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Behandlung mit Zusatzversicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/ambulante-patienten/ambulante-behandlung-zusatzversicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Patientengeschichten",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/patientengeschichten.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Herz & Gefässe",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/kardiologie.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Medizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/genetische-medizin.html",
+      "internal": true
+    },
+    {
+      "label": "Orthopädie & Sportmedizin",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/orthopaedie-sportmedizin.html",
+      "internal": true
+    },
+    {
+      "label": "Krebs",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/krebs.html",
+      "internal": true
+    },
+    {
+      "label": "Radiologie",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/radiologie-hirslanden.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Nähe",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ambulante Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/praxiszentren.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken mit Notfall",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/notfallstationen.html",
+      "internal": true
+    },
+    {
+      "label": "Geburtskliniken",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/geburtskliniken.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaft & Geburt",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/schwangerschaft-und-geburt.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsthemen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen/gesundheitsthemen.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Offene Stellen",
+      "href": "https://careers.hirslanden.ch/?locale=de_DE?#scrolltosearch",
+      "internal": false
+    },
+    {
+      "label": "Ihre Bewerbung",
+      "href": "https://careers.hirslanden.ch/Hirslanden/content/How-to-Apply/?locale=de_DE",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden als Arbeitgeberin",
+      "href": "https://www.hirslanden.ch/de/corporate/kampagnen/arbeiten.html",
+      "internal": true
+    },
+    {
+      "label": "Arbeitgeberversprechen",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/arbeitgeberin.html",
+      "internal": true
+    },
+    {
+      "label": "Karrierepfade",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/karrierepfade.html",
+      "internal": true
+    },
+    {
+      "label": "Aus- & Weiterbildung",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/aus-und-weiterbildung.html",
+      "internal": true
+    },
+    {
+      "label": "Pensionskasse",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere/pensionskasse.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/kontakt-fuer-jobsuchende.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Blog",
+      "href": "https://blog.hirslanden.ch/category/karriere/",
+      "internal": false
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Unternehmensporträt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/unternehmensportrait.html",
+      "internal": true
+    },
+    {
+      "label": "Together We Care",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/together-we-care.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Nachhaltigkeit",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/nachhaltigkeit.html",
+      "internal": true
+    },
+    {
+      "label": "Forschung und Lehre",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/forschung-lehre.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitspolitik",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/gesundheitspolitik.html",
+      "internal": true
+    },
+    {
+      "label": "Sponsoring & Engagements",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/sponsoring-engagements.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Partnerärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/partneraerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Für interessierte Ärzte",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte.html",
+      "internal": true
+    },
+    {
+      "label": "Partnerarztsystem",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/belegarztsystem.html",
+      "internal": true
+    },
+    {
+      "label": "Vorteile als Partnerarzt",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-interessierte-aerzte/vorteile-als-partnerarzt.html",
+      "internal": true
+    },
+    {
+      "label": "Für Zuweiser",
+      "href": "https://www.hirslanden.ch/de/corporate/zuweiser.html",
+      "internal": true
+    },
+    {
+      "label": "Fort- & Weiterbildungsangebot",
+      "href": "https://www.hirslanden.ch/de/corporate/fort-und-weiterbildungsangebot.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/home.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken und Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Klinikaufenthalt",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherung",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Leistungsübersicht pro Versicherungsklasse",
+      "href": "https://www.hirslanden.ch/de/corporate/leistungsuebersicht-stationaer.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitswissen",
+      "href": "https://www.hirslanden.ch/de/corporate/gesundheitswissen.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Behandlungen",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen.html",
+      "internal": true
+    },
+    {
+      "label": "Fachgebiete",
+      "href": "https://www.hirslanden.ch/de/corporate/fachgebiete.html",
+      "internal": true
+    },
+    {
+      "label": "Medizinische Bibliothek",
+      "href": "https://www.hirslanden.ch/de/corporate/publications.html",
+      "internal": true
+    },
+    {
+      "label": "Für alle Folgen des Lebens",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Pflege",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs und Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse und  Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "fuer-unternehmen",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-unternehmen.html",
+      "internal": true
+    },
+    {
+      "label": "cug",
+      "href": "https://www.hirslanden.ch/de/corporate/cug.html",
+      "internal": true
+    },
+    {
+      "label": "Angina pectoris",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/angina-pectoris.html",
+      "internal": true
+    },
+    {
+      "label": "Aortenaneurysma",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/aortenaneurysma.html",
+      "internal": true
+    },
+    {
+      "label": "Arterienverkalkung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/arterienverkalkung.html",
+      "internal": true
+    },
+    {
+      "label": "Hohe Blutfettwerte (Hypercholesterinämie)",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hohes-cholesterin-hohe-blutfettwerte.html",
+      "internal": true
+    },
+    {
+      "label": "Endokarditis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/endokarditis.html",
+      "internal": true
+    },
+    {
+      "label": "Vorhofflimmern",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/vorhofflimmern.html",
+      "internal": true
+    },
+    {
+      "label": "Herzmuskelentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herzmuskelnentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Perikarditis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/perikarditis.html",
+      "internal": true
+    },
+    {
+      "label": "Tiefer Blutdruck",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/tiefer-blutdruck.html",
+      "internal": true
+    },
+    {
+      "label": "Herzinfarkt",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herzinfarkt.html",
+      "internal": true
+    },
+    {
+      "label": "Herzklappenfehler",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herzklappenfehler.html",
+      "internal": true
+    },
+    {
+      "label": "Herzrhythmusstörungen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herzrhythmusstoerungen.html",
+      "internal": true
+    },
+    {
+      "label": "Bluthochdruck",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hoher-blutdruck.html",
+      "internal": true
+    },
+    {
+      "label": "Koronare Herzkrankheit",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/koronare-herzkrankheit.html",
+      "internal": true
+    },
+    {
+      "label": "Krampfadern",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/krampfadern.html",
+      "internal": true
+    },
+    {
+      "label": "Lungenödem",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lungenoedem.html",
+      "internal": true
+    },
+    {
+      "label": "Schlaganfall",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schlaganfall-hirnschlag.html",
+      "internal": true
+    },
+    {
+      "label": "Metabolisches Syndrom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/metabolisches-syndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Periphere arterielle Verschlusskrankheit",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/periphere-arterielle-verschlusskrankheit.html",
+      "internal": true
+    },
+    {
+      "label": "Venenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/venenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Zuckerkrankheit, Diabetes",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/zuckerkrankheit-diabetes.html",
+      "internal": true
+    },
+    {
+      "label": "Bauchhöhlenschwangerschaft",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bauchhoehlenschwangerschaft.html",
+      "internal": true
+    },
+    {
+      "label": "Brustentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Brustkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Fehlgeburt",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/fehlgeburt.html",
+      "internal": true
+    },
+    {
+      "label": "Menstruationsstörungen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/menstruationsstoerungen.html",
+      "internal": true
+    },
+    {
+      "label": "Brustzysten",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustzysten.html",
+      "internal": true
+    },
+    {
+      "label": "Eierstockkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/eierstockkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Eierstockzysten",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/eierstockzysten.html",
+      "internal": true
+    },
+    {
+      "label": "Eileiterentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/eileiterentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Eileiterschwangerschaft",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/eileiterschwangerschaft.html",
+      "internal": true
+    },
+    {
+      "label": "Endometriose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/endometriose.html",
+      "internal": true
+    },
+    {
+      "label": "Feigwarzen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/feigwarzen.html",
+      "internal": true
+    },
+    {
+      "label": "Gebärmutterhalskrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gebaermutterhalskrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Gebärmutterkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gebaermutterkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Gebärmuttersenkung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gebaermuttersenkung.html",
+      "internal": true
+    },
+    {
+      "label": "Blasenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/blasenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Mastopathie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/mastopathie.html",
+      "internal": true
+    },
+    {
+      "label": "Myom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/myom.html",
+      "internal": true
+    },
+    {
+      "label": "Prämenstruelles Syndrom (PMS)",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/praemenstruelles-syndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Scheidenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/scheidenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Scheidenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/scheidenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Scheidenpilz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/scheidenpilz.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaftsbluthochdruck",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schwangerschaftsbluthochdruck.html",
+      "internal": true
+    },
+    {
+      "label": "Schwangerschaftsdiabetes",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schwangerschaftsdiabetes.html",
+      "internal": true
+    },
+    {
+      "label": "Urininkontinenz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/urininkontinenz.html",
+      "internal": true
+    },
+    {
+      "label": "Baker-Zyste",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/baker-zyste.html",
+      "internal": true
+    },
+    {
+      "label": "Bauchspeicheldrüsenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bauchspeicheldruesenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Hirntumor",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hirntumor.html",
+      "internal": true
+    },
+    {
+      "label": "Prostatakrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/prostatakrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Scheidenausfluss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/scheidenausfluss.html",
+      "internal": true
+    },
+    {
+      "label": "Achillessehnenriss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/achillessehnenriss.html",
+      "internal": true
+    },
+    {
+      "label": "Darmkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/darmkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Hautkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hautkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Leberkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/leberkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Arthrose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/arthrose.html",
+      "internal": true
+    },
+    {
+      "label": "Bandscheibenvorfall",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bandscheibenvorfall.html",
+      "internal": true
+    },
+    {
+      "label": "Beckenbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/beckenbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Ganglion",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/ganglion.html",
+      "internal": true
+    },
+    {
+      "label": "Seitenbandriss am Knie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/seitenbandriss-am-knie.html",
+      "internal": true
+    },
+    {
+      "label": "Bänderzerrung Sprunggelenk",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/baenderzerrung-sprunggelenk.html",
+      "internal": true
+    },
+    {
+      "label": "Fersensporn",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/fersensporn.html",
+      "internal": true
+    },
+    {
+      "label": "Hallux valgus",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hallux-valgus.html",
+      "internal": true
+    },
+    {
+      "label": "Hammerzehe, Krallenzehe",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hammerzehe-krallenzehe.html",
+      "internal": true
+    },
+    {
+      "label": "Unterarmbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/unterarmbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Karpaltunnelsyndrom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/karpaltunnelsyndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Kniescheibenerkrankung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kniescheibenerkrankung.html",
+      "internal": true
+    },
+    {
+      "label": "Kniescheibenverrenkung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kniescheibenverrenkung.html",
+      "internal": true
+    },
+    {
+      "label": "Knöchelbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/knoechelbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Kompartmentsyndrom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kompartmentsyndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Kreuzbandriss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kreuzbandriss.html",
+      "internal": true
+    },
+    {
+      "label": "Meniskusschaden",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/meniskusschaden.html",
+      "internal": true
+    },
+    {
+      "label": "Morbus Bechterew",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/morbus-bechterew.html",
+      "internal": true
+    },
+    {
+      "label": "Morbus Sudeck",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/morbus-sudeck.html",
+      "internal": true
+    },
+    {
+      "label": "Muskelfaserriss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/muskelzerrung.html",
+      "internal": true
+    },
+    {
+      "label": "Oberarmbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/oberarmbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Osteoporose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/osteoporose.html",
+      "internal": true
+    },
+    {
+      "label": "Rheumatoide Arthritis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/rheumatoide-arthritis.html",
+      "internal": true
+    },
+    {
+      "label": "Schleudertrauma",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schleudertrauma.html",
+      "internal": true
+    },
+    {
+      "label": "Schenkelhalsfraktur",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schenkelhalsfraktur.html",
+      "internal": true
+    },
+    {
+      "label": "Schlüsselbeinbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schluesselbeinbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Schultergelenkentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schultergelenkentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Schulterverrenkung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schulterverrenkung.html",
+      "internal": true
+    },
+    {
+      "label": "Sehnenscheidenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/sehnenscheidenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Senkfuss, Plattfuss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/senkfuss-plattfuss.html",
+      "internal": true
+    },
+    {
+      "label": "Skoliose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/skoliose.html",
+      "internal": true
+    },
+    {
+      "label": "Tennisarm, Golferellbogen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/tennisarm-golferellbogen.html",
+      "internal": true
+    },
+    {
+      "label": "Unterschenkelbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/unterschenkelbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Wirbelkörperbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/wirbelkoerperbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Blasenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/blasenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Gallenblasenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gallenblasenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Gastrointestinale Stromatumore",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gastrointestinale-stromatumore.html",
+      "internal": true
+    },
+    {
+      "label": "Hodenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hodenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Kehlkopfkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kehlkopfkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Knochenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/knochenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Leukämie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/leukaemie.html",
+      "internal": true
+    },
+    {
+      "label": "Lymphdrüsenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lymphdruesenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Magenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/magenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Nierenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nierenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Adipositas",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/adipositas.html",
+      "internal": true
+    },
+    {
+      "label": "Peniskrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/peniskrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Schilddrüsenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schilddruesenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Speiseröhrenkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/speiseroehrenkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Thymuskrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/thymuskrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Analfissur",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/analfissur.html",
+      "internal": true
+    },
+    {
+      "label": "Bauchfellentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bauchfellentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Blinddarmentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/blinddarmentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Darmdivertikel",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/darmdivertikel.html",
+      "internal": true
+    },
+    {
+      "label": "Darmpolypen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/darmpolypen.html",
+      "internal": true
+    },
+    {
+      "label": "Gallenblasenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gallenblasenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Aids",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/aids.html",
+      "internal": true
+    },
+    {
+      "label": "Gallensteine",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gallensteine.html",
+      "internal": true
+    },
+    {
+      "label": "Hämorrhoiden",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/haemorrhoiden.html",
+      "internal": true
+    },
+    {
+      "label": "Leistenbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/leistenbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Refluxkrankheit",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/refluxkrankheit.html",
+      "internal": true
+    },
+    {
+      "label": "Zwerchfellbruch",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/zwerchfellbruch.html",
+      "internal": true
+    },
+    {
+      "label": "Alzheimer Demenz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/alzheimer-demenz.html",
+      "internal": true
+    },
+    {
+      "label": "Anämie (Blutarmut)",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/anaemie.html",
+      "internal": true
+    },
+    {
+      "label": "Asthma",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/asthma.html",
+      "internal": true
+    },
+    {
+      "label": "Basaliom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/basaliom.html",
+      "internal": true
+    },
+    {
+      "label": "Bindehautentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bindehautentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Blasensteine",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/blasensteine.html",
+      "internal": true
+    },
+    {
+      "label": "Bronchitis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/bronchitis.html",
+      "internal": true
+    },
+    {
+      "label": "Burnout",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/burnout.html",
+      "internal": true
+    },
+    {
+      "label": "Colitis ulcerosa",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/colitis-ulcerosa.html",
+      "internal": true
+    },
+    {
+      "label": "COPD",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/copd.html",
+      "internal": true
+    },
+    {
+      "label": "Morbus Crohn",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/morbus-crohn.html",
+      "internal": true
+    },
+    {
+      "label": "Durchfall",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/durchfall.html",
+      "internal": true
+    },
+    {
+      "label": "Eisenmangel",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/eisenmangel.html",
+      "internal": true
+    },
+    {
+      "label": "Epilepsie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/epilepsie.html",
+      "internal": true
+    },
+    {
+      "label": "Gicht",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gicht.html",
+      "internal": true
+    },
+    {
+      "label": "Glaukom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/glaukom.html",
+      "internal": true
+    },
+    {
+      "label": "Glomerulonephritis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/glomerulonephritis.html",
+      "internal": true
+    },
+    {
+      "label": "Grauer Star",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/grauer-star.html",
+      "internal": true
+    },
+    {
+      "label": "Gürtelrose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/guertelrose.html",
+      "internal": true
+    },
+    {
+      "label": "Hepatitis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hepatitis.html",
+      "internal": true
+    },
+    {
+      "label": "Herpes",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herpes.html",
+      "internal": true
+    },
+    {
+      "label": "Lipom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lipom.html",
+      "internal": true
+    },
+    {
+      "label": "Lungenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lungenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Magen-Darm-Infektion",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/magen-darm-infektion.html",
+      "internal": true
+    },
+    {
+      "label": "Magengeschwür",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/magengeschwuer.html",
+      "internal": true
+    },
+    {
+      "label": "Multiples Myelom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/multiples-myelom.html",
+      "internal": true
+    },
+    {
+      "label": "Makuladegeneration",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/makuladegeneration.html",
+      "internal": true
+    },
+    {
+      "label": "Multiple Sklerose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/multiple-sklerose.html",
+      "internal": true
+    },
+    {
+      "label": "Nasenpolypen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nasenpolypen.html",
+      "internal": true
+    },
+    {
+      "label": "Nierenbeckenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nierenbeckenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Niereninsuffizienz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/niereninsuffizienz.html",
+      "internal": true
+    },
+    {
+      "label": "Morbus Parkinson",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/morbus-parkinson.html",
+      "internal": true
+    },
+    {
+      "label": "Nierensteine",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nierensteine.html",
+      "internal": true
+    },
+    {
+      "label": "Pfeiffersches Drüsenfieber",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/pfeiffersches-druesenfieber.html",
+      "internal": true
+    },
+    {
+      "label": "Pneumothorax",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/pneumothorax.html",
+      "internal": true
+    },
+    {
+      "label": "Prostatavergrösserung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/prostatavergroesserung.html",
+      "internal": true
+    },
+    {
+      "label": "Restless-Legs-Syndrom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/restless-legs-syndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Reizdarm",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/reizdarm.html",
+      "internal": true
+    },
+    {
+      "label": "Schädel-Hirn-Trauma",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schaedel-hirn-trauma.html",
+      "internal": true
+    },
+    {
+      "label": "Schilddrüsenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schilddruesenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Schilddrüsenüberfunktion",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schilddruesenueberfunktion.html",
+      "internal": true
+    },
+    {
+      "label": "Schilddrüsenunterfunktion",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schilddruesenunterfunktion.html",
+      "internal": true
+    },
+    {
+      "label": "Schlafapnoe-Syndrom",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schlafapnoe-syndrom.html",
+      "internal": true
+    },
+    {
+      "label": "Psoriasis (Schuppenflechten)",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/psoriasis-schuppenflechte.html",
+      "internal": true
+    },
+    {
+      "label": "Schlafstörungen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schlafstoerungen.html",
+      "internal": true
+    },
+    {
+      "label": "Speiseröhrenentzündung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/speiseroehrenentzuendung.html",
+      "internal": true
+    },
+    {
+      "label": "Tinnitus",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/tinnitus.html",
+      "internal": true
+    },
+    {
+      "label": "Tuberkulose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/tuberkulose.html",
+      "internal": true
+    },
+    {
+      "label": "Verstopfung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/verstopfung.html",
+      "internal": true
+    },
+    {
+      "label": "Hörsturz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hoersturz.html",
+      "internal": true
+    },
+    {
+      "label": "Leberzirrhose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/leberzirrhose.html",
+      "internal": true
+    },
+    {
+      "label": "Lipödem",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lipoedem.html",
+      "internal": true
+    },
+    {
+      "label": "Migräne",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/migraene-kopfschmerzen.html",
+      "internal": true
+    },
+    {
+      "label": "Schwarzer Hautkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/schwarzer-hautkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Weisser Hautkrebs",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/weisser-hautkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Covid-19",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/corona-covid-19.html",
+      "internal": true
+    },
+    {
+      "label": "Chronische Schmerzen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/chronische-schmerzen.html",
+      "internal": true
+    },
+    {
+      "label": "Nierenkolik",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nierenkolik.html",
+      "internal": true
+    },
+    {
+      "label": "Nackenstarre - Diagnose und Behandlung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/nackenstarre.html",
+      "internal": true
+    },
+    {
+      "label": "Kammerflimmern",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/kammerflimmern.html",
+      "internal": true
+    },
+    {
+      "label": "Herzinsuffizienz",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/herzinsuffizienz.html",
+      "internal": true
+    },
+    {
+      "label": "Hexenschuss",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/hexenschuss.html",
+      "internal": true
+    },
+    {
+      "label": "Neurodermitis – Symptome, Diagnose & Behandlung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/neurodermitis.html",
+      "internal": true
+    },
+    {
+      "label": "Borreliose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/borreliose.html",
+      "internal": true
+    },
+    {
+      "label": "Sinusitis",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/sinusitis.html",
+      "internal": true
+    },
+    {
+      "label": "Lungenembolie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lungenembolie.html",
+      "internal": true
+    },
+    {
+      "label": "Thrombose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/thrombose.html",
+      "internal": true
+    },
+    {
+      "label": "Thrombose, Lungenembolie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/thrombose-lungenembolie.html",
+      "internal": true
+    },
+    {
+      "label": "Zeckenbiss - Was ist zu tun?",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/zeckenbiss.html",
+      "internal": true
+    },
+    {
+      "label": "Atemnot",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/atemnot.html",
+      "internal": true
+    },
+    {
+      "label": "Verbrennungen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/verbrennungen.html",
+      "internal": true
+    },
+    {
+      "label": "Wunden",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/wunden.html",
+      "internal": true
+    },
+    {
+      "label": "Insektenstich",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/insektenstich.html",
+      "internal": true
+    },
+    {
+      "label": "Fieber",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/fieber.html",
+      "internal": true
+    },
+    {
+      "label": "Misstritt",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/misstritt.html",
+      "internal": true
+    },
+    {
+      "label": "Lebensmittelvergiftung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/lebensmittelvergiftung.html",
+      "internal": true
+    },
+    {
+      "label": "Gehirnerschütterung",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/gehirnerschuetterung.html",
+      "internal": true
+    },
+    {
+      "label": "Sepsis (Blutvergiftung)",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/sepsis.html",
+      "internal": true
+    },
+    {
+      "label": "Krankheitsbilder",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder.html",
+      "internal": true
+    },
+    {
+      "label": "Entstehung und Ursachen",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#entstehen",
+      "internal": true
+    },
+    {
+      "label": "Diagnose",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#diagnose",
+      "internal": true
+    },
+    {
+      "label": "Behandlung und Therapie",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#behandlung",
+      "internal": true
+    },
+    {
+      "label": "Unterstützung bei der Arztsuche?\n0848 333 999\nHirslanden Healthline",
+      "href": "tel:0848333999",
+      "internal": false
+    },
+    {
+      "label": "Erklärvideo «Die Brust richtig abtasten»",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/video/die-brust-richtig-abtasten.html",
+      "internal": true
+    },
+    {
+      "label": "Strahlentherapie",
+      "href": "https://www.hirslanden.ch/de/corporate/behandlungen/strahlentherapie.html",
+      "internal": true
+    },
+    {
+      "label": "Affidea Plastic Surgery Group",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/538.html",
+      "internal": true
+    },
+    {
+      "label": "41 44 826 50 60",
+      "href": "tel:41448265060",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:psg.zuerich@affidea.ch",
+      "internal": false
+    },
+    {
+      "label": "Affidea brustCare Brust-Zentrum Zürich",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/380.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 533 81 00",
+      "href": "tel:+41445338100",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustcare.zuerich@affidea.ch",
+      "internal": false
+    },
+    {
+      "label": "Brust Zentrum Hirslanden Klinik Aarau",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/235.html",
+      "internal": true
+    },
+    {
+      "label": "Ziegelrain 29\n5000 Aarau",
+      "href": "https://www.hirslanden.ch/de/hirslanden-klinik-aarau/centers/brust-zentrum-aarau/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 62 836 78 40",
+      "href": "tel:+41628367840",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.aarau@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Bern",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/525.html",
+      "internal": true
+    },
+    {
+      "label": "Haus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern",
+      "href": "https://www.hirslanden.ch/de/salem-spital/centers/brustzentrum-bern-biel/kontakt-anfahrt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 31 337 89 70",
+      "href": "tel:+41313378970",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.bern@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Bern Biel - Standort Biel",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/525.html",
+      "internal": true
+    },
+    {
+      "label": "Blumenrain 91\n2503 Biel",
+      "href": "https://www.hirslanden.ch/de/salem-spital/centers/brustzentrum-bern-biel.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 42 60",
+      "href": "tel:+41323664260",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.biel@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Klinik St. Anna",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/343.html",
+      "internal": true
+    },
+    {
+      "label": "+41 41 419 03 00",
+      "href": "tel:+41414190300",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stanna@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Zürichsee",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/640.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 209 22 22",
+      "href": "tel:+41442092222",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum-zurichsee@hin.ch%20",
+      "internal": false
+    },
+    {
+      "label": "Brustzentrum Stephanshorn",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/298.html",
+      "internal": true
+    },
+    {
+      "label": "Brauerstrasse 95\nCH-9016 St.Gallen",
+      "href": "https://www.hirslanden.ch/de/klinik-stephanshorn/centers/brustzentrum-stephanshorn/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 71 282 73 73",
+      "href": "tel:+41712827373",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:brustzentrum.stephanshorn@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Geburtenabteilung Linde",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/530.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Klinik Linde\nBlumenrain 105\n2503 Biel",
+      "href": "https://www.hirslanden.ch/de/klinik-linde/centers/geburtenabteilung/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "+41 32 366 41 83",
+      "href": "tel:+41323664183",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:geburtenabteilung.linde@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Institut für Radiotherapie Aarau",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/132.html",
+      "internal": true
+    },
+    {
+      "label": "+41 62 836 78 00",
+      "href": "tel:+41628367800",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:radiotherapie.aarau@hirslanden.ch",
+      "internal": false
+    },
+    {
+      "label": "Klinik für Hämatologie & Onkologie Hirslanden Zürich",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.center.html/18.html",
+      "internal": true
+    },
+    {
+      "label": "+41 44 387 37 80",
+      "href": "tel:+41443873780",
+      "internal": false
+    },
+    {
+      "label": "E-Mail",
+      "href": "mailto:info@kho.ch%20",
+      "internal": false
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/20/30.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/30/40.html",
+      "internal": true
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/content/centers_copy.filter.html/20/30.html",
+      "internal": true
+    },
+    {
+      "label": "Schönheits- und Pflegetipps für die Frau\n\nFühlen Sie sich während und nach der K",
+      "href": "https://www.hirslanden.ch/content/dam/corporate/downloads/de/oncology/hirslanden-brustkrebs-pflegetipps-patientinnen.pdf",
+      "internal": true
+    },
+    {
+      "label": "Die Brust richtig abtasten",
+      "href": "https://www.youtube.com/watch?v=dAaFcl2Ysm4",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://mediclinic.scene7.com/is/image/mediclinic/49486_Hirsl_Infografik_Brustkrebs_DE_web?wid=1536&_ck=1616179693088",
+      "internal": false
+    },
+    {
+      "label": "Infografik die Brust richtig abtasten\n\nPDF | 2.00 MB",
+      "href": "https://www.hirslanden.ch/content/dam/corporate/downloads/de/oncology/hirslanden-brustabtasten-infografik.pdf",
+      "internal": true
+    },
+    {
+      "label": "Brustkrebs: Die Geschichte zweier Schwestern\n\nGesundheitssendung CheckUp PD Dr. ",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri/brustkrebs-geschichte-zweier-schwestern.html",
+      "internal": true
+    },
+    {
+      "label": "Neue Methode zur Erkennung von Brustkrebs\n\nGesundheitssendung CheckUp PD Dr. Nik",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri/erkennung-von-brustkrebs.html",
+      "internal": true
+    },
+    {
+      "label": "Mit einer genetischen Abklärung dem Krebs zuvor­kommen\n\nHirslanden Fachartikel 2",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/hirslanden-fachartikel/mit-einer-genetischen-abklaerung-dem-krebs-zuvorkommen.html",
+      "internal": true
+    },
+    {
+      "label": "Als Breast Care Nurse muss ich manchmal einfach nur dasein können\n\nHirslanden Fa",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/hirslanden-fachartikel/breast-care-nurse-dasein.html",
+      "internal": true
+    },
+    {
+      "label": "Genetische Analysen im Bereich Brustkrebs: «Wir schauen uns den ganzen Familiens",
+      "href": "https://www.hirslanden.ch/de/hirslandenblog/medizin/genetische-analysen-im-bereich-brustkrebs--wir-schauen-uns-den-.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 2",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 3",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/15/20.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 4",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/20/25.html",
+      "internal": true
+    },
+    {
+      "label": "Seite 5",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/25/30.html",
+      "internal": true
+    },
+    {
+      "label": "Next Page",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs/_jcr_content/context/list-publications.filter.html/10/15.html",
+      "internal": true
+    },
+    {
+      "label": "",
+      "href": "https://www.facebook.com/Hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.instagram.com/hirslanden/",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.tiktok.com/@hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://ch.linkedin.com/company/hirslanden",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://www.youtube.com/user/Privatklinikgruppe",
+      "internal": false
+    },
+    {
+      "label": "",
+      "href": "https://blog.hirslanden.ch/",
+      "internal": false
+    },
+    {
+      "label": "Zurück zum Seitenanfang",
+      "href": "https://www.hirslanden.ch/de/corporate/krankheitsbilder/brustkrebs.html#",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Home",
+      "href": "https://www.hirslanden.ch/",
+      "internal": true
+    },
+    {
+      "label": "144",
+      "href": "tel:144",
+      "internal": false
+    },
+    {
+      "label": "Besucher-Informationen",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden Baby",
+      "href": "https://www.hirslanden.ch/de/corporate/fuer-alle-folgen-des-lebens/hirslandenbaby.html",
+      "internal": true
+    },
+    {
+      "label": "Versicherungsfragen",
+      "href": "https://www.hirslanden.ch/de/corporate/versicherung.html",
+      "internal": true
+    },
+    {
+      "label": "Internationale Patienten",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/informationen-fuer-internationale-patienten.html",
+      "internal": true
+    },
+    {
+      "label": "Kurse & Veranstaltungen",
+      "href": "https://www.hirslanden.ch/de/corporate/kurse-und-veranstaltungen.html",
+      "internal": true
+    },
+    {
+      "label": "Gesundheitsvideos",
+      "href": "https://www.hirslanden.ch/de/corporate/publications/gesundheitssendungcheckuptelezueri.html",
+      "internal": true
+    },
+    {
+      "label": "Kliniken & Zentren",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden in Ihrer Region",
+      "href": "https://www.hirslanden.ch/de/corporate/kliniken-und-zentren/hirslanden-in-ihrer-naehe.html",
+      "internal": true
+    },
+    {
+      "label": "Ärzte und Ärztinnen finden",
+      "href": "https://www.hirslanden.ch/de/corporate/aerzte-und-pflege/aerztesuche.html",
+      "internal": true
+    },
+    {
+      "label": "Hotellerie",
+      "href": "https://www.hirslanden.ch/de/corporate/klinikaufenthalt/hotellerie-und-gastronomie.html",
+      "internal": true
+    },
+    {
+      "label": "Hirslanden-Gruppe",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns.html",
+      "internal": true
+    },
+    {
+      "label": "Qualität",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/qualitaet.html",
+      "internal": true
+    },
+    {
+      "label": "Jobs & Karriere",
+      "href": "https://www.hirslanden.ch/de/corporate/jobs-und-karriere.html",
+      "internal": true
+    },
+    {
+      "label": "Medien & News",
+      "href": "https://www.hirslanden.ch/de/corporate/medien-und-news.html",
+      "internal": true
+    },
+    {
+      "label": "Datenschutz",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt/datenschutz.html",
+      "internal": true
+    },
+    {
+      "label": "Kontakt",
+      "href": "https://www.hirslanden.ch/de/corporate/ueber-uns/kontakt.html",
+      "internal": true
+    },
+    {
+      "label": "Nutzungsbedingungen",
+      "href": "https://www.hirslanden.ch/de/corporate/allgemeine-nutzungsbedingungen.html",
+      "internal": true
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://www.hirslanden.ch/de/corporate/search.html",
+      "method": "GET",
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort...",
+          "ariaLabel": null
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "type": "text",
+          "name": "q",
+          "placeholder": "Stichwort/Name",
+          "ariaLabel": null
+        },
+        {
+          "type": "text",
+          "name": "",
+          "placeholder": "Ort",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        },
+        {
+          "type": "checkbox",
+          "name": "locations",
+          "placeholder": "",
+          "ariaLabel": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 28.140625,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/mc-sa-corporate/logos/icon-hirslanden-mediclinic-web.png",
+      "srcset": null,
+      "alt": "Hirslanden",
+      "width": 60,
+      "height": 50,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/KHB_Header_Onkologie_1:4-1?wid=1920&hei=480&fit=fit%2C1&_ck=2024-07-31T14%3A00%3A50.425Z",
+      "srcset": null,
+      "alt": "KHB_Header_Onkologie_1",
+      "width": 960,
+      "height": 240,
+      "rect": {
+        "x": -220,
+        "y": 98,
+        "w": 1880,
+        "h": 470
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-aarau-tumor-zentrum-brustkrebs-ultraschall?_ck=2023-02-14T14%3A03%3A03.601Z&wid=1000&dpr=off",
+      "srcset": null,
+      "alt": "Brustkrebs-Patientin beim Ultraschall",
+      "width": 1000,
+      "height": 750,
+      "rect": {
+        "x": 120,
+        "y": 1253.484375,
+        "w": 356.40625,
+        "h": 267.296875
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-more-white.svg",
+      "srcset": null,
+      "alt": "Mehr anzeigen",
+      "width": 24,
+      "height": 24,
+      "rect": {
+        "x": 428.609375,
+        "y": 5686.4375,
+        "w": 24,
+        "h": 24
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/hirslanden-brustkrebs-blume-rosa:1-1?_ck=1616179463143&wid=800&hei=800&dpr=off",
+      "srcset": null,
+      "alt": "Blume",
+      "width": 800,
+      "height": 800,
+      "rect": {
+        "x": 936,
+        "y": 906.9375,
+        "w": 384,
+        "h": 384
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/klinik-aarau-brust-richtig-abtasten-teaser:1-1?fmt=png-alpha&_ck=1616175497461&wid=645&hei=645&dpr=off",
+      "srcset": null,
+      "alt": "Die Brust richtig abtasten",
+      "width": 645,
+      "height": 645,
+      "rect": {
+        "x": 936,
+        "y": 1330.9375,
+        "w": 384,
+        "h": 384
+      }
+    },
+    {
+      "src": "https://mediclinic.scene7.com/is/image/mediclinic/49486_Hirsl_Infografik_Brustkrebs_DE_web?_ck=1616179693088&wid=768&dpr=off",
+      "srcset": null,
+      "alt": "Infografik Brustkrebs Deutsch",
+      "width": 768,
+      "height": 576,
+      "rect": {
+        "x": 936,
+        "y": 1778.9375,
+        "w": 384,
+        "h": 288
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-more-white.svg",
+      "srcset": null,
+      "alt": "Mehr anzeigen",
+      "width": 24,
+      "height": 24,
+      "rect": {
+        "x": 1040.609375,
+        "y": 3020.625,
+        "w": 24,
+        "h": 24
+      }
+    },
+    {
+      "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+      "srcset": null,
+      "alt": "Hirslanden Home",
+      "width": 188,
+      "height": 54,
+      "rect": {
+        "x": 120,
+        "y": 6115.75,
+        "w": 174.0625,
+        "h": 50
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+      "srcset": null,
+      "alt": "Firmenlogo",
+      "width": 2042,
+      "height": 280,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "srcset": null,
+      "alt": "Powered by Onetrust",
+      "width": 568,
+      "height": 53,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "bgs": [
+    {
+      "url": "https://www.hirslanden.ch/etc.clientlibs/hirslanden/clientlibs/frontend/resources/img/24-px-search.svg",
+      "tag": "input",
+      "cls": "type-ahead-search search-overlay-input",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "tag": "button",
+      "cls": "onetrust-close-btn-handler onetrust-close-btn-ui banner-close-button ot-close-ic",
+      "rect": {
+        "x": 662,
+        "y": 703.84375,
+        "w": 44,
+        "h": 44
+      }
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_persistent_cookie_icon.png",
+      "tag": "div",
+      "cls": "ot-floating-button__front custom-persistent-icon",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    }
+  ],
+  "sections": [
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "stage-image section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 332,
+      "innerText": "Der Brustkrebs, medizinisch Mammakarzinom, ist die häufigste Krebserkrankung bei Frauen. Nach den Wechseljahren ist das Risiko, an Brustkrebs zu erkranken, höher. Aber auch jüngere Frauen können an einem Brustkrebs erkranken. Früherkennung ist wichtig, denn die Heilungschancen bei Brustkrebs sind im Anfangsstadium deutlich besser.",
+      "cls": "lead-text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 56,
+      "innerText": "Entstehung und Ursachen\nDiagnose\nBehandlung und Therapie",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 67,
+      "innerText": "Unterstützung bei der Arztsuche?\n0848 333 999\nHirslanden Healthline",
+      "cls": "reference section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": "Entstehung und Ursachen",
+      "innerTextLen": 2625,
+      "innerText": "Entstehung und Ursachen\n\n\nDie Entstehung des Brustkrebses beginnt mit einem unkontrollierten Wachstum von Krebszellen in der Brustdrüse. Oft dauert es Jahre, bis der Tumor eine Grösse erreicht, wo er tastbar oder erkennbar wird. \n\nDie genauen Ursachen, warum ein Brustkrebs entsteht, sind weitgehend unbekannt. Familiäre Veranlagung, Kinderlosigkeit, Hormonersatztherapie während den Wechseljahren oder Übergewicht sind Faktoren, die mit einem erhöhten Risiko für Brustkrebs verbunden sind. Bei Häufung von Brustkrebs in der Familie sollte eine genetische Untersuchung stattfinden. Frauen, die eine Mutation auf den BRCA1- oder BRCA2-Genen tragen, weisen ein sehr hohes Risiko auf.\n\nUnterschieden wird der Brustkrebs hauptsächlich nach den biologischen Eigenschaften der Krebszellen. Besonders wichtig ist dabei die Erkennung von Hormonrezeptor-Positiven und HER2-Rezeptor-Positiven Brustkrebsarten. Dies spielt eine wichtige Rolle bei der Festlegung der geeigneten Therapie.\n\nSymptome und Diagnose\n\nEinmal pro Monat sollte jede Frau ihre Brüste selber abtasten. Es ist die einfachste Methode, um Veränderungen der Brust zu erkennen (Erklärvideo «Die Brust richtig abtasten»). In ein Frühstadium verursacht der Krebs im Allgemeinen wenig bis gar keine Beschwerden. Daher sollte jede Veränderung der Brust medizinisch abgeklärt werden, um einen möglichen Brustkrebs frühzeitig zu entdecken. Knoten oder Verhärtungen in der Brust, Veränderungen an den Brustwarzen, Ausfluss aus der Brustwarze und Verän",
+      "cls": "text section"
+    },
+    {
+      "heading": "Kliniken & Zentren",
+      "innerTextLen": 1494,
+      "innerText": "Kliniken & Zentren\nStichwort/Name\nAnwenden\nAffidea Plastic Surgery Group\nSeefeldstrasse 214\n8008 Zürich\nT 41 44 826 50 60\nE-Mail\nAffidea brustCare Brust-Zentrum Zürich\nSeefeldstrasse 214\n8008 Zürich\nT +41 44 533 81 00\nE-Mail\nReguläre Sprechstunden\nMontag – Freitag\n8.15 – 17.30\n\nAbendsprechstunde\nMittwoch\n8.15 – 20.00\nBrust Zentrum Hirslanden Klinik Aarau\nZiegelrain 29\n5000 Aarau\nT +41 62 836 78 40\nE-Mail\nBrustzentrum Bern Biel - Standort Bern\nHaus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern\nT +41 31 337 89 70\nE-Mail\nBrustzentrum Bern Biel - Standort Biel\nBlumenrain 91\n2503 Biel\nT +41 32 366 42 60\nE-Mail\nBrustzentrum Klinik St. Anna\nLützelmatt 3\n6006 Luzern\nT +41 41 419 03 00\nE-Mail\nBrustzentrum Zürichsee\nStandort Hirslanden Klinik Im Park\nSeestrasse 220\n8027 Zürich\nTelefonische Erreichbarkeit:\nMo-Fr: 9.00-12.00 Uhr und 13.00-16.00 Uhr\nT +41 44 209 22 22\nE-Mail\nBrustzentrum Stephanshorn\nBrauerstrasse 95\nCH-9016 St.Gallen\nT +41 71 282 73 73\nF +41 71 282 75 30\nE-Mail\nGeburtenabteilung Linde\nHirslanden Klinik Linde\nBlumenrain 105\n2503 Biel\nT +41 32 366 41 83\nE-Mail\nPrivatabteilung: individuell\nHalbprivatabteilung: 9.00 bis 20.00 Uhr\nAllgemeine Abteilung: 14.00 bis 20.00 Uhr\nVäter: unbeschränkt\nInstitut für Radiotherapie Aarau\nHirslanden Medical Center\nRain 34\n5001 Aarau\nT +41 62 836 78 00\nE-Mail\nKlinik für Hämatologie & Onkologie Hirslanden Zürich\nWitellikerstrasse 40\n8032 Zürich\nT +41 44 387 37 80\nF +41 44 387 22 75\nE-Mail\n Mehr anzeigen\nSeite 2 Seite 3 Next Page",
+      "cls": "centers list section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 14,
+      "innerText": "Stichwort/Name",
+      "cls": "filter-section always-visible-section filter-field typeahead__container"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "filter-section filter-additional"
+    },
+    {
+      "heading": "Schönheits- und Pflegetipps für die Frau",
+      "innerTextLen": 114,
+      "innerText": "Schönheits- und Pflegetipps für die Frau\n\nFühlen Sie sich während und nach der Krebsbehandlung wohl in Ihrer Haut.",
+      "cls": "primary-image section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": "Die Brust richtig abtasten",
+      "innerTextLen": 26,
+      "innerText": "Die Brust richtig abtasten",
+      "cls": "youtube section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "events list section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "text section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "textAndImage\n        \n        \n        \n        bordered-section\n        "
+    },
+    {
+      "heading": null,
+      "innerTextLen": 0,
+      "innerText": "",
+      "cls": "spacer section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 52,
+      "innerText": "Infografik die Brust richtig abtasten\n\nPDF | 2.00 MB",
+      "cls": "download section"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 52,
+      "innerText": "Infografik die Brust richtig abtasten\n\nPDF | 2.00 MB",
+      "cls": "item section"
+    },
+    {
+      "heading": "Publikationen 22",
+      "innerTextLen": 623,
+      "innerText": "Publikationen 22\nBrustkrebs: Die Geschichte zweier Schwestern\n\nGesundheitssendung CheckUp PD Dr. med. Constanze Elfgen 14.10.2024\n\nNeue Methode zur Erkennung von Brustkrebs\n\nGesundheitssendung CheckUp PD Dr. Nik Hauser 07.10.2024\n\nMit einer genetischen Abklärung dem Krebs zuvor­kommen\n\nHirslanden Fachartikel 24.04.2024\n\nAls Breast Care Nurse muss ich manchmal einfach nur dasein können\n\nHirslanden Fachartikel 26.03.2024\n\nGenetische Analysen im Bereich Brustkrebs: «Wir schauen uns den ganzen Familienstammbaum an»\n\nMedizin Prof. Sabina Gallati Kraemer 21.11.2023\n\n Mehr anzeigen\nSeite 2 Seite 3 Seite 4 Seite 5 Next Page",
+      "cls": "publications list section"
+    },
+    {
+      "heading": "Einwilligungspräferenzen verwalten",
+      "innerTextLen": 2105,
+      "innerText": "Einwilligungspräferenzen verwaltenCookies für Marketingzwecke  Cookies für Marketingzwecke Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.Unbedingt erforderliche CookiesImmer aktivDiese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.Funktionelle Cookies  Funktionelle Cookies Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren eini",
+      "cls": "ot-sdk-row ot-cat-grp"
+    },
+    {
+      "heading": "Cookie-Liste",
+      "innerTextLen": 167,
+      "innerText": "Back ButtonCookie-Liste Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-hide ot-hosts-ui ot-pc-scrollbar"
+    },
+    {
+      "heading": null,
+      "innerTextLen": 38,
+      "innerText": "Clear checkbox label labelApply Cancel",
+      "cls": ""
+    },
+    {
+      "heading": null,
+      "innerTextLen": 83,
+      "innerText": "Consent Leg.Interest checkbox label label checkbox label label checkbox label label",
+      "cls": "ot-host-cnt ot-pc-scrollbar"
+    }
+  ],
+  "bodyParas": [
+    "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+    "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten.",
+    "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei.",
+    "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+  ],
+  "faqs": [
+    {
+      "q": "Cookies für Marketingzwecke",
+      "a": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben."
+    },
+    {
+      "q": "Unbedingt erforderliche Cookies",
+      "a": "Diese Cookies sind zur Funktion der Website erforderlich und können in Ihren Systemen nicht deaktiviert werden. In der Regel werden diese Cookies nur als Reaktion auf von Ihnen getätigte Aktionen gesetzt, die einer Dienstanforderung entsprechen, wie etwa dem Festlegen Ihrer Datenschutzeinstellungen, dem Anmelden oder dem Ausfüllen von Formularen. Sie können Ihren Browser so einstellen, dass diese Cookies blockiert oder Sie über diese Cookies benachrichtigt werden. Einige Bereiche der Website funktionieren dann aber nicht. Diese Cookies speichern keine personenbezogenen Daten."
+    },
+    {
+      "q": "Funktionelle Cookies",
+      "a": "Mit diesen Cookies ist die Website in der Lage, erweiterte Funktionalität und Personalisierung bereitzustellen. Sie können von uns oder von Drittanbietern gesetzt werden, deren Dienste wir auf unseren Seiten verwenden. Wenn Sie diese Cookies nicht zulassen, funktionieren einige oder alle dieser Dienste möglicherweise nicht einwandfrei."
+    },
+    {
+      "q": "Leistungs-Cookies",
+      "a": "Diese Cookies ermöglichen es uns, Besuche und Verkehrsquellen zu zählen, damit wir die Leistung unserer Website messen und verbessern können. Sie unterstützen uns bei der Beantwortung der Fragen, welche Seiten am beliebtesten sind, welche am wenigsten genutzt werden und wie sich Besucher auf der Website bewegen. Alle von diesen Cookies erfassten Informationen werden aggregiert und sind deshalb anonym. Wenn Sie diese Cookies nicht zulassen, können wir nicht wissen, wann Sie unsere Website besucht haben."
+    }
+  ],
+  "colorCounts": {
+    "rgb(0, 0, 0)": 86,
+    "rgb(83, 76, 70)": 1148,
+    "rgb(0, 148, 212)": 153,
+    "rgb(255, 255, 255)": 71,
+    "rgba(0, 0, 0, 0)": 5,
+    "rgb(247, 246, 245)": 28,
+    "rgb(244, 58, 17)": 6,
+    "rgb(208, 202, 198)": 21,
+    "rgb(247, 247, 246)": 4,
+    "rgb(0, 148, 211)": 14,
+    "rgb(147, 136, 128)": 16,
+    "rgb(182, 173, 165)": 19,
+    "rgb(114, 102, 91)": 13,
+    "rgb(240, 239, 237)": 1,
+    "rgba(0, 0, 0, 0.5)": 1,
+    "rgb(88, 89, 91)": 32,
+    "rgb(85, 85, 85)": 16,
+    "rgb(249, 255, 250)": 1,
+    "rgb(39, 69, 92)": 8,
+    "rgb(118, 118, 118)": 3,
+    "rgb(233, 233, 233)": 4,
+    "rgb(56, 96, 190)": 2,
+    "rgb(105, 105, 105)": 1,
+    "rgb(244, 244, 244)": 1,
+    "rgb(101, 101, 101)": 2,
+    "rgb(106, 170, 228)": 1
+  },
+  "fontCounts": {
+    "\"Times New Roman\"": 76,
+    "Metropolis, Arial, sans-serif": 956,
+    "Metropolis, Arial, Helvetica, sans-serif": 482,
+    "sans-serif": 5,
+    "Metropolis": 1,
+    "Metropolis-Medium, Arial, Helvetica, sans-serif": 3,
+    "Arial": 9
+  },
+  "fontSizeCounts": {
+    "16px": 706,
+    "14px": 546,
+    "10px": 5,
+    "13px": 17,
+    "24px": 34,
+    "12px": 17,
+    "1px": 5,
+    "18px": 112,
+    "22px": 5,
+    "42px": 3,
+    "34px": 11,
+    "30px": 1,
+    "20px": 13,
+    "32px": 1,
+    "48px": 6,
+    "40px": 1,
+    "13.008px": 6,
+    "14.4px": 15,
+    "13.6px": 9,
+    "12.992px": 9,
+    "12.8px": 1,
+    "13.3333px": 9
+  },
+  "radiusCounts": {
+    "50%": 3,
+    "1px": 11,
+    "18px": 17,
+    "50px": 2,
+    "36px": 1,
+    "4px": 5,
+    "2.5px": 2,
+    "2px": 20,
+    "3px": 2,
+    "20px": 3,
+    "17px": 1,
+    "100px": 2
+  },
+  "shadowCounts": {
+    "rgba(0, 0, 0, 0.25) 0px 1px 4px 0px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 1px 10px 0px": 1,
+    "rgba(0, 0, 0, 0.4) 0px 5px 10px -10px, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px": 4,
+    "rgba(0, 0, 0, 0.08) 2px 2px 0px 0px": 5,
+    "rgba(0, 0, 0, 0.3) 0px 3px 5px 0px": 1,
+    "rgb(255, 255, 255) 8px 0px 0px 0px, rgb(255, 255, 255) -8px 0px 0px 0px": 2,
+    "rgba(0, 0, 0, 0.2) 0px 0px 18px 0px": 1,
+    "rgb(153, 153, 153) 0px 2px 10px -3px": 1,
+    "rgb(199, 197, 199) -3px -3px 5px -2px": 1,
+    "rgb(199, 197, 199) 0px 0px 12px 2px": 1,
+    "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px": 2
+  },
+  "heroCandidates": [
+    {
+      "kind": "img",
+      "url": "https://mediclinic.scene7.com/is/image/mediclinic/KHB_Header_Onkologie_1:4-1?wid=1920&hei=480&fit=fit%2C1&_ck=2024-07-31T14%3A00%3A50.425Z",
+      "area": 883600,
+      "alt": "KHB_Header_Onkologie_1"
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.hirslanden.ch/content/dam/corporate/logos/hirslanden/hirslanden-logo.png",
+    "alt": "Hirslanden"
+  },
+  "heroHeadline": "Brustkrebs",
+  "firstParagraph": "Diese Cookies können über unsere Website von unseren Werbepartnern gesetzt werden. Sie können von diesen Unternehmen verwendet werden, um ein Profil Ihrer Interessen zu erstellen und Ihnen relevante Anzeigen auf anderen Websites zu zeigen. Sie speichern nicht direkt personenbezogene Daten, basieren jedoch auf einer einzigartigen Identifizierung Ihres Browsers und Internet-Geräts. Wenn Sie diese Cookies nicht zulassen, werden Sie weniger gezielte Werbung erleben.",
+  "bodyInnerText": "Zur Navigation springen\nZum Inhalt springen\nJobs\nKontakt\nMedien\nDE\nFR\nEN\nHealthline\nKliniken\nÄrzte\nFachgebiete\nSuche\nKrankheitsbilder\nBrustkrebs\nBrustkrebs\n\nDer Brustkrebs, medizinisch Mammakarzinom, ist die häufigste Krebserkrankung bei Frauen. Nach den Wechseljahren ist das Risiko, an Brustkrebs zu erkranken, höher. Aber auch jüngere Frauen können an einem Brustkrebs erkranken. Früherkennung ist wichtig, denn die Heilungschancen bei Brustkrebs sind im Anfangsstadium deutlich besser.\n\nEntstehung und Ursachen\nDiagnose\nBehandlung und Therapie\nUnterstützung bei der Arztsuche?\n0848 333 999\nHirslanden Healthline\nEntstehung und Ursachen\n\n\nDie Entstehung des Brustkrebses beginnt mit einem unkontrollierten Wachstum von Krebszellen in der Brustdrüse. Oft dauert es Jahre, bis der Tumor eine Grösse erreicht, wo er tastbar oder erkennbar wird. \n\nDie genauen Ursachen, warum ein Brustkrebs entsteht, sind weitgehend unbekannt. Familiäre Veranlagung, Kinderlosigkeit, Hormonersatztherapie während den Wechseljahren oder Übergewicht sind Faktoren, die mit einem erhöhten Risiko für Brustkrebs verbunden sind. Bei Häufung von Brustkrebs in der Familie sollte eine genetische Untersuchung stattfinden. Frauen, die eine Mutation auf den BRCA1- oder BRCA2-Genen tragen, weisen ein sehr hohes Risiko auf.\n\nUnterschieden wird der Brustkrebs hauptsächlich nach den biologischen Eigenschaften der Krebszellen. Besonders wichtig ist dabei die Erkennung von Hormonrezeptor-Positiven und HER2-Rezeptor-Positiven Brustkrebsarten. Dies spielt eine wichtige Rolle bei der Festlegung der geeigneten Therapie.\n\nSymptome und Diagnose\n\nEinmal pro Monat sollte jede Frau ihre Brüste selber abtasten. Es ist die einfachste Methode, um Veränderungen der Brust zu erkennen (Erklärvideo «Die Brust richtig abtasten»). In ein Frühstadium verursacht der Krebs im Allgemeinen wenig bis gar keine Beschwerden. Daher sollte jede Veränderung der Brust medizinisch abgeklärt werden, um einen möglichen Brustkrebs frühzeitig zu entdecken. Knoten oder Verhärtungen in der Brust, Veränderungen an den Brustwarzen, Ausfluss aus der Brustwarze und Veränderungen an der Brustform können Hinweise auf eine Brustkrebserkrankung sein. Ab dem 50. Lebensjahr werden regelmässige Vorsorgeuntersuchungen mit einer Mammographie empfohlen.  \n\nDie Mammographie ist die wichtigste Untersuchung zur Diagnose eines Brustkrebses. Mit der Mammographie kann der Brustkrebs in einem sehr frühen Stadium entdeckt werden. Allerdings ist nicht jede verdächtige Veränderung, die bei einer Mammographie festgestellt wird, tatsächlich ein Brustkrebs. Daher muss bei einem Verdacht die Diagnose immer mit einer Biopsie Untersuchung bestätigt werden.\n\nBehandlung und Therapie\n\nDie Behandlung des Brustkrebses richtet sich nach der Brustkrebsart und dem Stadium der Erkrankung:\n\nHormon-Positive Brustkrebsarten werden mit einer Antihormon-Therapie behandelt.\nHER2-Positive Brustkrebsarten werden mit speziellen Anti-HER2-Medikamenten behandelt.\n\nVor der medikamentösen Therapie erfolgt in der Regel die chirurgische Entfernung des Tumors. Heute wird meist brusterhaltend operiert. Eine Brustentfernung ist nur noch in Ausnahmefällen notwendig. Nach der Operation erfolgt häufig noch eine Strahlentherapie.\n\nKliniken & Zentren\nStichwort/Name\nAnwenden\nAffidea Plastic Surgery Group\nSeefeldstrasse 214\n8008 Zürich\nT 41 44 826 50 60\nE-Mail\nAffidea brustCare Brust-Zentrum Zürich\nSeefeldstrasse 214\n8008 Zürich\nT +41 44 533 81 00\nE-Mail\nReguläre Sprechstunden\nMontag – Freitag\n8.15 – 17.30\n\nAbendsprechstunde\nMittwoch\n8.15 – 20.00\nBrust Zentrum Hirslanden Klinik Aarau\nZiegelrain 29\n5000 Aarau\nT +41 62 836 78 40\nE-Mail\nBrustzentrum Bern Biel - Standort Bern\nHaus Blumenberg, Eingang West\nSchänzlistrasse 33\n3013 Bern\nT +41 31 337 89 70\nE-Mail\nBrustzentrum Bern Biel - Standort Biel\nBlumenrain 91\n2503 Biel\nT +41 32 366 42 60\nE-Mail\nBrustzentrum Klinik St. Anna\nLützelmatt 3\n6006 Luzern\nT +41 41 419 03 00\nE-Mail\nBrustzentrum Zürichsee\nStandort Hirslanden Klinik Im Park\nSeestrasse 220\n8027 Zürich\nTelefonische Erreichbarkeit:\nMo-Fr: 9.00-12.00 Uhr und 13.00-16.00 Uhr\nT +41 44 209 22 22\nE-Mail\nBrustzentrum Stephanshorn\nBrauerstrasse 95\nCH-9016 St.Gallen\nT +41 71 282 73 73\nF +41 71 282 75 30\nE-Mail\nGeburtenabteilung Linde\nHirslanden Klinik Linde\nBlumenrain 105\n2503 Biel\nT +41 32 366 41 83\nE-Mail\nPrivatabteilung: individuell\nHalbprivatabteilung: 9.00 bis 20.00 Uhr\nAllgemeine Abteilung: 14.00 bis 20.00 Uhr\nVäter: unbeschränkt\nInstitut für Radiotherapie Aarau\nHirslanden Medical Center\nRain 34\n5001 Aarau\nT +41 62 836 78 00\nE-Mail\nKlinik für Hämatologie & Onkologie Hirslanden Zürich\nWitellikerstrasse 40\n8032 Zürich\nT +41 44 387 37 80\nF +41 44 387 22 75\nE-Mail\n Mehr anzeigen\nSeite 2 Seite 3 Next Page\nSchönheits- und Pflegetipps für die Frau\n\nFühlen Sie sich während und nach der Krebsbehandlung wohl in Ihrer Haut.\n\nDie Brust richtig abtasten\nInfografik die Brust richtig abtasten\n\nPDF | 2.00 MB\n\nPublikationen 22\nBrustkrebs: Die Geschichte zweier Schwestern\n\nGesundheitssendung CheckUp PD Dr. med. Constanze Elfgen 14.10.2024\n\nNeue Methode zur Erkennung von Brustkrebs\n\nGesundheitssendung CheckUp PD Dr. Nik Hauser 07.10.2024\n\nMit einer genetischen Abklärung dem Krebs zuvor­kommen\n\nHirslanden Fachartikel 24.04.2024\n\nAls Breast Care Nurse muss ich manchmal einfach nur dasein können\n\nHirslanden Fachartikel 26.03.2024\n\nGenetische Analysen im Bereich Brustkrebs: «Wir schauen uns den ganzen Familienstammbaum an»\n\nMedizin Prof. Sabina Gallati Kraemer 21.11.2023\n\n Mehr anzeigen\nSeite 2 Seite 3 Seite 4 Seite 5 Next Page\nHIRSLANDEN-GRUPPE\n\n16 Kliniken, über 300 medizinische Zentren und Institute sowie über 3 000 Ärztinnen und Ärzte – Ihre Gesundheit steht bei uns im Mittelpunkt!\n\nFOLGEN SIE UNS\nZurück zum Seitenanfang\nHirslanden Home\nNotfallnummer\n144\nQuick Links\nBesucher-Informationen\nHirslanden Baby\nVersicherungsfragen\nInternationale Patienten\nKurse & Veranstaltungen\nGesundheitsvideos\nLeistungsangebot\nKliniken & Zentren\nHirslanden in Ihrer Region\nÄrzte und Ärztinnen finden\nHotellerie\nÜber uns\nHirslanden-Gruppe\nQualität\nJobs & Karriere\nMedien & News\nDatenschutz\nKontakt\n© Hirslanden-Gruppe 2026\nNutzungsbedingungen\nDatenschutz Website\nCookie Richtlinie\nImpressum\nWenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Websitenavigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen. Cookie Policy\nCookie-Einstellungen\nAlle ablehnen Alle Cookies akzeptieren"
+}
